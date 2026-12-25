@@ -1,0 +1,5 @@
+First F3 snapshot. Last assertion lines only. Fault injection used the new emulator before rebuilding.
+S1 prior ELF SHA-256 42ef17bcc6344a511ec7147bc69fd3bba38d2f4fc9e0ace0d150035ff421db1b
+AssertionError: ('S1', 'watchdog resumed after missed decision', 4)
+T3 prior ELF SHA-256 7ddaccef472fcf8d6c7956c09307c52cf9ade805d1d54e44438cdef5e131c074
+AssertionError: ('T3', 'watchdog resumed after missed decision', 4)

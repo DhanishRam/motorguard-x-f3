@@ -1,0 +1,8 @@
+Board,Pin,Net,Before,Signal flow model
+RX,R3.1,HMI_TX,Passive,Input
+RX,R3.2,HMI_IN,Passive,Output
+RX,R4.1,HMI_OUT,Passive,Input
+RX,R4.2,HMI_RX,Passive,Output
+RX,SW1.1,START_N,Passive,Open collector
+RX,SW2.1,STOP_N,Passive,Open collector
+RX,SW3.1,MUTE_N,Passive,Open collector

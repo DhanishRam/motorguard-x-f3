@@ -1,0 +1,33 @@
+# F2 failure analysis and qualification record
+
+**No authority to start a motor.** Critical means a credible unintended start, loss of protection or exposure to hazardous energy. High means potential equipment damage, misleading process data or loss of notification. Severity is qualitative. No field rates, detection probabilities, SIL, PL or MTBF are assigned.
+
+| Failure and consequence | Severity | Evidence from this revision | Open condition for acceptance |
+|---|---|---|---|
+| Corrupted EEPROM or wrong motor, bad trip limits | Critical | Host rejects CRC corruption, phase mismatch and out-of-span thresholds. All profiles inhibited | Bind signed site and device identity, verify anti-rollback, independent settings audit and write interruption on target |
+| CPU hang, floated WDI or common loss of logic supply | Critical | 1 kΩ bias restored. Emulator counts transitions only | Independent supervisor must detect loss of edges and revoke authority even during reset and repeated brownout. Require timing budget including maximum boot time, watchdog tolerance, external load and reset release |
+| Output short or welded starter keeps load running | Critical | Two logic requests, optically coupled outputs and feedback checks. Both commands share MCU and supply | Rated external controller, wire schedule and fault studies. Show how independent interruption works after a weld, including feedback disagreement, manual lockout and no automatic restart |
+| VT/CT clipping, inverted channels or phase loss | Critical | Frame clip, phase reversal, phase loss, separate ranges and tolerance analysis | Waveform evidence at smallest valid load and worst inrush. Include crest factor, simultaneous reference, phase offset and response time |
+| Loop short, open, swapped units or stale mux | High | Endpoint and wrong-channel diagnostics. 35 mA exceeds assumed voltage budget | Specify current limiting, clamps, reverse and powered-off behavior. Verify loop return potentials, calibration uncertainty and response deadlines |
+| Surge, leakage or earth fault outside logic domain | Critical | Isolated bus boundary and separate external protection specified | Site-specific earthing, disconnection, overcurrent, leakage and surge coordination. Isolation components and board gaps alone cannot establish a system rating |
+| Stale or replayed remote request, incorrect panel | Critical | Local transport rejects altered, stale and revoked messages. No field path authorized | Secure provisioning, revocation and recovery, protected time, rate limits, firmware signing and anti-rollback. Independent local inhibit takes priority |
+| LTE or UPS loss gives false confidence in remote status | High | Offline tests, runtime scenarios, modem parser tests | Timestamp last good telemetry and mark unavailable on expiry. Require RF coexistence, cold boot, outage, roaming, reconnection, sleep and battery data |
+| Soil, sand or energy estimate drives an unjustified decision | High | Missing and expired option inputs exercised. Ratio suppression for invalid intervals | Retain advisory status, verify sensor specificity and aligned meter intervals, require independent valve position and hydraulic limits |
+| Heat, dust, condensation, pests, vibration, cable pull | High | STEP envelopes only | Signed enclosure drawing, connector retention, strain relief, drainage, thermal map, humidity, contamination, ingress and vibration evidence for site |
+| Wrong substitute component or misbuilt connector | High | 295 placement values and all pin assignments cross-checked against CAD | Manufacturer land drawings, pin-one and mating orientation, exact suffix, polarity, tolerances, AVL, lifecycle, samples and fixture proof |
+
+## System fault paths
+
+An unintended start requires energy at the starter and either an unintended effective command or failed switching hardware. A common processor fault can corrupt both request and permit. A welded contact bypasses the request path. Treat these as separate cases. Neither a radio timeout nor an indicated auxiliary state proves interruption. Failure to stop can also arise from a failed detector, delayed action or a final element unable to interrupt. Keep independent protection effective through loss of every F2 board, communications and auxiliary supply. The stop loop, manual isolation and fault-current paths require a separate competent panel review.
+
+## Evidence ownership
+
+* Electrical lead owns the actual starter, fault levels, bonding, interruption, cable sizing, transducers and loop conditioning. Require an installation-specific hazard review, applicability matrix and signed protective coordination before any field consideration.
+* PCB lead owns stack-up, spacing, pad-to-package drawings, solder process, thermal and return-path review. The four nonplated drill flashes per layer require independent CAM disposition before fabrication. Confirm the enclosure and antenna keep-out with supplier models.
+* Firmware lead owns final scheduler, pin mux, DMA and ADC settling, watchdog policy, flash and worst stack, key provisioning and recovery. Prove estimator behavior against asynchronous sample timing and sensor noise. No privileged service on a public interface.
+* Product lead owns radio and installation classification, component lifecycle, warranty and evidence from a competent lab. Check applicable rules for the exact equipment and market, including the [Indian TEC portal](https://mtcte.tec.gov.in/). No compliance or exemption is inferred.
+* Qualification needs defined acceptance limits and traceable instruments for temperature, ESD, EFT, surge, RF immunity, emissions, ingress, transport, extended outages and endurance. Record revision, test environment, unit identities, failures and repeat results. No physical activities are authorized by this record.
+
+## Independent evidence limits
+
+The Altium reports reflect the configured rules. Passive transfer terminals have contextual signal directions, with 37 path checks and broken-endpoint injection. A clean compile cannot prove that an external driver actually exists. The netlist and layout share a generator, so matching outputs can preserve a common design mistake. Use manufacturer drawings and independent review for that remaining risk. The 54 issue descriptions, seven options and cost estimates do not quantify yield, saved trips, water savings or avoided failures.

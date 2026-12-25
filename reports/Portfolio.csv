@@ -1,0 +1,6 @@
+﻿Category,Weight,Score,Evidence,Limit
+Reproducibility,30,9.0,"Clean replay, deterministic evidence and per-file hashes","Specific local compiler, emulator, browser and SPICE setup"
+Traceability,25,8.8,"Source IDs, pin inventory, exact SKUs and per-case outcomes",OEM data gaps and manual source review
+Navigation and clarity,20,8.6,"Interactive comparisons, mobile checks and review route",Dense source and manufacturing tables
+Disclosure,15,9.0,"Old failures retained, shared failures demonstrated, conditional battery claims",Unreviewed application assumptions
+Handoff,10,7.0,"Gate owners, review ledger and controlled scope","No independent signoff, unresolved assembly datums and component definition"

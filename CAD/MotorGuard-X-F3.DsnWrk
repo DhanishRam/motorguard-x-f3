@@ -1,0 +1,11 @@
+[ProjectGroup]
+Version=1.0
+
+[Project1]
+ProjectPath=MGX-S1-F3\MGX-S1-F3.PrjPcb
+
+[Project2]
+ProjectPath=MGX-T3-F3\MGX-T3-F3.PrjPcb
+
+[Project3]
+ProjectPath=MGX-RX-F3\MGX-RX-F3.PrjPcb

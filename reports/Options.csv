@@ -1,0 +1,8 @@
+Module,INR_per_panel,Hardware,Detection,Implementation,Fault_test,Acceptance
+Energy,3000,Qualified phase-specific meter and aligned flow,FC04 import interval vs water interval,Meter parser and simulated ratios,Counter reset unaligned flow stale data and zero water suppress ratio,Verify exact register order and compare with reference power and volume
+Tamper,800,Supervised enclosure loop and backup,Loop status and age,Gateway simulation,Open short unpowered node lost timestamps,Show separation of normal service from alarm under outage
+Vibration,2500,Mounted transducer,Machine speed trend and threshold,Gateway simulation,Disconnect loosen sensor and exceed range,Calibrated mounting speed bandwidth and reference signature
+Capacitor,1500,Isolated single phase diagnostic monitor,Nominal and measured capacitance in valid state,S1 only,T3 rejects fitted record and no stale decision,Confirm capacitor type operating state and approved independent monitor
+Soil and weather,4500,Depth-specific probes and timestamped weather,Moisture and rain conditions,Advisory only,Stale forecast and invalid sensor suppress advice,Crop and site correlation across season with farmer review
+Sand,6000,Sand-selective measurement,Qualified concentration,Gateway simulation,Reject generic turbidity and missing status,Reference sample agreement across particle size and background turbidity
+Zones,7000,Two valves and independent position feedback,Exclusive path and interval volume,Feedback simulation only,Invalid wrong simultaneous or stale paths inhibit,Independent travel timeout hydraulic interlocks and verified valve feedback

@@ -1,0 +1,577 @@
+﻿Faults,Energy_path,Valid_mask,Observed_mask,Request,Legacy_false,Proposed_evidence,False_clear,F3_clear,Release
+None,0,255,255,0,0,1,0,0,HOLD
+A_weld,0,255,254,0,0,0,0,0,HOLD
+B_weld,0,255,253,0,0,0,0,0,HOLD
+A_stuck_drive,0,255,254,0,0,0,0,0,HOLD
+B_stuck_drive,0,255,253,0,0,0,0,0,HOLD
+A_stop_input_blind,0,255,254,0,0,0,0,0,HOLD
+B_stop_input_blind,0,255,253,0,0,0,0,0,HOLD
+A_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+I_false_zero,0,255,255,0,0,1,0,0,HOLD
+I_missing,0,251,255,0,0,0,0,0,HOLD
+A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+common_drive,1,255,224,0,0,0,0,0,HOLD
+bypass_supply,1,255,227,0,0,0,0,0,HOLD
+MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+A_weld + B_weld,1,255,224,0,0,0,0,0,HOLD
+A_weld + A_stuck_drive,0,255,254,0,0,0,0,0,HOLD
+A_weld + B_stuck_drive,1,255,224,0,0,0,0,0,HOLD
+A_weld + A_stop_input_blind,0,255,254,0,0,0,0,0,HOLD
+A_weld + B_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+A_weld + A_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+A_weld + B_mirror_false_open,0,255,254,0,0,0,0,0,HOLD
+A_weld + I_false_zero,0,255,254,0,0,0,0,0,HOLD
+A_weld + I_missing,0,251,254,0,0,0,0,0,HOLD
+A_weld + A_mirror_missing,0,254,254,0,0,0,0,0,HOLD
+A_weld + B_mirror_missing,0,253,254,0,0,0,0,0,HOLD
+A_weld + common_drive,1,255,224,0,0,0,0,0,HOLD
+A_weld + bypass_supply,1,255,226,0,0,0,0,0,HOLD
+A_weld + MCU_stuck_request,0,255,254,1,0,0,0,0,HOLD
+B_weld + A_stuck_drive,1,255,224,0,0,0,0,0,HOLD
+B_weld + B_stuck_drive,0,255,253,0,0,0,0,0,HOLD
+B_weld + A_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+B_weld + B_stop_input_blind,0,255,253,0,0,0,0,0,HOLD
+B_weld + A_mirror_false_open,0,255,253,0,0,0,0,0,HOLD
+B_weld + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+B_weld + I_false_zero,0,255,253,0,0,0,0,0,HOLD
+B_weld + I_missing,0,251,253,0,0,0,0,0,HOLD
+B_weld + A_mirror_missing,0,254,253,0,0,0,0,0,HOLD
+B_weld + B_mirror_missing,0,253,253,0,0,0,0,0,HOLD
+B_weld + common_drive,1,255,224,0,0,0,0,0,HOLD
+B_weld + bypass_supply,1,255,225,0,0,0,0,0,HOLD
+B_weld + MCU_stuck_request,0,255,253,1,0,0,0,0,HOLD
+A_stuck_drive + B_stuck_drive,1,255,224,0,0,0,0,0,HOLD
+A_stuck_drive + A_stop_input_blind,0,255,254,0,0,0,0,0,HOLD
+A_stuck_drive + B_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+A_stuck_drive + A_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+A_stuck_drive + B_mirror_false_open,0,255,254,0,0,0,0,0,HOLD
+A_stuck_drive + I_false_zero,0,255,254,0,0,0,0,0,HOLD
+A_stuck_drive + I_missing,0,251,254,0,0,0,0,0,HOLD
+A_stuck_drive + A_mirror_missing,0,254,254,0,0,0,0,0,HOLD
+A_stuck_drive + B_mirror_missing,0,253,254,0,0,0,0,0,HOLD
+A_stuck_drive + common_drive,1,255,224,0,0,0,0,0,HOLD
+A_stuck_drive + bypass_supply,1,255,226,0,0,0,0,0,HOLD
+A_stuck_drive + MCU_stuck_request,0,255,254,1,0,0,0,0,HOLD
+B_stuck_drive + A_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+B_stuck_drive + B_stop_input_blind,0,255,253,0,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_false_open,0,255,253,0,0,0,0,0,HOLD
+B_stuck_drive + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+B_stuck_drive + I_false_zero,0,255,253,0,0,0,0,0,HOLD
+B_stuck_drive + I_missing,0,251,253,0,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_missing,0,254,253,0,0,0,0,0,HOLD
+B_stuck_drive + B_mirror_missing,0,253,253,0,0,0,0,0,HOLD
+B_stuck_drive + common_drive,1,255,224,0,0,0,0,0,HOLD
+B_stuck_drive + bypass_supply,1,255,225,0,0,0,0,0,HOLD
+B_stuck_drive + MCU_stuck_request,0,255,253,1,0,0,0,0,HOLD
+A_stop_input_blind + B_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+A_stop_input_blind + A_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+A_stop_input_blind + B_mirror_false_open,0,255,254,0,0,0,0,0,HOLD
+A_stop_input_blind + I_false_zero,0,255,254,0,0,0,0,0,HOLD
+A_stop_input_blind + I_missing,0,251,254,0,0,0,0,0,HOLD
+A_stop_input_blind + A_mirror_missing,0,254,254,0,0,0,0,0,HOLD
+A_stop_input_blind + B_mirror_missing,0,253,254,0,0,0,0,0,HOLD
+A_stop_input_blind + common_drive,1,255,224,0,0,0,0,0,HOLD
+A_stop_input_blind + bypass_supply,1,255,226,0,0,0,0,0,HOLD
+A_stop_input_blind + MCU_stuck_request,0,255,254,1,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_false_open,0,255,253,0,0,0,0,0,HOLD
+B_stop_input_blind + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+B_stop_input_blind + I_false_zero,0,255,253,0,0,0,0,0,HOLD
+B_stop_input_blind + I_missing,0,251,253,0,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_missing,0,254,253,0,0,0,0,0,HOLD
+B_stop_input_blind + B_mirror_missing,0,253,253,0,0,0,0,0,HOLD
+B_stop_input_blind + common_drive,1,255,224,0,0,0,0,0,HOLD
+B_stop_input_blind + bypass_supply,1,255,225,0,0,0,0,0,HOLD
+B_stop_input_blind + MCU_stuck_request,0,255,253,1,0,0,0,0,HOLD
+A_mirror_false_open + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+A_mirror_false_open + I_false_zero,0,255,255,0,0,1,0,0,HOLD
+A_mirror_false_open + I_missing,0,251,255,0,0,0,0,0,HOLD
+A_mirror_false_open + A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+A_mirror_false_open + B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+A_mirror_false_open + common_drive,1,255,225,0,0,0,0,0,HOLD
+A_mirror_false_open + bypass_supply,1,255,227,0,0,0,0,0,HOLD
+A_mirror_false_open + MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+B_mirror_false_open + I_false_zero,0,255,255,0,0,1,0,0,HOLD
+B_mirror_false_open + I_missing,0,251,255,0,0,0,0,0,HOLD
+B_mirror_false_open + A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+B_mirror_false_open + B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+B_mirror_false_open + common_drive,1,255,226,0,0,0,0,0,HOLD
+B_mirror_false_open + bypass_supply,1,255,227,0,0,0,0,0,HOLD
+B_mirror_false_open + MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+I_false_zero + I_missing,0,251,255,0,0,0,0,0,HOLD
+I_false_zero + A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+I_false_zero + B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+I_false_zero + common_drive,1,255,228,0,0,0,0,0,HOLD
+I_false_zero + bypass_supply,1,255,231,0,1,0,0,0,HOLD
+I_false_zero + MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+I_missing + A_mirror_missing,0,250,255,0,0,0,0,0,HOLD
+I_missing + B_mirror_missing,0,249,255,0,0,0,0,0,HOLD
+I_missing + common_drive,1,251,224,0,0,0,0,0,HOLD
+I_missing + bypass_supply,1,251,227,0,0,0,0,0,HOLD
+I_missing + MCU_stuck_request,0,251,255,1,0,0,0,0,HOLD
+A_mirror_missing + B_mirror_missing,0,252,255,0,0,0,0,0,HOLD
+A_mirror_missing + common_drive,1,254,224,0,0,0,0,0,HOLD
+A_mirror_missing + bypass_supply,1,254,227,0,0,0,0,0,HOLD
+A_mirror_missing + MCU_stuck_request,0,254,255,1,0,0,0,0,HOLD
+B_mirror_missing + common_drive,1,253,224,0,0,0,0,0,HOLD
+B_mirror_missing + bypass_supply,1,253,227,0,0,0,0,0,HOLD
+B_mirror_missing + MCU_stuck_request,0,253,255,1,0,0,0,0,HOLD
+common_drive + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+common_drive + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+bypass_supply + MCU_stuck_request,1,255,227,1,0,0,0,0,HOLD
+A_weld + B_weld + A_stuck_drive,1,255,224,0,0,0,0,0,HOLD
+A_weld + B_weld + B_stuck_drive,1,255,224,0,0,0,0,0,HOLD
+A_weld + B_weld + A_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+A_weld + B_weld + B_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+A_weld + B_weld + A_mirror_false_open,1,255,225,0,0,0,0,0,HOLD
+A_weld + B_weld + B_mirror_false_open,1,255,226,0,0,0,0,0,HOLD
+A_weld + B_weld + I_false_zero,1,255,228,0,0,0,0,0,HOLD
+A_weld + B_weld + I_missing,1,251,224,0,0,0,0,0,HOLD
+A_weld + B_weld + A_mirror_missing,1,254,224,0,0,0,0,0,HOLD
+A_weld + B_weld + B_mirror_missing,1,253,224,0,0,0,0,0,HOLD
+A_weld + B_weld + common_drive,1,255,224,0,0,0,0,0,HOLD
+A_weld + B_weld + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+A_weld + B_weld + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+A_weld + A_stuck_drive + B_stuck_drive,1,255,224,0,0,0,0,0,HOLD
+A_weld + A_stuck_drive + A_stop_input_blind,0,255,254,0,0,0,0,0,HOLD
+A_weld + A_stuck_drive + B_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+A_weld + A_stuck_drive + A_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+A_weld + A_stuck_drive + B_mirror_false_open,0,255,254,0,0,0,0,0,HOLD
+A_weld + A_stuck_drive + I_false_zero,0,255,254,0,0,0,0,0,HOLD
+A_weld + A_stuck_drive + I_missing,0,251,254,0,0,0,0,0,HOLD
+A_weld + A_stuck_drive + A_mirror_missing,0,254,254,0,0,0,0,0,HOLD
+A_weld + A_stuck_drive + B_mirror_missing,0,253,254,0,0,0,0,0,HOLD
+A_weld + A_stuck_drive + common_drive,1,255,224,0,0,0,0,0,HOLD
+A_weld + A_stuck_drive + bypass_supply,1,255,226,0,0,0,0,0,HOLD
+A_weld + A_stuck_drive + MCU_stuck_request,0,255,254,1,0,0,0,0,HOLD
+A_weld + B_stuck_drive + A_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+A_weld + B_stuck_drive + B_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+A_weld + B_stuck_drive + A_mirror_false_open,1,255,225,0,0,0,0,0,HOLD
+A_weld + B_stuck_drive + B_mirror_false_open,1,255,226,0,0,0,0,0,HOLD
+A_weld + B_stuck_drive + I_false_zero,1,255,228,0,0,0,0,0,HOLD
+A_weld + B_stuck_drive + I_missing,1,251,224,0,0,0,0,0,HOLD
+A_weld + B_stuck_drive + A_mirror_missing,1,254,224,0,0,0,0,0,HOLD
+A_weld + B_stuck_drive + B_mirror_missing,1,253,224,0,0,0,0,0,HOLD
+A_weld + B_stuck_drive + common_drive,1,255,224,0,0,0,0,0,HOLD
+A_weld + B_stuck_drive + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+A_weld + B_stuck_drive + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+A_weld + A_stop_input_blind + B_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+A_weld + A_stop_input_blind + A_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+A_weld + A_stop_input_blind + B_mirror_false_open,0,255,254,0,0,0,0,0,HOLD
+A_weld + A_stop_input_blind + I_false_zero,0,255,254,0,0,0,0,0,HOLD
+A_weld + A_stop_input_blind + I_missing,0,251,254,0,0,0,0,0,HOLD
+A_weld + A_stop_input_blind + A_mirror_missing,0,254,254,0,0,0,0,0,HOLD
+A_weld + A_stop_input_blind + B_mirror_missing,0,253,254,0,0,0,0,0,HOLD
+A_weld + A_stop_input_blind + common_drive,1,255,224,0,0,0,0,0,HOLD
+A_weld + A_stop_input_blind + bypass_supply,1,255,226,0,0,0,0,0,HOLD
+A_weld + A_stop_input_blind + MCU_stuck_request,0,255,254,1,0,0,0,0,HOLD
+A_weld + B_stop_input_blind + A_mirror_false_open,1,255,225,0,0,0,0,0,HOLD
+A_weld + B_stop_input_blind + B_mirror_false_open,1,255,226,0,0,0,0,0,HOLD
+A_weld + B_stop_input_blind + I_false_zero,1,255,228,0,0,0,0,0,HOLD
+A_weld + B_stop_input_blind + I_missing,1,251,224,0,0,0,0,0,HOLD
+A_weld + B_stop_input_blind + A_mirror_missing,1,254,224,0,0,0,0,0,HOLD
+A_weld + B_stop_input_blind + B_mirror_missing,1,253,224,0,0,0,0,0,HOLD
+A_weld + B_stop_input_blind + common_drive,1,255,224,0,0,0,0,0,HOLD
+A_weld + B_stop_input_blind + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+A_weld + B_stop_input_blind + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+A_weld + A_mirror_false_open + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+A_weld + A_mirror_false_open + I_false_zero,0,255,255,0,0,1,0,0,HOLD
+A_weld + A_mirror_false_open + I_missing,0,251,255,0,0,0,0,0,HOLD
+A_weld + A_mirror_false_open + A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+A_weld + A_mirror_false_open + B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+A_weld + A_mirror_false_open + common_drive,1,255,225,0,0,0,0,0,HOLD
+A_weld + A_mirror_false_open + bypass_supply,1,255,227,0,0,0,0,0,HOLD
+A_weld + A_mirror_false_open + MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+A_weld + B_mirror_false_open + I_false_zero,0,255,254,0,0,0,0,0,HOLD
+A_weld + B_mirror_false_open + I_missing,0,251,254,0,0,0,0,0,HOLD
+A_weld + B_mirror_false_open + A_mirror_missing,0,254,254,0,0,0,0,0,HOLD
+A_weld + B_mirror_false_open + B_mirror_missing,0,253,254,0,0,0,0,0,HOLD
+A_weld + B_mirror_false_open + common_drive,1,255,226,0,0,0,0,0,HOLD
+A_weld + B_mirror_false_open + bypass_supply,1,255,226,0,0,0,0,0,HOLD
+A_weld + B_mirror_false_open + MCU_stuck_request,0,255,254,1,0,0,0,0,HOLD
+A_weld + I_false_zero + I_missing,0,251,254,0,0,0,0,0,HOLD
+A_weld + I_false_zero + A_mirror_missing,0,254,254,0,0,0,0,0,HOLD
+A_weld + I_false_zero + B_mirror_missing,0,253,254,0,0,0,0,0,HOLD
+A_weld + I_false_zero + common_drive,1,255,228,0,0,0,0,0,HOLD
+A_weld + I_false_zero + bypass_supply,1,255,230,0,0,0,0,0,HOLD
+A_weld + I_false_zero + MCU_stuck_request,0,255,254,1,0,0,0,0,HOLD
+A_weld + I_missing + A_mirror_missing,0,250,254,0,0,0,0,0,HOLD
+A_weld + I_missing + B_mirror_missing,0,249,254,0,0,0,0,0,HOLD
+A_weld + I_missing + common_drive,1,251,224,0,0,0,0,0,HOLD
+A_weld + I_missing + bypass_supply,1,251,226,0,0,0,0,0,HOLD
+A_weld + I_missing + MCU_stuck_request,0,251,254,1,0,0,0,0,HOLD
+A_weld + A_mirror_missing + B_mirror_missing,0,252,254,0,0,0,0,0,HOLD
+A_weld + A_mirror_missing + common_drive,1,254,224,0,0,0,0,0,HOLD
+A_weld + A_mirror_missing + bypass_supply,1,254,226,0,0,0,0,0,HOLD
+A_weld + A_mirror_missing + MCU_stuck_request,0,254,254,1,0,0,0,0,HOLD
+A_weld + B_mirror_missing + common_drive,1,253,224,0,0,0,0,0,HOLD
+A_weld + B_mirror_missing + bypass_supply,1,253,226,0,0,0,0,0,HOLD
+A_weld + B_mirror_missing + MCU_stuck_request,0,253,254,1,0,0,0,0,HOLD
+A_weld + common_drive + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+A_weld + common_drive + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+A_weld + bypass_supply + MCU_stuck_request,1,255,226,1,0,0,0,0,HOLD
+B_weld + A_stuck_drive + B_stuck_drive,1,255,224,0,0,0,0,0,HOLD
+B_weld + A_stuck_drive + A_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+B_weld + A_stuck_drive + B_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+B_weld + A_stuck_drive + A_mirror_false_open,1,255,225,0,0,0,0,0,HOLD
+B_weld + A_stuck_drive + B_mirror_false_open,1,255,226,0,0,0,0,0,HOLD
+B_weld + A_stuck_drive + I_false_zero,1,255,228,0,0,0,0,0,HOLD
+B_weld + A_stuck_drive + I_missing,1,251,224,0,0,0,0,0,HOLD
+B_weld + A_stuck_drive + A_mirror_missing,1,254,224,0,0,0,0,0,HOLD
+B_weld + A_stuck_drive + B_mirror_missing,1,253,224,0,0,0,0,0,HOLD
+B_weld + A_stuck_drive + common_drive,1,255,224,0,0,0,0,0,HOLD
+B_weld + A_stuck_drive + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+B_weld + A_stuck_drive + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+B_weld + B_stuck_drive + A_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+B_weld + B_stuck_drive + B_stop_input_blind,0,255,253,0,0,0,0,0,HOLD
+B_weld + B_stuck_drive + A_mirror_false_open,0,255,253,0,0,0,0,0,HOLD
+B_weld + B_stuck_drive + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+B_weld + B_stuck_drive + I_false_zero,0,255,253,0,0,0,0,0,HOLD
+B_weld + B_stuck_drive + I_missing,0,251,253,0,0,0,0,0,HOLD
+B_weld + B_stuck_drive + A_mirror_missing,0,254,253,0,0,0,0,0,HOLD
+B_weld + B_stuck_drive + B_mirror_missing,0,253,253,0,0,0,0,0,HOLD
+B_weld + B_stuck_drive + common_drive,1,255,224,0,0,0,0,0,HOLD
+B_weld + B_stuck_drive + bypass_supply,1,255,225,0,0,0,0,0,HOLD
+B_weld + B_stuck_drive + MCU_stuck_request,0,255,253,1,0,0,0,0,HOLD
+B_weld + A_stop_input_blind + B_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+B_weld + A_stop_input_blind + A_mirror_false_open,1,255,225,0,0,0,0,0,HOLD
+B_weld + A_stop_input_blind + B_mirror_false_open,1,255,226,0,0,0,0,0,HOLD
+B_weld + A_stop_input_blind + I_false_zero,1,255,228,0,0,0,0,0,HOLD
+B_weld + A_stop_input_blind + I_missing,1,251,224,0,0,0,0,0,HOLD
+B_weld + A_stop_input_blind + A_mirror_missing,1,254,224,0,0,0,0,0,HOLD
+B_weld + A_stop_input_blind + B_mirror_missing,1,253,224,0,0,0,0,0,HOLD
+B_weld + A_stop_input_blind + common_drive,1,255,224,0,0,0,0,0,HOLD
+B_weld + A_stop_input_blind + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+B_weld + A_stop_input_blind + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+B_weld + B_stop_input_blind + A_mirror_false_open,0,255,253,0,0,0,0,0,HOLD
+B_weld + B_stop_input_blind + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+B_weld + B_stop_input_blind + I_false_zero,0,255,253,0,0,0,0,0,HOLD
+B_weld + B_stop_input_blind + I_missing,0,251,253,0,0,0,0,0,HOLD
+B_weld + B_stop_input_blind + A_mirror_missing,0,254,253,0,0,0,0,0,HOLD
+B_weld + B_stop_input_blind + B_mirror_missing,0,253,253,0,0,0,0,0,HOLD
+B_weld + B_stop_input_blind + common_drive,1,255,224,0,0,0,0,0,HOLD
+B_weld + B_stop_input_blind + bypass_supply,1,255,225,0,0,0,0,0,HOLD
+B_weld + B_stop_input_blind + MCU_stuck_request,0,255,253,1,0,0,0,0,HOLD
+B_weld + A_mirror_false_open + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+B_weld + A_mirror_false_open + I_false_zero,0,255,253,0,0,0,0,0,HOLD
+B_weld + A_mirror_false_open + I_missing,0,251,253,0,0,0,0,0,HOLD
+B_weld + A_mirror_false_open + A_mirror_missing,0,254,253,0,0,0,0,0,HOLD
+B_weld + A_mirror_false_open + B_mirror_missing,0,253,253,0,0,0,0,0,HOLD
+B_weld + A_mirror_false_open + common_drive,1,255,225,0,0,0,0,0,HOLD
+B_weld + A_mirror_false_open + bypass_supply,1,255,225,0,0,0,0,0,HOLD
+B_weld + A_mirror_false_open + MCU_stuck_request,0,255,253,1,0,0,0,0,HOLD
+B_weld + B_mirror_false_open + I_false_zero,0,255,255,0,0,1,0,0,HOLD
+B_weld + B_mirror_false_open + I_missing,0,251,255,0,0,0,0,0,HOLD
+B_weld + B_mirror_false_open + A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+B_weld + B_mirror_false_open + B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+B_weld + B_mirror_false_open + common_drive,1,255,226,0,0,0,0,0,HOLD
+B_weld + B_mirror_false_open + bypass_supply,1,255,227,0,0,0,0,0,HOLD
+B_weld + B_mirror_false_open + MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+B_weld + I_false_zero + I_missing,0,251,253,0,0,0,0,0,HOLD
+B_weld + I_false_zero + A_mirror_missing,0,254,253,0,0,0,0,0,HOLD
+B_weld + I_false_zero + B_mirror_missing,0,253,253,0,0,0,0,0,HOLD
+B_weld + I_false_zero + common_drive,1,255,228,0,0,0,0,0,HOLD
+B_weld + I_false_zero + bypass_supply,1,255,229,0,0,0,0,0,HOLD
+B_weld + I_false_zero + MCU_stuck_request,0,255,253,1,0,0,0,0,HOLD
+B_weld + I_missing + A_mirror_missing,0,250,253,0,0,0,0,0,HOLD
+B_weld + I_missing + B_mirror_missing,0,249,253,0,0,0,0,0,HOLD
+B_weld + I_missing + common_drive,1,251,224,0,0,0,0,0,HOLD
+B_weld + I_missing + bypass_supply,1,251,225,0,0,0,0,0,HOLD
+B_weld + I_missing + MCU_stuck_request,0,251,253,1,0,0,0,0,HOLD
+B_weld + A_mirror_missing + B_mirror_missing,0,252,253,0,0,0,0,0,HOLD
+B_weld + A_mirror_missing + common_drive,1,254,224,0,0,0,0,0,HOLD
+B_weld + A_mirror_missing + bypass_supply,1,254,225,0,0,0,0,0,HOLD
+B_weld + A_mirror_missing + MCU_stuck_request,0,254,253,1,0,0,0,0,HOLD
+B_weld + B_mirror_missing + common_drive,1,253,224,0,0,0,0,0,HOLD
+B_weld + B_mirror_missing + bypass_supply,1,253,225,0,0,0,0,0,HOLD
+B_weld + B_mirror_missing + MCU_stuck_request,0,253,253,1,0,0,0,0,HOLD
+B_weld + common_drive + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+B_weld + common_drive + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+B_weld + bypass_supply + MCU_stuck_request,1,255,225,1,0,0,0,0,HOLD
+A_stuck_drive + B_stuck_drive + A_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_stuck_drive + B_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_stuck_drive + A_mirror_false_open,1,255,225,0,0,0,0,0,HOLD
+A_stuck_drive + B_stuck_drive + B_mirror_false_open,1,255,226,0,0,0,0,0,HOLD
+A_stuck_drive + B_stuck_drive + I_false_zero,1,255,228,0,0,0,0,0,HOLD
+A_stuck_drive + B_stuck_drive + I_missing,1,251,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_stuck_drive + A_mirror_missing,1,254,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_stuck_drive + B_mirror_missing,1,253,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_stuck_drive + common_drive,1,255,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_stuck_drive + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_stuck_drive + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+A_stuck_drive + A_stop_input_blind + B_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+A_stuck_drive + A_stop_input_blind + A_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+A_stuck_drive + A_stop_input_blind + B_mirror_false_open,0,255,254,0,0,0,0,0,HOLD
+A_stuck_drive + A_stop_input_blind + I_false_zero,0,255,254,0,0,0,0,0,HOLD
+A_stuck_drive + A_stop_input_blind + I_missing,0,251,254,0,0,0,0,0,HOLD
+A_stuck_drive + A_stop_input_blind + A_mirror_missing,0,254,254,0,0,0,0,0,HOLD
+A_stuck_drive + A_stop_input_blind + B_mirror_missing,0,253,254,0,0,0,0,0,HOLD
+A_stuck_drive + A_stop_input_blind + common_drive,1,255,224,0,0,0,0,0,HOLD
+A_stuck_drive + A_stop_input_blind + bypass_supply,1,255,226,0,0,0,0,0,HOLD
+A_stuck_drive + A_stop_input_blind + MCU_stuck_request,0,255,254,1,0,0,0,0,HOLD
+A_stuck_drive + B_stop_input_blind + A_mirror_false_open,1,255,225,0,0,0,0,0,HOLD
+A_stuck_drive + B_stop_input_blind + B_mirror_false_open,1,255,226,0,0,0,0,0,HOLD
+A_stuck_drive + B_stop_input_blind + I_false_zero,1,255,228,0,0,0,0,0,HOLD
+A_stuck_drive + B_stop_input_blind + I_missing,1,251,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_stop_input_blind + A_mirror_missing,1,254,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_stop_input_blind + B_mirror_missing,1,253,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_stop_input_blind + common_drive,1,255,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_stop_input_blind + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_stop_input_blind + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+A_stuck_drive + A_mirror_false_open + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+A_stuck_drive + A_mirror_false_open + I_false_zero,0,255,255,0,0,1,0,0,HOLD
+A_stuck_drive + A_mirror_false_open + I_missing,0,251,255,0,0,0,0,0,HOLD
+A_stuck_drive + A_mirror_false_open + A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+A_stuck_drive + A_mirror_false_open + B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+A_stuck_drive + A_mirror_false_open + common_drive,1,255,225,0,0,0,0,0,HOLD
+A_stuck_drive + A_mirror_false_open + bypass_supply,1,255,227,0,0,0,0,0,HOLD
+A_stuck_drive + A_mirror_false_open + MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+A_stuck_drive + B_mirror_false_open + I_false_zero,0,255,254,0,0,0,0,0,HOLD
+A_stuck_drive + B_mirror_false_open + I_missing,0,251,254,0,0,0,0,0,HOLD
+A_stuck_drive + B_mirror_false_open + A_mirror_missing,0,254,254,0,0,0,0,0,HOLD
+A_stuck_drive + B_mirror_false_open + B_mirror_missing,0,253,254,0,0,0,0,0,HOLD
+A_stuck_drive + B_mirror_false_open + common_drive,1,255,226,0,0,0,0,0,HOLD
+A_stuck_drive + B_mirror_false_open + bypass_supply,1,255,226,0,0,0,0,0,HOLD
+A_stuck_drive + B_mirror_false_open + MCU_stuck_request,0,255,254,1,0,0,0,0,HOLD
+A_stuck_drive + I_false_zero + I_missing,0,251,254,0,0,0,0,0,HOLD
+A_stuck_drive + I_false_zero + A_mirror_missing,0,254,254,0,0,0,0,0,HOLD
+A_stuck_drive + I_false_zero + B_mirror_missing,0,253,254,0,0,0,0,0,HOLD
+A_stuck_drive + I_false_zero + common_drive,1,255,228,0,0,0,0,0,HOLD
+A_stuck_drive + I_false_zero + bypass_supply,1,255,230,0,0,0,0,0,HOLD
+A_stuck_drive + I_false_zero + MCU_stuck_request,0,255,254,1,0,0,0,0,HOLD
+A_stuck_drive + I_missing + A_mirror_missing,0,250,254,0,0,0,0,0,HOLD
+A_stuck_drive + I_missing + B_mirror_missing,0,249,254,0,0,0,0,0,HOLD
+A_stuck_drive + I_missing + common_drive,1,251,224,0,0,0,0,0,HOLD
+A_stuck_drive + I_missing + bypass_supply,1,251,226,0,0,0,0,0,HOLD
+A_stuck_drive + I_missing + MCU_stuck_request,0,251,254,1,0,0,0,0,HOLD
+A_stuck_drive + A_mirror_missing + B_mirror_missing,0,252,254,0,0,0,0,0,HOLD
+A_stuck_drive + A_mirror_missing + common_drive,1,254,224,0,0,0,0,0,HOLD
+A_stuck_drive + A_mirror_missing + bypass_supply,1,254,226,0,0,0,0,0,HOLD
+A_stuck_drive + A_mirror_missing + MCU_stuck_request,0,254,254,1,0,0,0,0,HOLD
+A_stuck_drive + B_mirror_missing + common_drive,1,253,224,0,0,0,0,0,HOLD
+A_stuck_drive + B_mirror_missing + bypass_supply,1,253,226,0,0,0,0,0,HOLD
+A_stuck_drive + B_mirror_missing + MCU_stuck_request,0,253,254,1,0,0,0,0,HOLD
+A_stuck_drive + common_drive + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+A_stuck_drive + common_drive + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+A_stuck_drive + bypass_supply + MCU_stuck_request,1,255,226,1,0,0,0,0,HOLD
+B_stuck_drive + A_stop_input_blind + B_stop_input_blind,1,255,224,0,0,0,0,0,HOLD
+B_stuck_drive + A_stop_input_blind + A_mirror_false_open,1,255,225,0,0,0,0,0,HOLD
+B_stuck_drive + A_stop_input_blind + B_mirror_false_open,1,255,226,0,0,0,0,0,HOLD
+B_stuck_drive + A_stop_input_blind + I_false_zero,1,255,228,0,0,0,0,0,HOLD
+B_stuck_drive + A_stop_input_blind + I_missing,1,251,224,0,0,0,0,0,HOLD
+B_stuck_drive + A_stop_input_blind + A_mirror_missing,1,254,224,0,0,0,0,0,HOLD
+B_stuck_drive + A_stop_input_blind + B_mirror_missing,1,253,224,0,0,0,0,0,HOLD
+B_stuck_drive + A_stop_input_blind + common_drive,1,255,224,0,0,0,0,0,HOLD
+B_stuck_drive + A_stop_input_blind + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+B_stuck_drive + A_stop_input_blind + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+B_stuck_drive + B_stop_input_blind + A_mirror_false_open,0,255,253,0,0,0,0,0,HOLD
+B_stuck_drive + B_stop_input_blind + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+B_stuck_drive + B_stop_input_blind + I_false_zero,0,255,253,0,0,0,0,0,HOLD
+B_stuck_drive + B_stop_input_blind + I_missing,0,251,253,0,0,0,0,0,HOLD
+B_stuck_drive + B_stop_input_blind + A_mirror_missing,0,254,253,0,0,0,0,0,HOLD
+B_stuck_drive + B_stop_input_blind + B_mirror_missing,0,253,253,0,0,0,0,0,HOLD
+B_stuck_drive + B_stop_input_blind + common_drive,1,255,224,0,0,0,0,0,HOLD
+B_stuck_drive + B_stop_input_blind + bypass_supply,1,255,225,0,0,0,0,0,HOLD
+B_stuck_drive + B_stop_input_blind + MCU_stuck_request,0,255,253,1,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_false_open + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+B_stuck_drive + A_mirror_false_open + I_false_zero,0,255,253,0,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_false_open + I_missing,0,251,253,0,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_false_open + A_mirror_missing,0,254,253,0,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_false_open + B_mirror_missing,0,253,253,0,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_false_open + common_drive,1,255,225,0,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_false_open + bypass_supply,1,255,225,0,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_false_open + MCU_stuck_request,0,255,253,1,0,0,0,0,HOLD
+B_stuck_drive + B_mirror_false_open + I_false_zero,0,255,255,0,0,1,0,0,HOLD
+B_stuck_drive + B_mirror_false_open + I_missing,0,251,255,0,0,0,0,0,HOLD
+B_stuck_drive + B_mirror_false_open + A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+B_stuck_drive + B_mirror_false_open + B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+B_stuck_drive + B_mirror_false_open + common_drive,1,255,226,0,0,0,0,0,HOLD
+B_stuck_drive + B_mirror_false_open + bypass_supply,1,255,227,0,0,0,0,0,HOLD
+B_stuck_drive + B_mirror_false_open + MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+B_stuck_drive + I_false_zero + I_missing,0,251,253,0,0,0,0,0,HOLD
+B_stuck_drive + I_false_zero + A_mirror_missing,0,254,253,0,0,0,0,0,HOLD
+B_stuck_drive + I_false_zero + B_mirror_missing,0,253,253,0,0,0,0,0,HOLD
+B_stuck_drive + I_false_zero + common_drive,1,255,228,0,0,0,0,0,HOLD
+B_stuck_drive + I_false_zero + bypass_supply,1,255,229,0,0,0,0,0,HOLD
+B_stuck_drive + I_false_zero + MCU_stuck_request,0,255,253,1,0,0,0,0,HOLD
+B_stuck_drive + I_missing + A_mirror_missing,0,250,253,0,0,0,0,0,HOLD
+B_stuck_drive + I_missing + B_mirror_missing,0,249,253,0,0,0,0,0,HOLD
+B_stuck_drive + I_missing + common_drive,1,251,224,0,0,0,0,0,HOLD
+B_stuck_drive + I_missing + bypass_supply,1,251,225,0,0,0,0,0,HOLD
+B_stuck_drive + I_missing + MCU_stuck_request,0,251,253,1,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_missing + B_mirror_missing,0,252,253,0,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_missing + common_drive,1,254,224,0,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_missing + bypass_supply,1,254,225,0,0,0,0,0,HOLD
+B_stuck_drive + A_mirror_missing + MCU_stuck_request,0,254,253,1,0,0,0,0,HOLD
+B_stuck_drive + B_mirror_missing + common_drive,1,253,224,0,0,0,0,0,HOLD
+B_stuck_drive + B_mirror_missing + bypass_supply,1,253,225,0,0,0,0,0,HOLD
+B_stuck_drive + B_mirror_missing + MCU_stuck_request,0,253,253,1,0,0,0,0,HOLD
+B_stuck_drive + common_drive + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+B_stuck_drive + common_drive + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+B_stuck_drive + bypass_supply + MCU_stuck_request,1,255,225,1,0,0,0,0,HOLD
+A_stop_input_blind + B_stop_input_blind + A_mirror_false_open,1,255,225,0,0,0,0,0,HOLD
+A_stop_input_blind + B_stop_input_blind + B_mirror_false_open,1,255,226,0,0,0,0,0,HOLD
+A_stop_input_blind + B_stop_input_blind + I_false_zero,1,255,228,0,0,0,0,0,HOLD
+A_stop_input_blind + B_stop_input_blind + I_missing,1,251,224,0,0,0,0,0,HOLD
+A_stop_input_blind + B_stop_input_blind + A_mirror_missing,1,254,224,0,0,0,0,0,HOLD
+A_stop_input_blind + B_stop_input_blind + B_mirror_missing,1,253,224,0,0,0,0,0,HOLD
+A_stop_input_blind + B_stop_input_blind + common_drive,1,255,224,0,0,0,0,0,HOLD
+A_stop_input_blind + B_stop_input_blind + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+A_stop_input_blind + B_stop_input_blind + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+A_stop_input_blind + A_mirror_false_open + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+A_stop_input_blind + A_mirror_false_open + I_false_zero,0,255,255,0,0,1,0,0,HOLD
+A_stop_input_blind + A_mirror_false_open + I_missing,0,251,255,0,0,0,0,0,HOLD
+A_stop_input_blind + A_mirror_false_open + A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+A_stop_input_blind + A_mirror_false_open + B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+A_stop_input_blind + A_mirror_false_open + common_drive,1,255,225,0,0,0,0,0,HOLD
+A_stop_input_blind + A_mirror_false_open + bypass_supply,1,255,227,0,0,0,0,0,HOLD
+A_stop_input_blind + A_mirror_false_open + MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+A_stop_input_blind + B_mirror_false_open + I_false_zero,0,255,254,0,0,0,0,0,HOLD
+A_stop_input_blind + B_mirror_false_open + I_missing,0,251,254,0,0,0,0,0,HOLD
+A_stop_input_blind + B_mirror_false_open + A_mirror_missing,0,254,254,0,0,0,0,0,HOLD
+A_stop_input_blind + B_mirror_false_open + B_mirror_missing,0,253,254,0,0,0,0,0,HOLD
+A_stop_input_blind + B_mirror_false_open + common_drive,1,255,226,0,0,0,0,0,HOLD
+A_stop_input_blind + B_mirror_false_open + bypass_supply,1,255,226,0,0,0,0,0,HOLD
+A_stop_input_blind + B_mirror_false_open + MCU_stuck_request,0,255,254,1,0,0,0,0,HOLD
+A_stop_input_blind + I_false_zero + I_missing,0,251,254,0,0,0,0,0,HOLD
+A_stop_input_blind + I_false_zero + A_mirror_missing,0,254,254,0,0,0,0,0,HOLD
+A_stop_input_blind + I_false_zero + B_mirror_missing,0,253,254,0,0,0,0,0,HOLD
+A_stop_input_blind + I_false_zero + common_drive,1,255,228,0,0,0,0,0,HOLD
+A_stop_input_blind + I_false_zero + bypass_supply,1,255,230,0,0,0,0,0,HOLD
+A_stop_input_blind + I_false_zero + MCU_stuck_request,0,255,254,1,0,0,0,0,HOLD
+A_stop_input_blind + I_missing + A_mirror_missing,0,250,254,0,0,0,0,0,HOLD
+A_stop_input_blind + I_missing + B_mirror_missing,0,249,254,0,0,0,0,0,HOLD
+A_stop_input_blind + I_missing + common_drive,1,251,224,0,0,0,0,0,HOLD
+A_stop_input_blind + I_missing + bypass_supply,1,251,226,0,0,0,0,0,HOLD
+A_stop_input_blind + I_missing + MCU_stuck_request,0,251,254,1,0,0,0,0,HOLD
+A_stop_input_blind + A_mirror_missing + B_mirror_missing,0,252,254,0,0,0,0,0,HOLD
+A_stop_input_blind + A_mirror_missing + common_drive,1,254,224,0,0,0,0,0,HOLD
+A_stop_input_blind + A_mirror_missing + bypass_supply,1,254,226,0,0,0,0,0,HOLD
+A_stop_input_blind + A_mirror_missing + MCU_stuck_request,0,254,254,1,0,0,0,0,HOLD
+A_stop_input_blind + B_mirror_missing + common_drive,1,253,224,0,0,0,0,0,HOLD
+A_stop_input_blind + B_mirror_missing + bypass_supply,1,253,226,0,0,0,0,0,HOLD
+A_stop_input_blind + B_mirror_missing + MCU_stuck_request,0,253,254,1,0,0,0,0,HOLD
+A_stop_input_blind + common_drive + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+A_stop_input_blind + common_drive + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+A_stop_input_blind + bypass_supply + MCU_stuck_request,1,255,226,1,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_false_open + B_mirror_false_open,0,255,255,0,0,1,0,0,HOLD
+B_stop_input_blind + A_mirror_false_open + I_false_zero,0,255,253,0,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_false_open + I_missing,0,251,253,0,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_false_open + A_mirror_missing,0,254,253,0,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_false_open + B_mirror_missing,0,253,253,0,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_false_open + common_drive,1,255,225,0,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_false_open + bypass_supply,1,255,225,0,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_false_open + MCU_stuck_request,0,255,253,1,0,0,0,0,HOLD
+B_stop_input_blind + B_mirror_false_open + I_false_zero,0,255,255,0,0,1,0,0,HOLD
+B_stop_input_blind + B_mirror_false_open + I_missing,0,251,255,0,0,0,0,0,HOLD
+B_stop_input_blind + B_mirror_false_open + A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+B_stop_input_blind + B_mirror_false_open + B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+B_stop_input_blind + B_mirror_false_open + common_drive,1,255,226,0,0,0,0,0,HOLD
+B_stop_input_blind + B_mirror_false_open + bypass_supply,1,255,227,0,0,0,0,0,HOLD
+B_stop_input_blind + B_mirror_false_open + MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+B_stop_input_blind + I_false_zero + I_missing,0,251,253,0,0,0,0,0,HOLD
+B_stop_input_blind + I_false_zero + A_mirror_missing,0,254,253,0,0,0,0,0,HOLD
+B_stop_input_blind + I_false_zero + B_mirror_missing,0,253,253,0,0,0,0,0,HOLD
+B_stop_input_blind + I_false_zero + common_drive,1,255,228,0,0,0,0,0,HOLD
+B_stop_input_blind + I_false_zero + bypass_supply,1,255,229,0,0,0,0,0,HOLD
+B_stop_input_blind + I_false_zero + MCU_stuck_request,0,255,253,1,0,0,0,0,HOLD
+B_stop_input_blind + I_missing + A_mirror_missing,0,250,253,0,0,0,0,0,HOLD
+B_stop_input_blind + I_missing + B_mirror_missing,0,249,253,0,0,0,0,0,HOLD
+B_stop_input_blind + I_missing + common_drive,1,251,224,0,0,0,0,0,HOLD
+B_stop_input_blind + I_missing + bypass_supply,1,251,225,0,0,0,0,0,HOLD
+B_stop_input_blind + I_missing + MCU_stuck_request,0,251,253,1,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_missing + B_mirror_missing,0,252,253,0,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_missing + common_drive,1,254,224,0,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_missing + bypass_supply,1,254,225,0,0,0,0,0,HOLD
+B_stop_input_blind + A_mirror_missing + MCU_stuck_request,0,254,253,1,0,0,0,0,HOLD
+B_stop_input_blind + B_mirror_missing + common_drive,1,253,224,0,0,0,0,0,HOLD
+B_stop_input_blind + B_mirror_missing + bypass_supply,1,253,225,0,0,0,0,0,HOLD
+B_stop_input_blind + B_mirror_missing + MCU_stuck_request,0,253,253,1,0,0,0,0,HOLD
+B_stop_input_blind + common_drive + bypass_supply,1,255,224,0,0,0,0,0,HOLD
+B_stop_input_blind + common_drive + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD
+B_stop_input_blind + bypass_supply + MCU_stuck_request,1,255,225,1,0,0,0,0,HOLD
+A_mirror_false_open + B_mirror_false_open + I_false_zero,0,255,255,0,0,1,0,0,HOLD
+A_mirror_false_open + B_mirror_false_open + I_missing,0,251,255,0,0,0,0,0,HOLD
+A_mirror_false_open + B_mirror_false_open + A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+A_mirror_false_open + B_mirror_false_open + B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+A_mirror_false_open + B_mirror_false_open + common_drive,1,255,227,0,0,0,0,0,HOLD
+A_mirror_false_open + B_mirror_false_open + bypass_supply,1,255,227,0,0,0,0,0,HOLD
+A_mirror_false_open + B_mirror_false_open + MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+A_mirror_false_open + I_false_zero + I_missing,0,251,255,0,0,0,0,0,HOLD
+A_mirror_false_open + I_false_zero + A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+A_mirror_false_open + I_false_zero + B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+A_mirror_false_open + I_false_zero + common_drive,1,255,229,0,0,0,0,0,HOLD
+A_mirror_false_open + I_false_zero + bypass_supply,1,255,231,0,1,0,0,0,HOLD
+A_mirror_false_open + I_false_zero + MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+A_mirror_false_open + I_missing + A_mirror_missing,0,250,255,0,0,0,0,0,HOLD
+A_mirror_false_open + I_missing + B_mirror_missing,0,249,255,0,0,0,0,0,HOLD
+A_mirror_false_open + I_missing + common_drive,1,251,225,0,0,0,0,0,HOLD
+A_mirror_false_open + I_missing + bypass_supply,1,251,227,0,0,0,0,0,HOLD
+A_mirror_false_open + I_missing + MCU_stuck_request,0,251,255,1,0,0,0,0,HOLD
+A_mirror_false_open + A_mirror_missing + B_mirror_missing,0,252,255,0,0,0,0,0,HOLD
+A_mirror_false_open + A_mirror_missing + common_drive,1,254,225,0,0,0,0,0,HOLD
+A_mirror_false_open + A_mirror_missing + bypass_supply,1,254,227,0,0,0,0,0,HOLD
+A_mirror_false_open + A_mirror_missing + MCU_stuck_request,0,254,255,1,0,0,0,0,HOLD
+A_mirror_false_open + B_mirror_missing + common_drive,1,253,225,0,0,0,0,0,HOLD
+A_mirror_false_open + B_mirror_missing + bypass_supply,1,253,227,0,0,0,0,0,HOLD
+A_mirror_false_open + B_mirror_missing + MCU_stuck_request,0,253,255,1,0,0,0,0,HOLD
+A_mirror_false_open + common_drive + bypass_supply,1,255,225,0,0,0,0,0,HOLD
+A_mirror_false_open + common_drive + MCU_stuck_request,1,255,225,1,0,0,0,0,HOLD
+A_mirror_false_open + bypass_supply + MCU_stuck_request,1,255,227,1,0,0,0,0,HOLD
+B_mirror_false_open + I_false_zero + I_missing,0,251,255,0,0,0,0,0,HOLD
+B_mirror_false_open + I_false_zero + A_mirror_missing,0,254,255,0,0,0,0,0,HOLD
+B_mirror_false_open + I_false_zero + B_mirror_missing,0,253,255,0,0,0,0,0,HOLD
+B_mirror_false_open + I_false_zero + common_drive,1,255,230,0,0,0,0,0,HOLD
+B_mirror_false_open + I_false_zero + bypass_supply,1,255,231,0,1,0,0,0,HOLD
+B_mirror_false_open + I_false_zero + MCU_stuck_request,0,255,255,1,0,0,0,0,HOLD
+B_mirror_false_open + I_missing + A_mirror_missing,0,250,255,0,0,0,0,0,HOLD
+B_mirror_false_open + I_missing + B_mirror_missing,0,249,255,0,0,0,0,0,HOLD
+B_mirror_false_open + I_missing + common_drive,1,251,226,0,0,0,0,0,HOLD
+B_mirror_false_open + I_missing + bypass_supply,1,251,227,0,0,0,0,0,HOLD
+B_mirror_false_open + I_missing + MCU_stuck_request,0,251,255,1,0,0,0,0,HOLD
+B_mirror_false_open + A_mirror_missing + B_mirror_missing,0,252,255,0,0,0,0,0,HOLD
+B_mirror_false_open + A_mirror_missing + common_drive,1,254,226,0,0,0,0,0,HOLD
+B_mirror_false_open + A_mirror_missing + bypass_supply,1,254,227,0,0,0,0,0,HOLD
+B_mirror_false_open + A_mirror_missing + MCU_stuck_request,0,254,255,1,0,0,0,0,HOLD
+B_mirror_false_open + B_mirror_missing + common_drive,1,253,226,0,0,0,0,0,HOLD
+B_mirror_false_open + B_mirror_missing + bypass_supply,1,253,227,0,0,0,0,0,HOLD
+B_mirror_false_open + B_mirror_missing + MCU_stuck_request,0,253,255,1,0,0,0,0,HOLD
+B_mirror_false_open + common_drive + bypass_supply,1,255,226,0,0,0,0,0,HOLD
+B_mirror_false_open + common_drive + MCU_stuck_request,1,255,226,1,0,0,0,0,HOLD
+B_mirror_false_open + bypass_supply + MCU_stuck_request,1,255,227,1,0,0,0,0,HOLD
+I_false_zero + I_missing + A_mirror_missing,0,250,255,0,0,0,0,0,HOLD
+I_false_zero + I_missing + B_mirror_missing,0,249,255,0,0,0,0,0,HOLD
+I_false_zero + I_missing + common_drive,1,251,228,0,0,0,0,0,HOLD
+I_false_zero + I_missing + bypass_supply,1,251,231,0,0,0,0,0,HOLD
+I_false_zero + I_missing + MCU_stuck_request,0,251,255,1,0,0,0,0,HOLD
+I_false_zero + A_mirror_missing + B_mirror_missing,0,252,255,0,0,0,0,0,HOLD
+I_false_zero + A_mirror_missing + common_drive,1,254,228,0,0,0,0,0,HOLD
+I_false_zero + A_mirror_missing + bypass_supply,1,254,231,0,0,0,0,0,HOLD
+I_false_zero + A_mirror_missing + MCU_stuck_request,0,254,255,1,0,0,0,0,HOLD
+I_false_zero + B_mirror_missing + common_drive,1,253,228,0,0,0,0,0,HOLD
+I_false_zero + B_mirror_missing + bypass_supply,1,253,231,0,0,0,0,0,HOLD
+I_false_zero + B_mirror_missing + MCU_stuck_request,0,253,255,1,0,0,0,0,HOLD
+I_false_zero + common_drive + bypass_supply,1,255,228,0,0,0,0,0,HOLD
+I_false_zero + common_drive + MCU_stuck_request,1,255,228,1,0,0,0,0,HOLD
+I_false_zero + bypass_supply + MCU_stuck_request,1,255,231,1,1,0,0,0,HOLD
+I_missing + A_mirror_missing + B_mirror_missing,0,248,255,0,0,0,0,0,HOLD
+I_missing + A_mirror_missing + common_drive,1,250,224,0,0,0,0,0,HOLD
+I_missing + A_mirror_missing + bypass_supply,1,250,227,0,0,0,0,0,HOLD
+I_missing + A_mirror_missing + MCU_stuck_request,0,250,255,1,0,0,0,0,HOLD
+I_missing + B_mirror_missing + common_drive,1,249,224,0,0,0,0,0,HOLD
+I_missing + B_mirror_missing + bypass_supply,1,249,227,0,0,0,0,0,HOLD
+I_missing + B_mirror_missing + MCU_stuck_request,0,249,255,1,0,0,0,0,HOLD
+I_missing + common_drive + bypass_supply,1,251,224,0,0,0,0,0,HOLD
+I_missing + common_drive + MCU_stuck_request,1,251,224,1,0,0,0,0,HOLD
+I_missing + bypass_supply + MCU_stuck_request,1,251,227,1,0,0,0,0,HOLD
+A_mirror_missing + B_mirror_missing + common_drive,1,252,224,0,0,0,0,0,HOLD
+A_mirror_missing + B_mirror_missing + bypass_supply,1,252,227,0,0,0,0,0,HOLD
+A_mirror_missing + B_mirror_missing + MCU_stuck_request,0,252,255,1,0,0,0,0,HOLD
+A_mirror_missing + common_drive + bypass_supply,1,254,224,0,0,0,0,0,HOLD
+A_mirror_missing + common_drive + MCU_stuck_request,1,254,224,1,0,0,0,0,HOLD
+A_mirror_missing + bypass_supply + MCU_stuck_request,1,254,227,1,0,0,0,0,HOLD
+B_mirror_missing + common_drive + bypass_supply,1,253,224,0,0,0,0,0,HOLD
+B_mirror_missing + common_drive + MCU_stuck_request,1,253,224,1,0,0,0,0,HOLD
+B_mirror_missing + bypass_supply + MCU_stuck_request,1,253,227,1,0,0,0,0,HOLD
+common_drive + bypass_supply + MCU_stuck_request,1,255,224,1,0,0,0,0,HOLD

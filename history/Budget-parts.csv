@@ -1,0 +1,297 @@
+﻿Board,Ref,Candidate,Basis,Pack size,Pack INR,Unit INR,Listing date checked,Source,Units used per placement
+S1,U1,STM32G030K8T6,Listed,1,225.41,225.41,2026-12-24,https://www.digikey.in/en/products/detail/stmicroelectronics/STM32G030K8T6/10326689,1
+S1,C1,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,C2,4u7 0805,Allowance,1,12.0,12.0,,,1
+S1,C3,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,J1,5V AUX,Allowance,1,60.0,60.0,,,1
+S1,D1,SS14,Proxy incl GST,1,8.0,8.0,2026-12-24,https://robu.in/product/1-month-warranty-1017/,1
+S1,C4,2u2 0805,Allowance,1,12.0,12.0,,,1
+S1,U2,TLV75533PDBVR,Listed,1,43.0,43.0,2026-12-23,https://www.digikey.in/en/products/detail/texas-instruments/TLV75533PDBVR/9356541,1
+S1,C5,4u7 0805,Allowance,1,12.0,12.0,,,1
+S1,C6,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,U3,ISO1410DWR,Listed,1,469.1,469.1,2026-12-23,https://www.mouser.in/en/ProductDetail/Texas-Instruments/ISO1410DWR?qs=w%2Fv1CP2dgqrJfwtyNZbC2Q%3D%3D,1
+S1,C7,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,C29,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,R1,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,J2,ISO LINK,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,4
+S1,D2,SM712-02HTG,Listed,1,127.66,127.66,2026-12-23,https://www.mouser.in/en/ProductDetail/Littelfuse/SM712-02HTG?qs=aGgfWYEhH7lQgBVBPCUDkw%3D%3D,1
+S1,R2,120R 1206,Allowance,1,2.0,2.0,,,1
+S1,J3,SWD,Allowance,1,60.0,60.0,,,1
+S1,J4,V1 SEC,Allowance,1,60.0,60.0,,,1
+S1,R10,10k 0.1% 0805,Allowance,1,15.0,15.0,,,1
+S1,R11,1k 0.1% 0805,Allowance,1,15.0,15.0,,,1
+S1,C10,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,J5,I1 SEC,Allowance,1,60.0,60.0,,,1
+S1,R12,1k8 0.1% 0805,Allowance,1,15,15,,,1
+S1,C11,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,R13,1k8 0.1% 0805,Allowance,1,15,15,,,1
+S1,U4,TLV9001IDBVR,Listed,1,43.95,43.95,2026-12-23,https://www.digikey.in/en/products/detail/texas-instruments/TLV9001IDBVR/9746184,1
+S1,C8,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,R3,10k 1% 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,R4,10k 1% 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,C9,1u 0805,Proxy plus GST,10,9.0,0.9,2026-12-24,https://www.electroncomponents.com/1000nf-50v--1uf-0805-471-ceramic-capacitor-smd,1
+S1,R5,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,R6,10k 1% 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,RT1,10k B3435 0805,Allowance,1,35.0,35.0,,,1
+S1,C16,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,R7,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+S1,D3,RUN GN,Allowance,1,10.0,10.0,,,1
+S1,TP1,Bare pad - DNI,DNI,1,0.0,0.0,,,1
+S1,TP2,Bare pad - DNI,DNI,1,0.0,0.0,,,1
+S1,TP3,Bare pad - DNI,DNI,1,0.0,0.0,,,1
+S1,J10,LTE UART,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,4
+S1,J11,SAFETY IO,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,5
+S1,J12,PANEL,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,5
+S1,R22,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,R23,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,R24,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+S1,R25,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,R26,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,R27,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,R28,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,R29,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,R30,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,MD1,Waveshare SIM7600G-H 4G Module SMA,Listed,1,10288.0,10288.0,2026-12-23,https://hubtronics.in/electronics/peripheral-modules/sim7600g-h-4g-module-b-sma?limit=75&order=DESC&sort=pd.name,1
+S1,J20,LTE 5V,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+S1,C20,22u 0805,Allowance,1,12.0,12.0,,,1
+S1,C21,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,Q2,2N7002,Listed,1,13.05,13.05,2026-12-23,https://www.mouser.in/en/ProductDetail/Diotec-Semiconductor/2N7002?qs=OlC7AqGiEDmcCpiykpS%252BnA%3D%3D,1
+S1,J21,TEMP LOOP,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+S1,R31,100R 0.1% 1206,Allowance,1,15.0,15.0,,,1
+S1,R36,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+S1,C22,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,J22,DEPTH LOOP,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+S1,R32,100R 0.1% 1206,Allowance,1,15.0,15.0,,,1
+S1,R37,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+S1,C23,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,J23,TANK LOOP,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+S1,R33,100R 0.1% 1206,Allowance,1,15.0,15.0,,,1
+S1,R38,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+S1,C24,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,J24,FLOW LOOP,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+S1,R34,100R 0.1% 1206,Allowance,1,15.0,15.0,,,1
+S1,R39,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+S1,C25,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,J25,PRESS LOOP,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+S1,R35,100R 0.1% 1206,Allowance,1,15.0,15.0,,,1
+S1,R40,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+S1,C26,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,U5,ADS1115IDGSR,Listed,1,504.5,504.5,2026-12-23,https://www.digikey.in/en/products/detail/texas-instruments/ADS1115IDGSR/296-38849-1-ND/5142969,1
+S1,C27,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,U6,ADS1115IDGSR,Listed,1,504.5,504.5,2026-12-23,https://www.digikey.in/en/products/detail/texas-instruments/ADS1115IDGSR/296-38849-1-ND/5142969,1
+S1,C28,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,R41,4k7 0805,Proxy plus GST,10,4.5,0.45,2026-12-24,https://www.electroncomponents.com/4.7k-4k7-ohm-smd-resistor-0805-package,1
+S1,R42,4k7 0805,Proxy plus GST,10,4.5,0.45,2026-12-24,https://www.electroncomponents.com/4.7k-4k7-ohm-smd-resistor-0805-package,1
+S1,Q3,2N7002,Listed,1,13.05,13.05,2026-12-23,https://www.mouser.in/en/ProductDetail/Diotec-Semiconductor/2N7002?qs=OlC7AqGiEDmcCpiykpS%252BnA%3D%3D,1
+S1,R43,330R 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/330e-330-ohm-smd-resistor-0805-package,1
+S1,U7,TLP222A,Allowance,1,250.0,250.0,,,1
+S1,J26,RUN IO,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+S1,Q4,2N7002,Listed,1,13.05,13.05,2026-12-23,https://www.mouser.in/en/ProductDetail/Diotec-Semiconductor/2N7002?qs=OlC7AqGiEDmcCpiykpS%252BnA%3D%3D,1
+S1,R44,330R 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/330e-330-ohm-smd-resistor-0805-package,1
+S1,U8,TLP222A,Allowance,1,250.0,250.0,,,1
+S1,J27,PERMIT IO,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+S1,R45,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,U9,24LC256-I/SN,Listed,1,110.83,110.83,2026-12-23,https://www.mouser.in/en/ProductDetail/Microchip-Technology/24LC256-I-SN?qs=XNV0BZVlaZFRtjzs8l%2BLRw%3D%3D,1
+S1,C30,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,U10,TPS3828-33DBVR,Listed,1,75.48,75.48,2026-12-23,https://www.mouser.in/en/ProductDetail/Texas-Instruments/TPS3828-33DBVR?qs=zwk82MlA57bHNcMUTEMxAg%3D%3D,1
+S1,C31,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,R46,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,J28,PWR STATUS,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,5
+S1,R50,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+S1,R54,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,C34,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,R51,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+S1,R55,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,C35,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,R52,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+S1,R56,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,C36,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+S1,R53,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+S1,R57,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+S1,C37,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,U1,STM32G030K8T6,Listed,1,225.41,225.41,2026-12-24,https://www.digikey.in/en/products/detail/stmicroelectronics/STM32G030K8T6/10326689,1
+T3,C1,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,C2,4u7 0805,Allowance,1,12.0,12.0,,,1
+T3,C3,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,J1,5V AUX,Allowance,1,60.0,60.0,,,1
+T3,D1,SS14,Proxy incl GST,1,8.0,8.0,2026-12-24,https://robu.in/product/1-month-warranty-1017/,1
+T3,C4,2u2 0805,Allowance,1,12.0,12.0,,,1
+T3,U2,TLV75533PDBVR,Listed,1,43.0,43.0,2026-12-23,https://www.digikey.in/en/products/detail/texas-instruments/TLV75533PDBVR/9356541,1
+T3,C5,4u7 0805,Allowance,1,12.0,12.0,,,1
+T3,C6,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,U3,ISO1410DWR,Listed,1,469.1,469.1,2026-12-23,https://www.mouser.in/en/ProductDetail/Texas-Instruments/ISO1410DWR?qs=w%2Fv1CP2dgqrJfwtyNZbC2Q%3D%3D,1
+T3,C7,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,C29,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,R1,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,J2,ISO LINK,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,4
+T3,D2,SM712-02HTG,Listed,1,127.66,127.66,2026-12-23,https://www.mouser.in/en/ProductDetail/Littelfuse/SM712-02HTG?qs=aGgfWYEhH7lQgBVBPCUDkw%3D%3D,1
+T3,R2,120R 1206,Allowance,1,2.0,2.0,,,1
+T3,J3,SWD,Allowance,1,60.0,60.0,,,1
+T3,J4,V1 SEC,Allowance,1,60.0,60.0,,,1
+T3,R10,10k 0.1% 0805,Allowance,1,15.0,15.0,,,1
+T3,R11,1k 0.1% 0805,Allowance,1,15.0,15.0,,,1
+T3,C10,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,J5,I1 SEC,Allowance,1,60.0,60.0,,,1
+T3,R12,1k8 0.1% 0805,Allowance,1,15,15,,,1
+T3,C11,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,R13,1k8 0.1% 0805,Allowance,1,15,15,,,1
+T3,J6,V2 SEC,Allowance,1,60.0,60.0,,,1
+T3,R14,10k 0.1% 0805,Allowance,1,15.0,15.0,,,1
+T3,R15,1k 0.1% 0805,Allowance,1,15.0,15.0,,,1
+T3,C12,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,J7,I2 SEC,Allowance,1,60.0,60.0,,,1
+T3,R16,1k8 0.1% 0805,Allowance,1,15,15,,,1
+T3,C13,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,R17,1k8 0.1% 0805,Allowance,1,15,15,,,1
+T3,J8,V3 SEC,Allowance,1,60.0,60.0,,,1
+T3,R18,10k 0.1% 0805,Allowance,1,15.0,15.0,,,1
+T3,R19,1k 0.1% 0805,Allowance,1,15.0,15.0,,,1
+T3,C14,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,J9,I3 SEC,Allowance,1,60.0,60.0,,,1
+T3,R20,1k8 0.1% 0805,Allowance,1,15,15,,,1
+T3,C15,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,R21,1k8 0.1% 0805,Allowance,1,15,15,,,1
+T3,U4,TLV9001IDBVR,Listed,1,43.95,43.95,2026-12-23,https://www.digikey.in/en/products/detail/texas-instruments/TLV9001IDBVR/9746184,1
+T3,C8,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,R3,10k 1% 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,R4,10k 1% 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,C9,1u 0805,Proxy plus GST,10,9.0,0.9,2026-12-24,https://www.electroncomponents.com/1000nf-50v--1uf-0805-471-ceramic-capacitor-smd,1
+T3,R5,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,R6,10k 1% 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,RT1,10k B3435 0805,Allowance,1,35.0,35.0,,,1
+T3,C16,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,R7,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+T3,D3,RUN GN,Allowance,1,10.0,10.0,,,1
+T3,TP1,Bare pad - DNI,DNI,1,0.0,0.0,,,1
+T3,TP2,Bare pad - DNI,DNI,1,0.0,0.0,,,1
+T3,TP3,Bare pad - DNI,DNI,1,0.0,0.0,,,1
+T3,J10,LTE UART,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,4
+T3,J11,SAFETY IO,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,5
+T3,J12,PANEL,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,5
+T3,R22,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,R23,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,R24,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+T3,R25,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,R26,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,R27,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,R28,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,R29,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,R30,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,MD1,Waveshare SIM7600G-H 4G Module SMA,Listed,1,10288.0,10288.0,2026-12-23,https://hubtronics.in/electronics/peripheral-modules/sim7600g-h-4g-module-b-sma?limit=75&order=DESC&sort=pd.name,1
+T3,J20,LTE 5V,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+T3,C20,22u 0805,Allowance,1,12.0,12.0,,,1
+T3,C21,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,Q2,2N7002,Listed,1,13.05,13.05,2026-12-23,https://www.mouser.in/en/ProductDetail/Diotec-Semiconductor/2N7002?qs=OlC7AqGiEDmcCpiykpS%252BnA%3D%3D,1
+T3,J21,TEMP LOOP,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+T3,R31,100R 0.1% 1206,Allowance,1,15.0,15.0,,,1
+T3,R36,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+T3,C22,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,J22,DEPTH LOOP,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+T3,R32,100R 0.1% 1206,Allowance,1,15.0,15.0,,,1
+T3,R37,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+T3,C23,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,J23,TANK LOOP,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+T3,R33,100R 0.1% 1206,Allowance,1,15.0,15.0,,,1
+T3,R38,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+T3,C24,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,J24,FLOW LOOP,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+T3,R34,100R 0.1% 1206,Allowance,1,15.0,15.0,,,1
+T3,R39,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+T3,C25,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,J25,PRESS LOOP,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+T3,R35,100R 0.1% 1206,Allowance,1,15.0,15.0,,,1
+T3,R40,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+T3,C26,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,U5,ADS1115IDGSR,Listed,1,504.5,504.5,2026-12-23,https://www.digikey.in/en/products/detail/texas-instruments/ADS1115IDGSR/296-38849-1-ND/5142969,1
+T3,C27,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,U6,ADS1115IDGSR,Listed,1,504.5,504.5,2026-12-23,https://www.digikey.in/en/products/detail/texas-instruments/ADS1115IDGSR/296-38849-1-ND/5142969,1
+T3,C28,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,R41,4k7 0805,Proxy plus GST,10,4.5,0.45,2026-12-24,https://www.electroncomponents.com/4.7k-4k7-ohm-smd-resistor-0805-package,1
+T3,R42,4k7 0805,Proxy plus GST,10,4.5,0.45,2026-12-24,https://www.electroncomponents.com/4.7k-4k7-ohm-smd-resistor-0805-package,1
+T3,Q3,2N7002,Listed,1,13.05,13.05,2026-12-23,https://www.mouser.in/en/ProductDetail/Diotec-Semiconductor/2N7002?qs=OlC7AqGiEDmcCpiykpS%252BnA%3D%3D,1
+T3,R43,330R 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/330e-330-ohm-smd-resistor-0805-package,1
+T3,U7,TLP222A,Allowance,1,250.0,250.0,,,1
+T3,J26,RUN IO,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+T3,Q4,2N7002,Listed,1,13.05,13.05,2026-12-23,https://www.mouser.in/en/ProductDetail/Diotec-Semiconductor/2N7002?qs=OlC7AqGiEDmcCpiykpS%252BnA%3D%3D,1
+T3,R44,330R 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/330e-330-ohm-smd-resistor-0805-package,1
+T3,U8,TLP222A,Allowance,1,250.0,250.0,,,1
+T3,J27,PERMIT IO,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+T3,R45,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,U9,24LC256-I/SN,Listed,1,110.83,110.83,2026-12-23,https://www.mouser.in/en/ProductDetail/Microchip-Technology/24LC256-I-SN?qs=XNV0BZVlaZFRtjzs8l%2BLRw%3D%3D,1
+T3,C30,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,U10,TPS3828-33DBVR,Listed,1,75.48,75.48,2026-12-23,https://www.mouser.in/en/ProductDetail/Texas-Instruments/TPS3828-33DBVR?qs=zwk82MlA57bHNcMUTEMxAg%3D%3D,1
+T3,C31,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,R46,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,J28,PWR STATUS,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,5
+T3,R50,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+T3,R54,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,C34,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,R51,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+T3,R55,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,C35,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,R52,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+T3,R56,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,C36,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+T3,R53,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+T3,R57,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+T3,C37,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,U1,STM32G030K8T6,Listed,1,225.41,225.41,2026-12-24,https://www.digikey.in/en/products/detail/stmicroelectronics/STM32G030K8T6/10326689,1
+RX,C1,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,C2,4u7 0805,Allowance,1,12.0,12.0,,,1
+RX,C3,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,J1,5V AUX,Allowance,1,60.0,60.0,,,1
+RX,D1,SS14,Proxy incl GST,1,8.0,8.0,2026-12-24,https://robu.in/product/1-month-warranty-1017/,1
+RX,C4,2u2 0805,Allowance,1,12.0,12.0,,,1
+RX,U2,TLV75533PDBVR,Listed,1,43.0,43.0,2026-12-23,https://www.digikey.in/en/products/detail/texas-instruments/TLV75533PDBVR/9356541,1
+RX,C5,4u7 0805,Allowance,1,12.0,12.0,,,1
+RX,C6,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,J3,SWD,Allowance,1,60.0,60.0,,,1
+RX,DS1,NX4832T035,Listed,1,4187.82,4187.82,2026-12-25,https://www.dnatechindia.com/buy-led-oled-glcd-alpha-numeric-lcd-display-india/nextion-tft-touch-serial-hmi-display/nextion-3-5-inch-tft-touch-display-buy-india.html,1
+RX,C8,10u 0805,Allowance,1,12.0,12.0,,,1
+RX,C9,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,R3,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+RX,R4,100R 0805,Allowance,1,2.0,2.0,,,1
+RX,SW1,6x6 momentary NO 2-lead pitch 6.5 verify,Allowance,1,20.0,20.0,,,1
+RX,R10,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+RX,C10,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,SW2,6x6 momentary NO 2-lead pitch 6.5 verify,Allowance,1,20.0,20.0,,,1
+RX,R11,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+RX,C11,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,SW3,6x6 momentary NO 2-lead pitch 6.5 verify,Allowance,1,20.0,20.0,,,1
+RX,R12,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+RX,C12,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,J4,LTE UART,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,3
+RX,J5,UPS E,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,4
+RX,R5,4k7 0805,Proxy plus GST,10,4.5,0.45,2026-12-24,https://www.electroncomponents.com/4.7k-4k7-ohm-smd-resistor-0805-package,1
+RX,R6,4k7 0805,Proxy plus GST,10,4.5,0.45,2026-12-24,https://www.electroncomponents.com/4.7k-4k7-ohm-smd-resistor-0805-package,1
+RX,J6,POWER IO,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,4
+RX,R7,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+RX,R8,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+RX,R9,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+RX,Q1,2N7002,Listed,1,13.05,13.05,2026-12-23,https://www.mouser.in/en/ProductDetail/Diotec-Semiconductor/2N7002?qs=OlC7AqGiEDmcCpiykpS%252BnA%3D%3D,1
+RX,BZ1,"Active piezo 5V 12 mm 7.6 mm pitch, verify current",Allowance,1,80.0,80.0,,,1
+RX,C13,4u7 0805,Allowance,1,12.0,12.0,,,1
+RX,D3,RUN GN,Allowance,1,10.0,10.0,,,1
+RX,R13,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+RX,D4,FAULT RD,Allowance,1,10.0,10.0,,,1
+RX,R14,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+RX,TP1,Bare pad - DNI,DNI,1,0.0,0.0,,,1
+RX,TP2,Bare pad - DNI,DNI,1,0.0,0.0,,,1
+RX,TP3,Bare pad - DNI,DNI,1,0.0,0.0,,,1
+RX,MD1,Waveshare SIM7600G-H 4G Module SMA,Listed,1,10288.0,10288.0,2026-12-23,https://hubtronics.in/electronics/peripheral-modules/sim7600g-h-4g-module-b-sma?limit=75&order=DESC&sort=pd.name,1
+RX,J20,LTE 5V,Proxy per pin plus GST,40,4.9,0.1225,2026-12-24,https://www.electroncomponents.com/40-pin-break-away-male-header,2
+RX,C20,22u 0805,Allowance,1,12.0,12.0,,,1
+RX,C21,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,Q2,2N7002,Listed,1,13.05,13.05,2026-12-23,https://www.mouser.in/en/ProductDetail/Diotec-Semiconductor/2N7002?qs=OlC7AqGiEDmcCpiykpS%252BnA%3D%3D,1
+RX,U9,24LC256-I/SN,Listed,1,110.83,110.83,2026-12-23,https://www.mouser.in/en/ProductDetail/Microchip-Technology/24LC256-I-SN?qs=XNV0BZVlaZFRtjzs8l%2BLRw%3D%3D,1
+RX,C30,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,U10,TPS3828-33DBVR,Listed,1,75.48,75.48,2026-12-23,https://www.mouser.in/en/ProductDetail/Texas-Instruments/TPS3828-33DBVR?qs=zwk82MlA57bHNcMUTEMxAg%3D%3D,1
+RX,C31,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,R46,10k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/Mini-Components/smd-components/10k-ohm-smd-resistor-0805-1-10pcs-pack,1
+RX,R47,1k 0805,Proxy plus GST,10,4.9,0.49,2026-12-24,https://www.electroncomponents.com/1k-ohm-smd-resistor-0805-package,1
+RX,U11,SN74LVC1G17DBVR,Listed,1,14.18,14.18,2026-12-23,https://www.digikey.in/en/products/detail/texas-instruments/SN74LVC1G17DBVR/389051,1
+RX,C32,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,U12,SN74AHCT1G125DBVR,Listed,1,13.32,13.32,2026-12-23,https://www.digikey.in/en/products/detail/texas-instruments/SN74AHCT1G125DBVR/376028,1
+RX,C33,100n 0805,Proxy MRP incl tax,10,23.6,2.36,2026-12-24,https://www.electronicscomp.com/100nf-50v-smd-capacitor-0805-package,1
+RX,R48,47k 0805,Proxy plus GST,10,5.0,0.5,2026-12-24,https://www.electroncomponents.com/47k-ohm-smd-resistor-0805-package,1
+RX,EXTERNAL,UPS HAT E,Listed,1,3649.0,3649.0,2026-12-23,https://hubtronics.in/ups-hat-e?limit=24&order=DESC&page=14&sort=p.price&tag=waveshare,1

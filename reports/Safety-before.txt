@@ -1,0 +1,16 @@
+S1
+FAIL reset cannot cause tank restart
+FAIL same-session replay after power loss
+FAIL unqualified stop evidence
+FAIL interlock loss is unknown
+FAIL unqualified running evidence
+FAIL lost current after prior run confirmation
+FAIL zero rest rejects request
+T3
+FAIL reset cannot cause tank restart
+FAIL same-session replay after power loss
+FAIL unqualified stop evidence
+FAIL interlock loss is unknown
+FAIL unqualified running evidence
+FAIL lost current after prior run confirmation
+FAIL zero rest rejects request

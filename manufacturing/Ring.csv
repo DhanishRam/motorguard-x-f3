@@ -1,0 +1,1966 @@
+Board,Feature,Land_mm,Drill_mm,Offset_um,Radial_growth_um,Residual_um,At_75um
+S1,J1.1,1.8,1,50,25,325.0,Within model
+S1,J1.1,1.8,1,75,25,300.0,Within model
+S1,J1.1,1.8,1,100,25,275.0,Within model
+S1,J1.2,1.8,1,50,25,325.0,Within model
+S1,J1.2,1.8,1,75,25,300.0,Within model
+S1,J1.2,1.8,1,100,25,275.0,Within model
+S1,J2.1,1.8,1,50,25,325.0,Within model
+S1,J2.1,1.8,1,75,25,300.0,Within model
+S1,J2.1,1.8,1,100,25,275.0,Within model
+S1,J2.2,1.8,1,50,25,325.0,Within model
+S1,J2.2,1.8,1,75,25,300.0,Within model
+S1,J2.2,1.8,1,100,25,275.0,Within model
+S1,J2.3,1.8,1,50,25,325.0,Within model
+S1,J2.3,1.8,1,75,25,300.0,Within model
+S1,J2.3,1.8,1,100,25,275.0,Within model
+S1,J2.4,1.8,1,50,25,325.0,Within model
+S1,J2.4,1.8,1,75,25,300.0,Within model
+S1,J2.4,1.8,1,100,25,275.0,Within model
+S1,J3.1,1.8,1,50,25,325.0,Within model
+S1,J3.1,1.8,1,75,25,300.0,Within model
+S1,J3.1,1.8,1,100,25,275.0,Within model
+S1,J3.2,1.8,1,50,25,325.0,Within model
+S1,J3.2,1.8,1,75,25,300.0,Within model
+S1,J3.2,1.8,1,100,25,275.0,Within model
+S1,J3.3,1.8,1,50,25,325.0,Within model
+S1,J3.3,1.8,1,75,25,300.0,Within model
+S1,J3.3,1.8,1,100,25,275.0,Within model
+S1,J3.4,1.8,1,50,25,325.0,Within model
+S1,J3.4,1.8,1,75,25,300.0,Within model
+S1,J3.4,1.8,1,100,25,275.0,Within model
+S1,J3.5,1.8,1,50,25,325.0,Within model
+S1,J3.5,1.8,1,75,25,300.0,Within model
+S1,J3.5,1.8,1,100,25,275.0,Within model
+S1,J4.1,1.8,1,50,25,325.0,Within model
+S1,J4.1,1.8,1,75,25,300.0,Within model
+S1,J4.1,1.8,1,100,25,275.0,Within model
+S1,J4.2,1.8,1,50,25,325.0,Within model
+S1,J4.2,1.8,1,75,25,300.0,Within model
+S1,J4.2,1.8,1,100,25,275.0,Within model
+S1,J5.1,1.8,1,50,25,325.0,Within model
+S1,J5.1,1.8,1,75,25,300.0,Within model
+S1,J5.1,1.8,1,100,25,275.0,Within model
+S1,J5.2,1.8,1,50,25,325.0,Within model
+S1,J5.2,1.8,1,75,25,300.0,Within model
+S1,J5.2,1.8,1,100,25,275.0,Within model
+S1,J10.1,1.8,1,50,25,325.0,Within model
+S1,J10.1,1.8,1,75,25,300.0,Within model
+S1,J10.1,1.8,1,100,25,275.0,Within model
+S1,J10.2,1.8,1,50,25,325.0,Within model
+S1,J10.2,1.8,1,75,25,300.0,Within model
+S1,J10.2,1.8,1,100,25,275.0,Within model
+S1,J10.3,1.8,1,50,25,325.0,Within model
+S1,J10.3,1.8,1,75,25,300.0,Within model
+S1,J10.3,1.8,1,100,25,275.0,Within model
+S1,J10.4,1.8,1,50,25,325.0,Within model
+S1,J10.4,1.8,1,75,25,300.0,Within model
+S1,J10.4,1.8,1,100,25,275.0,Within model
+S1,J11.1,1.8,1,50,25,325.0,Within model
+S1,J11.1,1.8,1,75,25,300.0,Within model
+S1,J11.1,1.8,1,100,25,275.0,Within model
+S1,J11.2,1.8,1,50,25,325.0,Within model
+S1,J11.2,1.8,1,75,25,300.0,Within model
+S1,J11.2,1.8,1,100,25,275.0,Within model
+S1,J11.3,1.8,1,50,25,325.0,Within model
+S1,J11.3,1.8,1,75,25,300.0,Within model
+S1,J11.3,1.8,1,100,25,275.0,Within model
+S1,J11.4,1.8,1,50,25,325.0,Within model
+S1,J11.4,1.8,1,75,25,300.0,Within model
+S1,J11.4,1.8,1,100,25,275.0,Within model
+S1,J11.5,1.8,1,50,25,325.0,Within model
+S1,J11.5,1.8,1,75,25,300.0,Within model
+S1,J11.5,1.8,1,100,25,275.0,Within model
+S1,J12.1,1.8,1,50,25,325.0,Within model
+S1,J12.1,1.8,1,75,25,300.0,Within model
+S1,J12.1,1.8,1,100,25,275.0,Within model
+S1,J12.2,1.8,1,50,25,325.0,Within model
+S1,J12.2,1.8,1,75,25,300.0,Within model
+S1,J12.2,1.8,1,100,25,275.0,Within model
+S1,J12.3,1.8,1,50,25,325.0,Within model
+S1,J12.3,1.8,1,75,25,300.0,Within model
+S1,J12.3,1.8,1,100,25,275.0,Within model
+S1,J12.4,1.8,1,50,25,325.0,Within model
+S1,J12.4,1.8,1,75,25,300.0,Within model
+S1,J12.4,1.8,1,100,25,275.0,Within model
+S1,J12.5,1.8,1,50,25,325.0,Within model
+S1,J12.5,1.8,1,75,25,300.0,Within model
+S1,J12.5,1.8,1,100,25,275.0,Within model
+S1,MD1.1,1.85,1.05,50,25,325.0,Within model
+S1,MD1.1,1.85,1.05,75,25,300.0,Within model
+S1,MD1.1,1.85,1.05,100,25,275.0,Within model
+S1,MD1.2,1.85,1.05,50,25,325.0,Within model
+S1,MD1.2,1.85,1.05,75,25,300.0,Within model
+S1,MD1.2,1.85,1.05,100,25,275.0,Within model
+S1,MD1.3,1.85,1.05,50,25,325.0,Within model
+S1,MD1.3,1.85,1.05,75,25,300.0,Within model
+S1,MD1.3,1.85,1.05,100,25,275.0,Within model
+S1,MD1.4,1.85,1.05,50,25,325.0,Within model
+S1,MD1.4,1.85,1.05,75,25,300.0,Within model
+S1,MD1.4,1.85,1.05,100,25,275.0,Within model
+S1,MD1.5,1.85,1.05,50,25,325.0,Within model
+S1,MD1.5,1.85,1.05,75,25,300.0,Within model
+S1,MD1.5,1.85,1.05,100,25,275.0,Within model
+S1,MD1.6,1.85,1.05,50,25,325.0,Within model
+S1,MD1.6,1.85,1.05,75,25,300.0,Within model
+S1,MD1.6,1.85,1.05,100,25,275.0,Within model
+S1,MD1.7,1.85,1.05,50,25,325.0,Within model
+S1,MD1.7,1.85,1.05,75,25,300.0,Within model
+S1,MD1.7,1.85,1.05,100,25,275.0,Within model
+S1,MD1.8,1.85,1.05,50,25,325.0,Within model
+S1,MD1.8,1.85,1.05,75,25,300.0,Within model
+S1,MD1.8,1.85,1.05,100,25,275.0,Within model
+S1,MD1.9,1.85,1.05,50,25,325.0,Within model
+S1,MD1.9,1.85,1.05,75,25,300.0,Within model
+S1,MD1.9,1.85,1.05,100,25,275.0,Within model
+S1,MD1.10,1.85,1.05,50,25,325.0,Within model
+S1,MD1.10,1.85,1.05,75,25,300.0,Within model
+S1,MD1.10,1.85,1.05,100,25,275.0,Within model
+S1,MD1.11,1.85,1.05,50,25,325.0,Within model
+S1,MD1.11,1.85,1.05,75,25,300.0,Within model
+S1,MD1.11,1.85,1.05,100,25,275.0,Within model
+S1,MD1.12,1.85,1.05,50,25,325.0,Within model
+S1,MD1.12,1.85,1.05,75,25,300.0,Within model
+S1,MD1.12,1.85,1.05,100,25,275.0,Within model
+S1,MD1.13,1.85,1.05,50,25,325.0,Within model
+S1,MD1.13,1.85,1.05,75,25,300.0,Within model
+S1,MD1.13,1.85,1.05,100,25,275.0,Within model
+S1,MD1.14,1.85,1.05,50,25,325.0,Within model
+S1,MD1.14,1.85,1.05,75,25,300.0,Within model
+S1,MD1.14,1.85,1.05,100,25,275.0,Within model
+S1,MD1.15,1.85,1.05,50,25,325.0,Within model
+S1,MD1.15,1.85,1.05,75,25,300.0,Within model
+S1,MD1.15,1.85,1.05,100,25,275.0,Within model
+S1,MD1.16,1.85,1.05,50,25,325.0,Within model
+S1,MD1.16,1.85,1.05,75,25,300.0,Within model
+S1,MD1.16,1.85,1.05,100,25,275.0,Within model
+S1,MD1.17,1.85,1.05,50,25,325.0,Within model
+S1,MD1.17,1.85,1.05,75,25,300.0,Within model
+S1,MD1.17,1.85,1.05,100,25,275.0,Within model
+S1,MD1.18,1.85,1.05,50,25,325.0,Within model
+S1,MD1.18,1.85,1.05,75,25,300.0,Within model
+S1,MD1.18,1.85,1.05,100,25,275.0,Within model
+S1,MD1.19,1.85,1.05,50,25,325.0,Within model
+S1,MD1.19,1.85,1.05,75,25,300.0,Within model
+S1,MD1.19,1.85,1.05,100,25,275.0,Within model
+S1,MD1.20,1.85,1.05,50,25,325.0,Within model
+S1,MD1.20,1.85,1.05,75,25,300.0,Within model
+S1,MD1.20,1.85,1.05,100,25,275.0,Within model
+S1,MD1.21,1.85,1.05,50,25,325.0,Within model
+S1,MD1.21,1.85,1.05,75,25,300.0,Within model
+S1,MD1.21,1.85,1.05,100,25,275.0,Within model
+S1,MD1.22,1.85,1.05,50,25,325.0,Within model
+S1,MD1.22,1.85,1.05,75,25,300.0,Within model
+S1,MD1.22,1.85,1.05,100,25,275.0,Within model
+S1,MD1.23,1.85,1.05,50,25,325.0,Within model
+S1,MD1.23,1.85,1.05,75,25,300.0,Within model
+S1,MD1.23,1.85,1.05,100,25,275.0,Within model
+S1,MD1.24,1.85,1.05,50,25,325.0,Within model
+S1,MD1.24,1.85,1.05,75,25,300.0,Within model
+S1,MD1.24,1.85,1.05,100,25,275.0,Within model
+S1,MD1.25,1.85,1.05,50,25,325.0,Within model
+S1,MD1.25,1.85,1.05,75,25,300.0,Within model
+S1,MD1.25,1.85,1.05,100,25,275.0,Within model
+S1,MD1.26,1.85,1.05,50,25,325.0,Within model
+S1,MD1.26,1.85,1.05,75,25,300.0,Within model
+S1,MD1.26,1.85,1.05,100,25,275.0,Within model
+S1,J20.1,1.8,1,50,25,325.0,Within model
+S1,J20.1,1.8,1,75,25,300.0,Within model
+S1,J20.1,1.8,1,100,25,275.0,Within model
+S1,J20.2,1.8,1,50,25,325.0,Within model
+S1,J20.2,1.8,1,75,25,300.0,Within model
+S1,J20.2,1.8,1,100,25,275.0,Within model
+S1,J21.1,1.8,1,50,25,325.0,Within model
+S1,J21.1,1.8,1,75,25,300.0,Within model
+S1,J21.1,1.8,1,100,25,275.0,Within model
+S1,J21.2,1.8,1,50,25,325.0,Within model
+S1,J21.2,1.8,1,75,25,300.0,Within model
+S1,J21.2,1.8,1,100,25,275.0,Within model
+S1,J22.1,1.8,1,50,25,325.0,Within model
+S1,J22.1,1.8,1,75,25,300.0,Within model
+S1,J22.1,1.8,1,100,25,275.0,Within model
+S1,J22.2,1.8,1,50,25,325.0,Within model
+S1,J22.2,1.8,1,75,25,300.0,Within model
+S1,J22.2,1.8,1,100,25,275.0,Within model
+S1,J23.1,1.8,1,50,25,325.0,Within model
+S1,J23.1,1.8,1,75,25,300.0,Within model
+S1,J23.1,1.8,1,100,25,275.0,Within model
+S1,J23.2,1.8,1,50,25,325.0,Within model
+S1,J23.2,1.8,1,75,25,300.0,Within model
+S1,J23.2,1.8,1,100,25,275.0,Within model
+S1,J24.1,1.8,1,50,25,325.0,Within model
+S1,J24.1,1.8,1,75,25,300.0,Within model
+S1,J24.1,1.8,1,100,25,275.0,Within model
+S1,J24.2,1.8,1,50,25,325.0,Within model
+S1,J24.2,1.8,1,75,25,300.0,Within model
+S1,J24.2,1.8,1,100,25,275.0,Within model
+S1,J25.1,1.8,1,50,25,325.0,Within model
+S1,J25.1,1.8,1,75,25,300.0,Within model
+S1,J25.1,1.8,1,100,25,275.0,Within model
+S1,J25.2,1.8,1,50,25,325.0,Within model
+S1,J25.2,1.8,1,75,25,300.0,Within model
+S1,J25.2,1.8,1,100,25,275.0,Within model
+S1,U7.1,1.8,0.9,50,25,375.0,Within model
+S1,U7.1,1.8,0.9,75,25,350.0,Within model
+S1,U7.1,1.8,0.9,100,25,325.0,Within model
+S1,U7.2,1.8,0.9,50,25,375.0,Within model
+S1,U7.2,1.8,0.9,75,25,350.0,Within model
+S1,U7.2,1.8,0.9,100,25,325.0,Within model
+S1,U7.3,1.8,0.9,50,25,375.0,Within model
+S1,U7.3,1.8,0.9,75,25,350.0,Within model
+S1,U7.3,1.8,0.9,100,25,325.0,Within model
+S1,U7.4,1.8,0.9,50,25,375.0,Within model
+S1,U7.4,1.8,0.9,75,25,350.0,Within model
+S1,U7.4,1.8,0.9,100,25,325.0,Within model
+S1,J26.1,1.8,1,50,25,325.0,Within model
+S1,J26.1,1.8,1,75,25,300.0,Within model
+S1,J26.1,1.8,1,100,25,275.0,Within model
+S1,J26.2,1.8,1,50,25,325.0,Within model
+S1,J26.2,1.8,1,75,25,300.0,Within model
+S1,J26.2,1.8,1,100,25,275.0,Within model
+S1,U8.1,1.8,0.9,50,25,375.0,Within model
+S1,U8.1,1.8,0.9,75,25,350.0,Within model
+S1,U8.1,1.8,0.9,100,25,325.0,Within model
+S1,U8.2,1.8,0.9,50,25,375.0,Within model
+S1,U8.2,1.8,0.9,75,25,350.0,Within model
+S1,U8.2,1.8,0.9,100,25,325.0,Within model
+S1,U8.3,1.8,0.9,50,25,375.0,Within model
+S1,U8.3,1.8,0.9,75,25,350.0,Within model
+S1,U8.3,1.8,0.9,100,25,325.0,Within model
+S1,U8.4,1.8,0.9,50,25,375.0,Within model
+S1,U8.4,1.8,0.9,75,25,350.0,Within model
+S1,U8.4,1.8,0.9,100,25,325.0,Within model
+S1,J27.1,1.8,1,50,25,325.0,Within model
+S1,J27.1,1.8,1,75,25,300.0,Within model
+S1,J27.1,1.8,1,100,25,275.0,Within model
+S1,J27.2,1.8,1,50,25,325.0,Within model
+S1,J27.2,1.8,1,75,25,300.0,Within model
+S1,J27.2,1.8,1,100,25,275.0,Within model
+S1,J28.1,1.8,1,50,25,325.0,Within model
+S1,J28.1,1.8,1,75,25,300.0,Within model
+S1,J28.1,1.8,1,100,25,275.0,Within model
+S1,J28.2,1.8,1,50,25,325.0,Within model
+S1,J28.2,1.8,1,75,25,300.0,Within model
+S1,J28.2,1.8,1,100,25,275.0,Within model
+S1,J28.3,1.8,1,50,25,325.0,Within model
+S1,J28.3,1.8,1,75,25,300.0,Within model
+S1,J28.3,1.8,1,100,25,275.0,Within model
+S1,J28.4,1.8,1,50,25,325.0,Within model
+S1,J28.4,1.8,1,75,25,300.0,Within model
+S1,J28.4,1.8,1,100,25,275.0,Within model
+S1,J28.5,1.8,1,50,25,325.0,Within model
+S1,J28.5,1.8,1,75,25,300.0,Within model
+S1,J28.5,1.8,1,100,25,275.0,Within model
+S1,Via-1,0.65,0.3,50,25,100.0,Within model
+S1,Via-1,0.65,0.3,75,25,75.0,Within model
+S1,Via-1,0.65,0.3,100,25,50.0,Review
+S1,Via-2,0.65,0.3,50,25,100.0,Within model
+S1,Via-2,0.65,0.3,75,25,75.0,Within model
+S1,Via-2,0.65,0.3,100,25,50.0,Review
+S1,Via-3,0.65,0.3,50,25,100.0,Within model
+S1,Via-3,0.65,0.3,75,25,75.0,Within model
+S1,Via-3,0.65,0.3,100,25,50.0,Review
+S1,Via-4,0.65,0.3,50,25,100.0,Within model
+S1,Via-4,0.65,0.3,75,25,75.0,Within model
+S1,Via-4,0.65,0.3,100,25,50.0,Review
+S1,Via-5,0.65,0.3,50,25,100.0,Within model
+S1,Via-5,0.65,0.3,75,25,75.0,Within model
+S1,Via-5,0.65,0.3,100,25,50.0,Review
+S1,Via-6,0.65,0.3,50,25,100.0,Within model
+S1,Via-6,0.65,0.3,75,25,75.0,Within model
+S1,Via-6,0.65,0.3,100,25,50.0,Review
+S1,Via-7,0.65,0.3,50,25,100.0,Within model
+S1,Via-7,0.65,0.3,75,25,75.0,Within model
+S1,Via-7,0.65,0.3,100,25,50.0,Review
+S1,Via-8,0.65,0.3,50,25,100.0,Within model
+S1,Via-8,0.65,0.3,75,25,75.0,Within model
+S1,Via-8,0.65,0.3,100,25,50.0,Review
+S1,Via-9,0.65,0.3,50,25,100.0,Within model
+S1,Via-9,0.65,0.3,75,25,75.0,Within model
+S1,Via-9,0.65,0.3,100,25,50.0,Review
+S1,Via-10,0.65,0.3,50,25,100.0,Within model
+S1,Via-10,0.65,0.3,75,25,75.0,Within model
+S1,Via-10,0.65,0.3,100,25,50.0,Review
+S1,Via-11,0.65,0.3,50,25,100.0,Within model
+S1,Via-11,0.65,0.3,75,25,75.0,Within model
+S1,Via-11,0.65,0.3,100,25,50.0,Review
+S1,Via-12,0.65,0.3,50,25,100.0,Within model
+S1,Via-12,0.65,0.3,75,25,75.0,Within model
+S1,Via-12,0.65,0.3,100,25,50.0,Review
+S1,Via-13,0.65,0.3,50,25,100.0,Within model
+S1,Via-13,0.65,0.3,75,25,75.0,Within model
+S1,Via-13,0.65,0.3,100,25,50.0,Review
+S1,Via-14,0.65,0.3,50,25,100.0,Within model
+S1,Via-14,0.65,0.3,75,25,75.0,Within model
+S1,Via-14,0.65,0.3,100,25,50.0,Review
+S1,Via-15,0.65,0.3,50,25,100.0,Within model
+S1,Via-15,0.65,0.3,75,25,75.0,Within model
+S1,Via-15,0.65,0.3,100,25,50.0,Review
+S1,Via-16,0.65,0.3,50,25,100.0,Within model
+S1,Via-16,0.65,0.3,75,25,75.0,Within model
+S1,Via-16,0.65,0.3,100,25,50.0,Review
+S1,Via-17,0.65,0.3,50,25,100.0,Within model
+S1,Via-17,0.65,0.3,75,25,75.0,Within model
+S1,Via-17,0.65,0.3,100,25,50.0,Review
+S1,Via-18,0.65,0.3,50,25,100.0,Within model
+S1,Via-18,0.65,0.3,75,25,75.0,Within model
+S1,Via-18,0.65,0.3,100,25,50.0,Review
+S1,Via-19,0.65,0.3,50,25,100.0,Within model
+S1,Via-19,0.65,0.3,75,25,75.0,Within model
+S1,Via-19,0.65,0.3,100,25,50.0,Review
+S1,Via-20,0.65,0.3,50,25,100.0,Within model
+S1,Via-20,0.65,0.3,75,25,75.0,Within model
+S1,Via-20,0.65,0.3,100,25,50.0,Review
+S1,Via-21,0.65,0.3,50,25,100.0,Within model
+S1,Via-21,0.65,0.3,75,25,75.0,Within model
+S1,Via-21,0.65,0.3,100,25,50.0,Review
+S1,Via-22,0.65,0.3,50,25,100.0,Within model
+S1,Via-22,0.65,0.3,75,25,75.0,Within model
+S1,Via-22,0.65,0.3,100,25,50.0,Review
+S1,Via-23,0.65,0.3,50,25,100.0,Within model
+S1,Via-23,0.65,0.3,75,25,75.0,Within model
+S1,Via-23,0.65,0.3,100,25,50.0,Review
+S1,Via-24,0.65,0.3,50,25,100.0,Within model
+S1,Via-24,0.65,0.3,75,25,75.0,Within model
+S1,Via-24,0.65,0.3,100,25,50.0,Review
+S1,Via-25,0.65,0.3,50,25,100.0,Within model
+S1,Via-25,0.65,0.3,75,25,75.0,Within model
+S1,Via-25,0.65,0.3,100,25,50.0,Review
+S1,Via-26,0.65,0.3,50,25,100.0,Within model
+S1,Via-26,0.65,0.3,75,25,75.0,Within model
+S1,Via-26,0.65,0.3,100,25,50.0,Review
+S1,Via-27,0.65,0.3,50,25,100.0,Within model
+S1,Via-27,0.65,0.3,75,25,75.0,Within model
+S1,Via-27,0.65,0.3,100,25,50.0,Review
+S1,Via-28,0.65,0.3,50,25,100.0,Within model
+S1,Via-28,0.65,0.3,75,25,75.0,Within model
+S1,Via-28,0.65,0.3,100,25,50.0,Review
+S1,Via-29,0.65,0.3,50,25,100.0,Within model
+S1,Via-29,0.65,0.3,75,25,75.0,Within model
+S1,Via-29,0.65,0.3,100,25,50.0,Review
+S1,Via-30,0.65,0.3,50,25,100.0,Within model
+S1,Via-30,0.65,0.3,75,25,75.0,Within model
+S1,Via-30,0.65,0.3,100,25,50.0,Review
+S1,Via-31,0.65,0.3,50,25,100.0,Within model
+S1,Via-31,0.65,0.3,75,25,75.0,Within model
+S1,Via-31,0.65,0.3,100,25,50.0,Review
+S1,Via-32,0.65,0.3,50,25,100.0,Within model
+S1,Via-32,0.65,0.3,75,25,75.0,Within model
+S1,Via-32,0.65,0.3,100,25,50.0,Review
+S1,Via-33,0.65,0.3,50,25,100.0,Within model
+S1,Via-33,0.65,0.3,75,25,75.0,Within model
+S1,Via-33,0.65,0.3,100,25,50.0,Review
+S1,Via-34,0.65,0.3,50,25,100.0,Within model
+S1,Via-34,0.65,0.3,75,25,75.0,Within model
+S1,Via-34,0.65,0.3,100,25,50.0,Review
+S1,Via-35,0.65,0.3,50,25,100.0,Within model
+S1,Via-35,0.65,0.3,75,25,75.0,Within model
+S1,Via-35,0.65,0.3,100,25,50.0,Review
+S1,Via-36,0.65,0.3,50,25,100.0,Within model
+S1,Via-36,0.65,0.3,75,25,75.0,Within model
+S1,Via-36,0.65,0.3,100,25,50.0,Review
+S1,Via-37,0.65,0.3,50,25,100.0,Within model
+S1,Via-37,0.65,0.3,75,25,75.0,Within model
+S1,Via-37,0.65,0.3,100,25,50.0,Review
+S1,Via-38,0.65,0.3,50,25,100.0,Within model
+S1,Via-38,0.65,0.3,75,25,75.0,Within model
+S1,Via-38,0.65,0.3,100,25,50.0,Review
+S1,Via-39,0.65,0.3,50,25,100.0,Within model
+S1,Via-39,0.65,0.3,75,25,75.0,Within model
+S1,Via-39,0.65,0.3,100,25,50.0,Review
+S1,Via-40,0.65,0.3,50,25,100.0,Within model
+S1,Via-40,0.65,0.3,75,25,75.0,Within model
+S1,Via-40,0.65,0.3,100,25,50.0,Review
+S1,Via-41,0.65,0.3,50,25,100.0,Within model
+S1,Via-41,0.65,0.3,75,25,75.0,Within model
+S1,Via-41,0.65,0.3,100,25,50.0,Review
+S1,Via-42,0.65,0.3,50,25,100.0,Within model
+S1,Via-42,0.65,0.3,75,25,75.0,Within model
+S1,Via-42,0.65,0.3,100,25,50.0,Review
+S1,Via-43,0.65,0.3,50,25,100.0,Within model
+S1,Via-43,0.65,0.3,75,25,75.0,Within model
+S1,Via-43,0.65,0.3,100,25,50.0,Review
+S1,Via-44,0.65,0.3,50,25,100.0,Within model
+S1,Via-44,0.65,0.3,75,25,75.0,Within model
+S1,Via-44,0.65,0.3,100,25,50.0,Review
+S1,Via-45,0.65,0.3,50,25,100.0,Within model
+S1,Via-45,0.65,0.3,75,25,75.0,Within model
+S1,Via-45,0.65,0.3,100,25,50.0,Review
+S1,Via-46,0.65,0.3,50,25,100.0,Within model
+S1,Via-46,0.65,0.3,75,25,75.0,Within model
+S1,Via-46,0.65,0.3,100,25,50.0,Review
+S1,Via-47,0.65,0.3,50,25,100.0,Within model
+S1,Via-47,0.65,0.3,75,25,75.0,Within model
+S1,Via-47,0.65,0.3,100,25,50.0,Review
+S1,Via-48,0.65,0.3,50,25,100.0,Within model
+S1,Via-48,0.65,0.3,75,25,75.0,Within model
+S1,Via-48,0.65,0.3,100,25,50.0,Review
+S1,Via-49,0.65,0.3,50,25,100.0,Within model
+S1,Via-49,0.65,0.3,75,25,75.0,Within model
+S1,Via-49,0.65,0.3,100,25,50.0,Review
+S1,Via-50,0.65,0.3,50,25,100.0,Within model
+S1,Via-50,0.65,0.3,75,25,75.0,Within model
+S1,Via-50,0.65,0.3,100,25,50.0,Review
+S1,Via-51,0.65,0.3,50,25,100.0,Within model
+S1,Via-51,0.65,0.3,75,25,75.0,Within model
+S1,Via-51,0.65,0.3,100,25,50.0,Review
+S1,Via-52,0.65,0.3,50,25,100.0,Within model
+S1,Via-52,0.65,0.3,75,25,75.0,Within model
+S1,Via-52,0.65,0.3,100,25,50.0,Review
+S1,Via-53,0.65,0.3,50,25,100.0,Within model
+S1,Via-53,0.65,0.3,75,25,75.0,Within model
+S1,Via-53,0.65,0.3,100,25,50.0,Review
+S1,Via-54,0.65,0.3,50,25,100.0,Within model
+S1,Via-54,0.65,0.3,75,25,75.0,Within model
+S1,Via-54,0.65,0.3,100,25,50.0,Review
+S1,Via-55,0.65,0.3,50,25,100.0,Within model
+S1,Via-55,0.65,0.3,75,25,75.0,Within model
+S1,Via-55,0.65,0.3,100,25,50.0,Review
+S1,Via-56,0.65,0.3,50,25,100.0,Within model
+S1,Via-56,0.65,0.3,75,25,75.0,Within model
+S1,Via-56,0.65,0.3,100,25,50.0,Review
+S1,Via-57,0.65,0.3,50,25,100.0,Within model
+S1,Via-57,0.65,0.3,75,25,75.0,Within model
+S1,Via-57,0.65,0.3,100,25,50.0,Review
+S1,Via-58,0.65,0.3,50,25,100.0,Within model
+S1,Via-58,0.65,0.3,75,25,75.0,Within model
+S1,Via-58,0.65,0.3,100,25,50.0,Review
+S1,Via-59,0.65,0.3,50,25,100.0,Within model
+S1,Via-59,0.65,0.3,75,25,75.0,Within model
+S1,Via-59,0.65,0.3,100,25,50.0,Review
+S1,Via-60,0.65,0.3,50,25,100.0,Within model
+S1,Via-60,0.65,0.3,75,25,75.0,Within model
+S1,Via-60,0.65,0.3,100,25,50.0,Review
+S1,Via-61,0.65,0.3,50,25,100.0,Within model
+S1,Via-61,0.65,0.3,75,25,75.0,Within model
+S1,Via-61,0.65,0.3,100,25,50.0,Review
+S1,Via-62,0.65,0.3,50,25,100.0,Within model
+S1,Via-62,0.65,0.3,75,25,75.0,Within model
+S1,Via-62,0.65,0.3,100,25,50.0,Review
+S1,Via-63,0.65,0.3,50,25,100.0,Within model
+S1,Via-63,0.65,0.3,75,25,75.0,Within model
+S1,Via-63,0.65,0.3,100,25,50.0,Review
+S1,Via-64,0.65,0.3,50,25,100.0,Within model
+S1,Via-64,0.65,0.3,75,25,75.0,Within model
+S1,Via-64,0.65,0.3,100,25,50.0,Review
+S1,Via-65,0.65,0.3,50,25,100.0,Within model
+S1,Via-65,0.65,0.3,75,25,75.0,Within model
+S1,Via-65,0.65,0.3,100,25,50.0,Review
+S1,Via-66,0.65,0.3,50,25,100.0,Within model
+S1,Via-66,0.65,0.3,75,25,75.0,Within model
+S1,Via-66,0.65,0.3,100,25,50.0,Review
+S1,Via-67,0.65,0.3,50,25,100.0,Within model
+S1,Via-67,0.65,0.3,75,25,75.0,Within model
+S1,Via-67,0.65,0.3,100,25,50.0,Review
+S1,Via-68,0.65,0.3,50,25,100.0,Within model
+S1,Via-68,0.65,0.3,75,25,75.0,Within model
+S1,Via-68,0.65,0.3,100,25,50.0,Review
+S1,Via-69,0.65,0.3,50,25,100.0,Within model
+S1,Via-69,0.65,0.3,75,25,75.0,Within model
+S1,Via-69,0.65,0.3,100,25,50.0,Review
+S1,Via-70,0.65,0.3,50,25,100.0,Within model
+S1,Via-70,0.65,0.3,75,25,75.0,Within model
+S1,Via-70,0.65,0.3,100,25,50.0,Review
+S1,Via-71,0.65,0.3,50,25,100.0,Within model
+S1,Via-71,0.65,0.3,75,25,75.0,Within model
+S1,Via-71,0.65,0.3,100,25,50.0,Review
+S1,Via-72,0.65,0.3,50,25,100.0,Within model
+S1,Via-72,0.65,0.3,75,25,75.0,Within model
+S1,Via-72,0.65,0.3,100,25,50.0,Review
+S1,Via-73,0.65,0.3,50,25,100.0,Within model
+S1,Via-73,0.65,0.3,75,25,75.0,Within model
+S1,Via-73,0.65,0.3,100,25,50.0,Review
+S1,Via-74,0.65,0.3,50,25,100.0,Within model
+S1,Via-74,0.65,0.3,75,25,75.0,Within model
+S1,Via-74,0.65,0.3,100,25,50.0,Review
+S1,Via-75,0.65,0.3,50,25,100.0,Within model
+S1,Via-75,0.65,0.3,75,25,75.0,Within model
+S1,Via-75,0.65,0.3,100,25,50.0,Review
+S1,Via-76,0.65,0.3,50,25,100.0,Within model
+S1,Via-76,0.65,0.3,75,25,75.0,Within model
+S1,Via-76,0.65,0.3,100,25,50.0,Review
+S1,Via-77,0.65,0.3,50,25,100.0,Within model
+S1,Via-77,0.65,0.3,75,25,75.0,Within model
+S1,Via-77,0.65,0.3,100,25,50.0,Review
+S1,Via-78,0.65,0.3,50,25,100.0,Within model
+S1,Via-78,0.65,0.3,75,25,75.0,Within model
+S1,Via-78,0.65,0.3,100,25,50.0,Review
+S1,Via-79,0.65,0.3,50,25,100.0,Within model
+S1,Via-79,0.65,0.3,75,25,75.0,Within model
+S1,Via-79,0.65,0.3,100,25,50.0,Review
+S1,Via-80,0.65,0.3,50,25,100.0,Within model
+S1,Via-80,0.65,0.3,75,25,75.0,Within model
+S1,Via-80,0.65,0.3,100,25,50.0,Review
+S1,Via-81,0.65,0.3,50,25,100.0,Within model
+S1,Via-81,0.65,0.3,75,25,75.0,Within model
+S1,Via-81,0.65,0.3,100,25,50.0,Review
+S1,Via-82,0.65,0.3,50,25,100.0,Within model
+S1,Via-82,0.65,0.3,75,25,75.0,Within model
+S1,Via-82,0.65,0.3,100,25,50.0,Review
+S1,Via-83,0.65,0.3,50,25,100.0,Within model
+S1,Via-83,0.65,0.3,75,25,75.0,Within model
+S1,Via-83,0.65,0.3,100,25,50.0,Review
+S1,Via-84,0.65,0.3,50,25,100.0,Within model
+S1,Via-84,0.65,0.3,75,25,75.0,Within model
+S1,Via-84,0.65,0.3,100,25,50.0,Review
+S1,Via-85,0.65,0.3,50,25,100.0,Within model
+S1,Via-85,0.65,0.3,75,25,75.0,Within model
+S1,Via-85,0.65,0.3,100,25,50.0,Review
+S1,Via-86,0.65,0.3,50,25,100.0,Within model
+S1,Via-86,0.65,0.3,75,25,75.0,Within model
+S1,Via-86,0.65,0.3,100,25,50.0,Review
+S1,Via-87,0.65,0.3,50,25,100.0,Within model
+S1,Via-87,0.65,0.3,75,25,75.0,Within model
+S1,Via-87,0.65,0.3,100,25,50.0,Review
+S1,Via-88,0.65,0.3,50,25,100.0,Within model
+S1,Via-88,0.65,0.3,75,25,75.0,Within model
+S1,Via-88,0.65,0.3,100,25,50.0,Review
+S1,Via-89,0.65,0.3,50,25,100.0,Within model
+S1,Via-89,0.65,0.3,75,25,75.0,Within model
+S1,Via-89,0.65,0.3,100,25,50.0,Review
+S1,Via-90,0.65,0.3,50,25,100.0,Within model
+S1,Via-90,0.65,0.3,75,25,75.0,Within model
+S1,Via-90,0.65,0.3,100,25,50.0,Review
+S1,Via-91,0.65,0.3,50,25,100.0,Within model
+S1,Via-91,0.65,0.3,75,25,75.0,Within model
+S1,Via-91,0.65,0.3,100,25,50.0,Review
+S1,Via-92,0.65,0.3,50,25,100.0,Within model
+S1,Via-92,0.65,0.3,75,25,75.0,Within model
+S1,Via-92,0.65,0.3,100,25,50.0,Review
+S1,Via-93,0.65,0.3,50,25,100.0,Within model
+S1,Via-93,0.65,0.3,75,25,75.0,Within model
+S1,Via-93,0.65,0.3,100,25,50.0,Review
+S1,Via-94,0.65,0.3,50,25,100.0,Within model
+S1,Via-94,0.65,0.3,75,25,75.0,Within model
+S1,Via-94,0.65,0.3,100,25,50.0,Review
+S1,Via-95,0.65,0.3,50,25,100.0,Within model
+S1,Via-95,0.65,0.3,75,25,75.0,Within model
+S1,Via-95,0.65,0.3,100,25,50.0,Review
+S1,Via-96,0.65,0.3,50,25,100.0,Within model
+S1,Via-96,0.65,0.3,75,25,75.0,Within model
+S1,Via-96,0.65,0.3,100,25,50.0,Review
+S1,Via-97,0.65,0.3,50,25,100.0,Within model
+S1,Via-97,0.65,0.3,75,25,75.0,Within model
+S1,Via-97,0.65,0.3,100,25,50.0,Review
+S1,Via-98,0.65,0.3,50,25,100.0,Within model
+S1,Via-98,0.65,0.3,75,25,75.0,Within model
+S1,Via-98,0.65,0.3,100,25,50.0,Review
+S1,Via-99,0.65,0.3,50,25,100.0,Within model
+S1,Via-99,0.65,0.3,75,25,75.0,Within model
+S1,Via-99,0.65,0.3,100,25,50.0,Review
+S1,Via-100,0.65,0.3,50,25,100.0,Within model
+S1,Via-100,0.65,0.3,75,25,75.0,Within model
+S1,Via-100,0.65,0.3,100,25,50.0,Review
+S1,Via-101,0.65,0.3,50,25,100.0,Within model
+S1,Via-101,0.65,0.3,75,25,75.0,Within model
+S1,Via-101,0.65,0.3,100,25,50.0,Review
+S1,Via-102,0.65,0.3,50,25,100.0,Within model
+S1,Via-102,0.65,0.3,75,25,75.0,Within model
+S1,Via-102,0.65,0.3,100,25,50.0,Review
+S1,Via-103,0.65,0.3,50,25,100.0,Within model
+S1,Via-103,0.65,0.3,75,25,75.0,Within model
+S1,Via-103,0.65,0.3,100,25,50.0,Review
+S1,Via-104,0.65,0.3,50,25,100.0,Within model
+S1,Via-104,0.65,0.3,75,25,75.0,Within model
+S1,Via-104,0.65,0.3,100,25,50.0,Review
+S1,Via-105,0.65,0.3,50,25,100.0,Within model
+S1,Via-105,0.65,0.3,75,25,75.0,Within model
+S1,Via-105,0.65,0.3,100,25,50.0,Review
+S1,Via-106,0.65,0.3,50,25,100.0,Within model
+S1,Via-106,0.65,0.3,75,25,75.0,Within model
+S1,Via-106,0.65,0.3,100,25,50.0,Review
+S1,Via-107,0.65,0.3,50,25,100.0,Within model
+S1,Via-107,0.65,0.3,75,25,75.0,Within model
+S1,Via-107,0.65,0.3,100,25,50.0,Review
+S1,Via-108,0.65,0.3,50,25,100.0,Within model
+S1,Via-108,0.65,0.3,75,25,75.0,Within model
+S1,Via-108,0.65,0.3,100,25,50.0,Review
+S1,Via-109,0.65,0.3,50,25,100.0,Within model
+S1,Via-109,0.65,0.3,75,25,75.0,Within model
+S1,Via-109,0.65,0.3,100,25,50.0,Review
+S1,Via-110,0.65,0.3,50,25,100.0,Within model
+S1,Via-110,0.65,0.3,75,25,75.0,Within model
+S1,Via-110,0.65,0.3,100,25,50.0,Review
+S1,Via-111,0.65,0.3,50,25,100.0,Within model
+S1,Via-111,0.65,0.3,75,25,75.0,Within model
+S1,Via-111,0.65,0.3,100,25,50.0,Review
+S1,Via-112,0.65,0.3,50,25,100.0,Within model
+S1,Via-112,0.65,0.3,75,25,75.0,Within model
+S1,Via-112,0.65,0.3,100,25,50.0,Review
+S1,Via-113,0.65,0.3,50,25,100.0,Within model
+S1,Via-113,0.65,0.3,75,25,75.0,Within model
+S1,Via-113,0.65,0.3,100,25,50.0,Review
+S1,Via-114,0.65,0.3,50,25,100.0,Within model
+S1,Via-114,0.65,0.3,75,25,75.0,Within model
+S1,Via-114,0.65,0.3,100,25,50.0,Review
+S1,Via-115,0.65,0.3,50,25,100.0,Within model
+S1,Via-115,0.65,0.3,75,25,75.0,Within model
+S1,Via-115,0.65,0.3,100,25,50.0,Review
+S1,Via-116,0.65,0.3,50,25,100.0,Within model
+S1,Via-116,0.65,0.3,75,25,75.0,Within model
+S1,Via-116,0.65,0.3,100,25,50.0,Review
+S1,Via-117,0.65,0.3,50,25,100.0,Within model
+S1,Via-117,0.65,0.3,75,25,75.0,Within model
+S1,Via-117,0.65,0.3,100,25,50.0,Review
+S1,Via-118,0.65,0.3,50,25,100.0,Within model
+S1,Via-118,0.65,0.3,75,25,75.0,Within model
+S1,Via-118,0.65,0.3,100,25,50.0,Review
+S1,Via-119,0.65,0.3,50,25,100.0,Within model
+S1,Via-119,0.65,0.3,75,25,75.0,Within model
+S1,Via-119,0.65,0.3,100,25,50.0,Review
+S1,Via-120,0.65,0.3,50,25,100.0,Within model
+S1,Via-120,0.65,0.3,75,25,75.0,Within model
+S1,Via-120,0.65,0.3,100,25,50.0,Review
+S1,Via-121,0.65,0.3,50,25,100.0,Within model
+S1,Via-121,0.65,0.3,75,25,75.0,Within model
+S1,Via-121,0.65,0.3,100,25,50.0,Review
+S1,Via-122,0.65,0.3,50,25,100.0,Within model
+S1,Via-122,0.65,0.3,75,25,75.0,Within model
+S1,Via-122,0.65,0.3,100,25,50.0,Review
+S1,Via-123,0.65,0.3,50,25,100.0,Within model
+S1,Via-123,0.65,0.3,75,25,75.0,Within model
+S1,Via-123,0.65,0.3,100,25,50.0,Review
+S1,Via-124,0.65,0.3,50,25,100.0,Within model
+S1,Via-124,0.65,0.3,75,25,75.0,Within model
+S1,Via-124,0.65,0.3,100,25,50.0,Review
+S1,Via-125,0.65,0.3,50,25,100.0,Within model
+S1,Via-125,0.65,0.3,75,25,75.0,Within model
+S1,Via-125,0.65,0.3,100,25,50.0,Review
+S1,Via-126,0.65,0.3,50,25,100.0,Within model
+S1,Via-126,0.65,0.3,75,25,75.0,Within model
+S1,Via-126,0.65,0.3,100,25,50.0,Review
+S1,Via-127,0.65,0.3,50,25,100.0,Within model
+S1,Via-127,0.65,0.3,75,25,75.0,Within model
+S1,Via-127,0.65,0.3,100,25,50.0,Review
+S1,Via-128,0.65,0.3,50,25,100.0,Within model
+S1,Via-128,0.65,0.3,75,25,75.0,Within model
+S1,Via-128,0.65,0.3,100,25,50.0,Review
+S1,Via-129,0.65,0.3,50,25,100.0,Within model
+S1,Via-129,0.65,0.3,75,25,75.0,Within model
+S1,Via-129,0.65,0.3,100,25,50.0,Review
+S1,Via-130,0.65,0.3,50,25,100.0,Within model
+S1,Via-130,0.65,0.3,75,25,75.0,Within model
+S1,Via-130,0.65,0.3,100,25,50.0,Review
+S1,Via-131,0.65,0.3,50,25,100.0,Within model
+S1,Via-131,0.65,0.3,75,25,75.0,Within model
+S1,Via-131,0.65,0.3,100,25,50.0,Review
+S1,Via-132,0.65,0.3,50,25,100.0,Within model
+S1,Via-132,0.65,0.3,75,25,75.0,Within model
+S1,Via-132,0.65,0.3,100,25,50.0,Review
+S1,Via-133,0.65,0.3,50,25,100.0,Within model
+S1,Via-133,0.65,0.3,75,25,75.0,Within model
+S1,Via-133,0.65,0.3,100,25,50.0,Review
+S1,Via-134,0.65,0.3,50,25,100.0,Within model
+S1,Via-134,0.65,0.3,75,25,75.0,Within model
+S1,Via-134,0.65,0.3,100,25,50.0,Review
+S1,Via-135,0.65,0.3,50,25,100.0,Within model
+S1,Via-135,0.65,0.3,75,25,75.0,Within model
+S1,Via-135,0.65,0.3,100,25,50.0,Review
+S1,Via-136,0.65,0.3,50,25,100.0,Within model
+S1,Via-136,0.65,0.3,75,25,75.0,Within model
+S1,Via-136,0.65,0.3,100,25,50.0,Review
+S1,Via-137,0.65,0.3,50,25,100.0,Within model
+S1,Via-137,0.65,0.3,75,25,75.0,Within model
+S1,Via-137,0.65,0.3,100,25,50.0,Review
+S1,Via-138,0.65,0.3,50,25,100.0,Within model
+S1,Via-138,0.65,0.3,75,25,75.0,Within model
+S1,Via-138,0.65,0.3,100,25,50.0,Review
+S1,Via-139,0.65,0.3,50,25,100.0,Within model
+S1,Via-139,0.65,0.3,75,25,75.0,Within model
+S1,Via-139,0.65,0.3,100,25,50.0,Review
+S1,Via-140,0.65,0.3,50,25,100.0,Within model
+S1,Via-140,0.65,0.3,75,25,75.0,Within model
+S1,Via-140,0.65,0.3,100,25,50.0,Review
+S1,Via-141,0.65,0.3,50,25,100.0,Within model
+S1,Via-141,0.65,0.3,75,25,75.0,Within model
+S1,Via-141,0.65,0.3,100,25,50.0,Review
+S1,Via-142,0.65,0.3,50,25,100.0,Within model
+S1,Via-142,0.65,0.3,75,25,75.0,Within model
+S1,Via-142,0.65,0.3,100,25,50.0,Review
+S1,Via-143,0.65,0.3,50,25,100.0,Within model
+S1,Via-143,0.65,0.3,75,25,75.0,Within model
+S1,Via-143,0.65,0.3,100,25,50.0,Review
+S1,Via-144,0.65,0.3,50,25,100.0,Within model
+S1,Via-144,0.65,0.3,75,25,75.0,Within model
+S1,Via-144,0.65,0.3,100,25,50.0,Review
+S1,Via-145,0.65,0.3,50,25,100.0,Within model
+S1,Via-145,0.65,0.3,75,25,75.0,Within model
+S1,Via-145,0.65,0.3,100,25,50.0,Review
+S1,Via-146,0.65,0.3,50,25,100.0,Within model
+S1,Via-146,0.65,0.3,75,25,75.0,Within model
+S1,Via-146,0.65,0.3,100,25,50.0,Review
+S1,Via-147,0.65,0.3,50,25,100.0,Within model
+S1,Via-147,0.65,0.3,75,25,75.0,Within model
+S1,Via-147,0.65,0.3,100,25,50.0,Review
+S1,Via-148,0.65,0.3,50,25,100.0,Within model
+S1,Via-148,0.65,0.3,75,25,75.0,Within model
+S1,Via-148,0.65,0.3,100,25,50.0,Review
+S1,Via-149,0.65,0.3,50,25,100.0,Within model
+S1,Via-149,0.65,0.3,75,25,75.0,Within model
+S1,Via-149,0.65,0.3,100,25,50.0,Review
+S1,Via-150,0.65,0.3,50,25,100.0,Within model
+S1,Via-150,0.65,0.3,75,25,75.0,Within model
+S1,Via-150,0.65,0.3,100,25,50.0,Review
+S1,Via-151,0.65,0.3,50,25,100.0,Within model
+S1,Via-151,0.65,0.3,75,25,75.0,Within model
+S1,Via-151,0.65,0.3,100,25,50.0,Review
+S1,Via-152,0.65,0.3,50,25,100.0,Within model
+S1,Via-152,0.65,0.3,75,25,75.0,Within model
+S1,Via-152,0.65,0.3,100,25,50.0,Review
+S1,Via-153,0.65,0.3,50,25,100.0,Within model
+S1,Via-153,0.65,0.3,75,25,75.0,Within model
+S1,Via-153,0.65,0.3,100,25,50.0,Review
+S1,Via-154,0.65,0.3,50,25,100.0,Within model
+S1,Via-154,0.65,0.3,75,25,75.0,Within model
+S1,Via-154,0.65,0.3,100,25,50.0,Review
+S1,Via-155,0.65,0.3,50,25,100.0,Within model
+S1,Via-155,0.65,0.3,75,25,75.0,Within model
+S1,Via-155,0.65,0.3,100,25,50.0,Review
+S1,Via-156,0.65,0.3,50,25,100.0,Within model
+S1,Via-156,0.65,0.3,75,25,75.0,Within model
+S1,Via-156,0.65,0.3,100,25,50.0,Review
+S1,Via-157,0.65,0.3,50,25,100.0,Within model
+S1,Via-157,0.65,0.3,75,25,75.0,Within model
+S1,Via-157,0.65,0.3,100,25,50.0,Review
+S1,Via-158,0.65,0.3,50,25,100.0,Within model
+S1,Via-158,0.65,0.3,75,25,75.0,Within model
+S1,Via-158,0.65,0.3,100,25,50.0,Review
+S1,Via-159,0.65,0.3,50,25,100.0,Within model
+S1,Via-159,0.65,0.3,75,25,75.0,Within model
+S1,Via-159,0.65,0.3,100,25,50.0,Review
+S1,Via-160,0.65,0.3,50,25,100.0,Within model
+S1,Via-160,0.65,0.3,75,25,75.0,Within model
+S1,Via-160,0.65,0.3,100,25,50.0,Review
+S1,Via-161,0.65,0.3,50,25,100.0,Within model
+S1,Via-161,0.65,0.3,75,25,75.0,Within model
+S1,Via-161,0.65,0.3,100,25,50.0,Review
+T3,J1.1,1.8,1,50,25,325.0,Within model
+T3,J1.1,1.8,1,75,25,300.0,Within model
+T3,J1.1,1.8,1,100,25,275.0,Within model
+T3,J1.2,1.8,1,50,25,325.0,Within model
+T3,J1.2,1.8,1,75,25,300.0,Within model
+T3,J1.2,1.8,1,100,25,275.0,Within model
+T3,J2.1,1.8,1,50,25,325.0,Within model
+T3,J2.1,1.8,1,75,25,300.0,Within model
+T3,J2.1,1.8,1,100,25,275.0,Within model
+T3,J2.2,1.8,1,50,25,325.0,Within model
+T3,J2.2,1.8,1,75,25,300.0,Within model
+T3,J2.2,1.8,1,100,25,275.0,Within model
+T3,J2.3,1.8,1,50,25,325.0,Within model
+T3,J2.3,1.8,1,75,25,300.0,Within model
+T3,J2.3,1.8,1,100,25,275.0,Within model
+T3,J2.4,1.8,1,50,25,325.0,Within model
+T3,J2.4,1.8,1,75,25,300.0,Within model
+T3,J2.4,1.8,1,100,25,275.0,Within model
+T3,J3.1,1.8,1,50,25,325.0,Within model
+T3,J3.1,1.8,1,75,25,300.0,Within model
+T3,J3.1,1.8,1,100,25,275.0,Within model
+T3,J3.2,1.8,1,50,25,325.0,Within model
+T3,J3.2,1.8,1,75,25,300.0,Within model
+T3,J3.2,1.8,1,100,25,275.0,Within model
+T3,J3.3,1.8,1,50,25,325.0,Within model
+T3,J3.3,1.8,1,75,25,300.0,Within model
+T3,J3.3,1.8,1,100,25,275.0,Within model
+T3,J3.4,1.8,1,50,25,325.0,Within model
+T3,J3.4,1.8,1,75,25,300.0,Within model
+T3,J3.4,1.8,1,100,25,275.0,Within model
+T3,J3.5,1.8,1,50,25,325.0,Within model
+T3,J3.5,1.8,1,75,25,300.0,Within model
+T3,J3.5,1.8,1,100,25,275.0,Within model
+T3,J4.1,1.8,1,50,25,325.0,Within model
+T3,J4.1,1.8,1,75,25,300.0,Within model
+T3,J4.1,1.8,1,100,25,275.0,Within model
+T3,J4.2,1.8,1,50,25,325.0,Within model
+T3,J4.2,1.8,1,75,25,300.0,Within model
+T3,J4.2,1.8,1,100,25,275.0,Within model
+T3,J5.1,1.8,1,50,25,325.0,Within model
+T3,J5.1,1.8,1,75,25,300.0,Within model
+T3,J5.1,1.8,1,100,25,275.0,Within model
+T3,J5.2,1.8,1,50,25,325.0,Within model
+T3,J5.2,1.8,1,75,25,300.0,Within model
+T3,J5.2,1.8,1,100,25,275.0,Within model
+T3,J6.1,1.8,1,50,25,325.0,Within model
+T3,J6.1,1.8,1,75,25,300.0,Within model
+T3,J6.1,1.8,1,100,25,275.0,Within model
+T3,J6.2,1.8,1,50,25,325.0,Within model
+T3,J6.2,1.8,1,75,25,300.0,Within model
+T3,J6.2,1.8,1,100,25,275.0,Within model
+T3,J7.1,1.8,1,50,25,325.0,Within model
+T3,J7.1,1.8,1,75,25,300.0,Within model
+T3,J7.1,1.8,1,100,25,275.0,Within model
+T3,J7.2,1.8,1,50,25,325.0,Within model
+T3,J7.2,1.8,1,75,25,300.0,Within model
+T3,J7.2,1.8,1,100,25,275.0,Within model
+T3,J8.1,1.8,1,50,25,325.0,Within model
+T3,J8.1,1.8,1,75,25,300.0,Within model
+T3,J8.1,1.8,1,100,25,275.0,Within model
+T3,J8.2,1.8,1,50,25,325.0,Within model
+T3,J8.2,1.8,1,75,25,300.0,Within model
+T3,J8.2,1.8,1,100,25,275.0,Within model
+T3,J9.1,1.8,1,50,25,325.0,Within model
+T3,J9.1,1.8,1,75,25,300.0,Within model
+T3,J9.1,1.8,1,100,25,275.0,Within model
+T3,J9.2,1.8,1,50,25,325.0,Within model
+T3,J9.2,1.8,1,75,25,300.0,Within model
+T3,J9.2,1.8,1,100,25,275.0,Within model
+T3,J10.1,1.8,1,50,25,325.0,Within model
+T3,J10.1,1.8,1,75,25,300.0,Within model
+T3,J10.1,1.8,1,100,25,275.0,Within model
+T3,J10.2,1.8,1,50,25,325.0,Within model
+T3,J10.2,1.8,1,75,25,300.0,Within model
+T3,J10.2,1.8,1,100,25,275.0,Within model
+T3,J10.3,1.8,1,50,25,325.0,Within model
+T3,J10.3,1.8,1,75,25,300.0,Within model
+T3,J10.3,1.8,1,100,25,275.0,Within model
+T3,J10.4,1.8,1,50,25,325.0,Within model
+T3,J10.4,1.8,1,75,25,300.0,Within model
+T3,J10.4,1.8,1,100,25,275.0,Within model
+T3,J11.1,1.8,1,50,25,325.0,Within model
+T3,J11.1,1.8,1,75,25,300.0,Within model
+T3,J11.1,1.8,1,100,25,275.0,Within model
+T3,J11.2,1.8,1,50,25,325.0,Within model
+T3,J11.2,1.8,1,75,25,300.0,Within model
+T3,J11.2,1.8,1,100,25,275.0,Within model
+T3,J11.3,1.8,1,50,25,325.0,Within model
+T3,J11.3,1.8,1,75,25,300.0,Within model
+T3,J11.3,1.8,1,100,25,275.0,Within model
+T3,J11.4,1.8,1,50,25,325.0,Within model
+T3,J11.4,1.8,1,75,25,300.0,Within model
+T3,J11.4,1.8,1,100,25,275.0,Within model
+T3,J11.5,1.8,1,50,25,325.0,Within model
+T3,J11.5,1.8,1,75,25,300.0,Within model
+T3,J11.5,1.8,1,100,25,275.0,Within model
+T3,J12.1,1.8,1,50,25,325.0,Within model
+T3,J12.1,1.8,1,75,25,300.0,Within model
+T3,J12.1,1.8,1,100,25,275.0,Within model
+T3,J12.2,1.8,1,50,25,325.0,Within model
+T3,J12.2,1.8,1,75,25,300.0,Within model
+T3,J12.2,1.8,1,100,25,275.0,Within model
+T3,J12.3,1.8,1,50,25,325.0,Within model
+T3,J12.3,1.8,1,75,25,300.0,Within model
+T3,J12.3,1.8,1,100,25,275.0,Within model
+T3,J12.4,1.8,1,50,25,325.0,Within model
+T3,J12.4,1.8,1,75,25,300.0,Within model
+T3,J12.4,1.8,1,100,25,275.0,Within model
+T3,J12.5,1.8,1,50,25,325.0,Within model
+T3,J12.5,1.8,1,75,25,300.0,Within model
+T3,J12.5,1.8,1,100,25,275.0,Within model
+T3,MD1.1,1.85,1.05,50,25,325.0,Within model
+T3,MD1.1,1.85,1.05,75,25,300.0,Within model
+T3,MD1.1,1.85,1.05,100,25,275.0,Within model
+T3,MD1.2,1.85,1.05,50,25,325.0,Within model
+T3,MD1.2,1.85,1.05,75,25,300.0,Within model
+T3,MD1.2,1.85,1.05,100,25,275.0,Within model
+T3,MD1.3,1.85,1.05,50,25,325.0,Within model
+T3,MD1.3,1.85,1.05,75,25,300.0,Within model
+T3,MD1.3,1.85,1.05,100,25,275.0,Within model
+T3,MD1.4,1.85,1.05,50,25,325.0,Within model
+T3,MD1.4,1.85,1.05,75,25,300.0,Within model
+T3,MD1.4,1.85,1.05,100,25,275.0,Within model
+T3,MD1.5,1.85,1.05,50,25,325.0,Within model
+T3,MD1.5,1.85,1.05,75,25,300.0,Within model
+T3,MD1.5,1.85,1.05,100,25,275.0,Within model
+T3,MD1.6,1.85,1.05,50,25,325.0,Within model
+T3,MD1.6,1.85,1.05,75,25,300.0,Within model
+T3,MD1.6,1.85,1.05,100,25,275.0,Within model
+T3,MD1.7,1.85,1.05,50,25,325.0,Within model
+T3,MD1.7,1.85,1.05,75,25,300.0,Within model
+T3,MD1.7,1.85,1.05,100,25,275.0,Within model
+T3,MD1.8,1.85,1.05,50,25,325.0,Within model
+T3,MD1.8,1.85,1.05,75,25,300.0,Within model
+T3,MD1.8,1.85,1.05,100,25,275.0,Within model
+T3,MD1.9,1.85,1.05,50,25,325.0,Within model
+T3,MD1.9,1.85,1.05,75,25,300.0,Within model
+T3,MD1.9,1.85,1.05,100,25,275.0,Within model
+T3,MD1.10,1.85,1.05,50,25,325.0,Within model
+T3,MD1.10,1.85,1.05,75,25,300.0,Within model
+T3,MD1.10,1.85,1.05,100,25,275.0,Within model
+T3,MD1.11,1.85,1.05,50,25,325.0,Within model
+T3,MD1.11,1.85,1.05,75,25,300.0,Within model
+T3,MD1.11,1.85,1.05,100,25,275.0,Within model
+T3,MD1.12,1.85,1.05,50,25,325.0,Within model
+T3,MD1.12,1.85,1.05,75,25,300.0,Within model
+T3,MD1.12,1.85,1.05,100,25,275.0,Within model
+T3,MD1.13,1.85,1.05,50,25,325.0,Within model
+T3,MD1.13,1.85,1.05,75,25,300.0,Within model
+T3,MD1.13,1.85,1.05,100,25,275.0,Within model
+T3,MD1.14,1.85,1.05,50,25,325.0,Within model
+T3,MD1.14,1.85,1.05,75,25,300.0,Within model
+T3,MD1.14,1.85,1.05,100,25,275.0,Within model
+T3,MD1.15,1.85,1.05,50,25,325.0,Within model
+T3,MD1.15,1.85,1.05,75,25,300.0,Within model
+T3,MD1.15,1.85,1.05,100,25,275.0,Within model
+T3,MD1.16,1.85,1.05,50,25,325.0,Within model
+T3,MD1.16,1.85,1.05,75,25,300.0,Within model
+T3,MD1.16,1.85,1.05,100,25,275.0,Within model
+T3,MD1.17,1.85,1.05,50,25,325.0,Within model
+T3,MD1.17,1.85,1.05,75,25,300.0,Within model
+T3,MD1.17,1.85,1.05,100,25,275.0,Within model
+T3,MD1.18,1.85,1.05,50,25,325.0,Within model
+T3,MD1.18,1.85,1.05,75,25,300.0,Within model
+T3,MD1.18,1.85,1.05,100,25,275.0,Within model
+T3,MD1.19,1.85,1.05,50,25,325.0,Within model
+T3,MD1.19,1.85,1.05,75,25,300.0,Within model
+T3,MD1.19,1.85,1.05,100,25,275.0,Within model
+T3,MD1.20,1.85,1.05,50,25,325.0,Within model
+T3,MD1.20,1.85,1.05,75,25,300.0,Within model
+T3,MD1.20,1.85,1.05,100,25,275.0,Within model
+T3,MD1.21,1.85,1.05,50,25,325.0,Within model
+T3,MD1.21,1.85,1.05,75,25,300.0,Within model
+T3,MD1.21,1.85,1.05,100,25,275.0,Within model
+T3,MD1.22,1.85,1.05,50,25,325.0,Within model
+T3,MD1.22,1.85,1.05,75,25,300.0,Within model
+T3,MD1.22,1.85,1.05,100,25,275.0,Within model
+T3,MD1.23,1.85,1.05,50,25,325.0,Within model
+T3,MD1.23,1.85,1.05,75,25,300.0,Within model
+T3,MD1.23,1.85,1.05,100,25,275.0,Within model
+T3,MD1.24,1.85,1.05,50,25,325.0,Within model
+T3,MD1.24,1.85,1.05,75,25,300.0,Within model
+T3,MD1.24,1.85,1.05,100,25,275.0,Within model
+T3,MD1.25,1.85,1.05,50,25,325.0,Within model
+T3,MD1.25,1.85,1.05,75,25,300.0,Within model
+T3,MD1.25,1.85,1.05,100,25,275.0,Within model
+T3,MD1.26,1.85,1.05,50,25,325.0,Within model
+T3,MD1.26,1.85,1.05,75,25,300.0,Within model
+T3,MD1.26,1.85,1.05,100,25,275.0,Within model
+T3,J20.1,1.8,1,50,25,325.0,Within model
+T3,J20.1,1.8,1,75,25,300.0,Within model
+T3,J20.1,1.8,1,100,25,275.0,Within model
+T3,J20.2,1.8,1,50,25,325.0,Within model
+T3,J20.2,1.8,1,75,25,300.0,Within model
+T3,J20.2,1.8,1,100,25,275.0,Within model
+T3,J21.1,1.8,1,50,25,325.0,Within model
+T3,J21.1,1.8,1,75,25,300.0,Within model
+T3,J21.1,1.8,1,100,25,275.0,Within model
+T3,J21.2,1.8,1,50,25,325.0,Within model
+T3,J21.2,1.8,1,75,25,300.0,Within model
+T3,J21.2,1.8,1,100,25,275.0,Within model
+T3,J22.1,1.8,1,50,25,325.0,Within model
+T3,J22.1,1.8,1,75,25,300.0,Within model
+T3,J22.1,1.8,1,100,25,275.0,Within model
+T3,J22.2,1.8,1,50,25,325.0,Within model
+T3,J22.2,1.8,1,75,25,300.0,Within model
+T3,J22.2,1.8,1,100,25,275.0,Within model
+T3,J23.1,1.8,1,50,25,325.0,Within model
+T3,J23.1,1.8,1,75,25,300.0,Within model
+T3,J23.1,1.8,1,100,25,275.0,Within model
+T3,J23.2,1.8,1,50,25,325.0,Within model
+T3,J23.2,1.8,1,75,25,300.0,Within model
+T3,J23.2,1.8,1,100,25,275.0,Within model
+T3,J24.1,1.8,1,50,25,325.0,Within model
+T3,J24.1,1.8,1,75,25,300.0,Within model
+T3,J24.1,1.8,1,100,25,275.0,Within model
+T3,J24.2,1.8,1,50,25,325.0,Within model
+T3,J24.2,1.8,1,75,25,300.0,Within model
+T3,J24.2,1.8,1,100,25,275.0,Within model
+T3,J25.1,1.8,1,50,25,325.0,Within model
+T3,J25.1,1.8,1,75,25,300.0,Within model
+T3,J25.1,1.8,1,100,25,275.0,Within model
+T3,J25.2,1.8,1,50,25,325.0,Within model
+T3,J25.2,1.8,1,75,25,300.0,Within model
+T3,J25.2,1.8,1,100,25,275.0,Within model
+T3,U7.1,1.8,0.9,50,25,375.0,Within model
+T3,U7.1,1.8,0.9,75,25,350.0,Within model
+T3,U7.1,1.8,0.9,100,25,325.0,Within model
+T3,U7.2,1.8,0.9,50,25,375.0,Within model
+T3,U7.2,1.8,0.9,75,25,350.0,Within model
+T3,U7.2,1.8,0.9,100,25,325.0,Within model
+T3,U7.3,1.8,0.9,50,25,375.0,Within model
+T3,U7.3,1.8,0.9,75,25,350.0,Within model
+T3,U7.3,1.8,0.9,100,25,325.0,Within model
+T3,U7.4,1.8,0.9,50,25,375.0,Within model
+T3,U7.4,1.8,0.9,75,25,350.0,Within model
+T3,U7.4,1.8,0.9,100,25,325.0,Within model
+T3,J26.1,1.8,1,50,25,325.0,Within model
+T3,J26.1,1.8,1,75,25,300.0,Within model
+T3,J26.1,1.8,1,100,25,275.0,Within model
+T3,J26.2,1.8,1,50,25,325.0,Within model
+T3,J26.2,1.8,1,75,25,300.0,Within model
+T3,J26.2,1.8,1,100,25,275.0,Within model
+T3,U8.1,1.8,0.9,50,25,375.0,Within model
+T3,U8.1,1.8,0.9,75,25,350.0,Within model
+T3,U8.1,1.8,0.9,100,25,325.0,Within model
+T3,U8.2,1.8,0.9,50,25,375.0,Within model
+T3,U8.2,1.8,0.9,75,25,350.0,Within model
+T3,U8.2,1.8,0.9,100,25,325.0,Within model
+T3,U8.3,1.8,0.9,50,25,375.0,Within model
+T3,U8.3,1.8,0.9,75,25,350.0,Within model
+T3,U8.3,1.8,0.9,100,25,325.0,Within model
+T3,U8.4,1.8,0.9,50,25,375.0,Within model
+T3,U8.4,1.8,0.9,75,25,350.0,Within model
+T3,U8.4,1.8,0.9,100,25,325.0,Within model
+T3,J27.1,1.8,1,50,25,325.0,Within model
+T3,J27.1,1.8,1,75,25,300.0,Within model
+T3,J27.1,1.8,1,100,25,275.0,Within model
+T3,J27.2,1.8,1,50,25,325.0,Within model
+T3,J27.2,1.8,1,75,25,300.0,Within model
+T3,J27.2,1.8,1,100,25,275.0,Within model
+T3,J28.1,1.8,1,50,25,325.0,Within model
+T3,J28.1,1.8,1,75,25,300.0,Within model
+T3,J28.1,1.8,1,100,25,275.0,Within model
+T3,J28.2,1.8,1,50,25,325.0,Within model
+T3,J28.2,1.8,1,75,25,300.0,Within model
+T3,J28.2,1.8,1,100,25,275.0,Within model
+T3,J28.3,1.8,1,50,25,325.0,Within model
+T3,J28.3,1.8,1,75,25,300.0,Within model
+T3,J28.3,1.8,1,100,25,275.0,Within model
+T3,J28.4,1.8,1,50,25,325.0,Within model
+T3,J28.4,1.8,1,75,25,300.0,Within model
+T3,J28.4,1.8,1,100,25,275.0,Within model
+T3,J28.5,1.8,1,50,25,325.0,Within model
+T3,J28.5,1.8,1,75,25,300.0,Within model
+T3,J28.5,1.8,1,100,25,275.0,Within model
+T3,Via-1,0.65,0.3,50,25,100.0,Within model
+T3,Via-1,0.65,0.3,75,25,75.0,Within model
+T3,Via-1,0.65,0.3,100,25,50.0,Review
+T3,Via-2,0.65,0.3,50,25,100.0,Within model
+T3,Via-2,0.65,0.3,75,25,75.0,Within model
+T3,Via-2,0.65,0.3,100,25,50.0,Review
+T3,Via-3,0.65,0.3,50,25,100.0,Within model
+T3,Via-3,0.65,0.3,75,25,75.0,Within model
+T3,Via-3,0.65,0.3,100,25,50.0,Review
+T3,Via-4,0.65,0.3,50,25,100.0,Within model
+T3,Via-4,0.65,0.3,75,25,75.0,Within model
+T3,Via-4,0.65,0.3,100,25,50.0,Review
+T3,Via-5,0.65,0.3,50,25,100.0,Within model
+T3,Via-5,0.65,0.3,75,25,75.0,Within model
+T3,Via-5,0.65,0.3,100,25,50.0,Review
+T3,Via-6,0.65,0.3,50,25,100.0,Within model
+T3,Via-6,0.65,0.3,75,25,75.0,Within model
+T3,Via-6,0.65,0.3,100,25,50.0,Review
+T3,Via-7,0.65,0.3,50,25,100.0,Within model
+T3,Via-7,0.65,0.3,75,25,75.0,Within model
+T3,Via-7,0.65,0.3,100,25,50.0,Review
+T3,Via-8,0.65,0.3,50,25,100.0,Within model
+T3,Via-8,0.65,0.3,75,25,75.0,Within model
+T3,Via-8,0.65,0.3,100,25,50.0,Review
+T3,Via-9,0.65,0.3,50,25,100.0,Within model
+T3,Via-9,0.65,0.3,75,25,75.0,Within model
+T3,Via-9,0.65,0.3,100,25,50.0,Review
+T3,Via-10,0.65,0.3,50,25,100.0,Within model
+T3,Via-10,0.65,0.3,75,25,75.0,Within model
+T3,Via-10,0.65,0.3,100,25,50.0,Review
+T3,Via-11,0.65,0.3,50,25,100.0,Within model
+T3,Via-11,0.65,0.3,75,25,75.0,Within model
+T3,Via-11,0.65,0.3,100,25,50.0,Review
+T3,Via-12,0.65,0.3,50,25,100.0,Within model
+T3,Via-12,0.65,0.3,75,25,75.0,Within model
+T3,Via-12,0.65,0.3,100,25,50.0,Review
+T3,Via-13,0.65,0.3,50,25,100.0,Within model
+T3,Via-13,0.65,0.3,75,25,75.0,Within model
+T3,Via-13,0.65,0.3,100,25,50.0,Review
+T3,Via-14,0.65,0.3,50,25,100.0,Within model
+T3,Via-14,0.65,0.3,75,25,75.0,Within model
+T3,Via-14,0.65,0.3,100,25,50.0,Review
+T3,Via-15,0.65,0.3,50,25,100.0,Within model
+T3,Via-15,0.65,0.3,75,25,75.0,Within model
+T3,Via-15,0.65,0.3,100,25,50.0,Review
+T3,Via-16,0.65,0.3,50,25,100.0,Within model
+T3,Via-16,0.65,0.3,75,25,75.0,Within model
+T3,Via-16,0.65,0.3,100,25,50.0,Review
+T3,Via-17,0.65,0.3,50,25,100.0,Within model
+T3,Via-17,0.65,0.3,75,25,75.0,Within model
+T3,Via-17,0.65,0.3,100,25,50.0,Review
+T3,Via-18,0.65,0.3,50,25,100.0,Within model
+T3,Via-18,0.65,0.3,75,25,75.0,Within model
+T3,Via-18,0.65,0.3,100,25,50.0,Review
+T3,Via-19,0.65,0.3,50,25,100.0,Within model
+T3,Via-19,0.65,0.3,75,25,75.0,Within model
+T3,Via-19,0.65,0.3,100,25,50.0,Review
+T3,Via-20,0.65,0.3,50,25,100.0,Within model
+T3,Via-20,0.65,0.3,75,25,75.0,Within model
+T3,Via-20,0.65,0.3,100,25,50.0,Review
+T3,Via-21,0.65,0.3,50,25,100.0,Within model
+T3,Via-21,0.65,0.3,75,25,75.0,Within model
+T3,Via-21,0.65,0.3,100,25,50.0,Review
+T3,Via-22,0.65,0.3,50,25,100.0,Within model
+T3,Via-22,0.65,0.3,75,25,75.0,Within model
+T3,Via-22,0.65,0.3,100,25,50.0,Review
+T3,Via-23,0.65,0.3,50,25,100.0,Within model
+T3,Via-23,0.65,0.3,75,25,75.0,Within model
+T3,Via-23,0.65,0.3,100,25,50.0,Review
+T3,Via-24,0.65,0.3,50,25,100.0,Within model
+T3,Via-24,0.65,0.3,75,25,75.0,Within model
+T3,Via-24,0.65,0.3,100,25,50.0,Review
+T3,Via-25,0.65,0.3,50,25,100.0,Within model
+T3,Via-25,0.65,0.3,75,25,75.0,Within model
+T3,Via-25,0.65,0.3,100,25,50.0,Review
+T3,Via-26,0.65,0.3,50,25,100.0,Within model
+T3,Via-26,0.65,0.3,75,25,75.0,Within model
+T3,Via-26,0.65,0.3,100,25,50.0,Review
+T3,Via-27,0.65,0.3,50,25,100.0,Within model
+T3,Via-27,0.65,0.3,75,25,75.0,Within model
+T3,Via-27,0.65,0.3,100,25,50.0,Review
+T3,Via-28,0.65,0.3,50,25,100.0,Within model
+T3,Via-28,0.65,0.3,75,25,75.0,Within model
+T3,Via-28,0.65,0.3,100,25,50.0,Review
+T3,Via-29,0.65,0.3,50,25,100.0,Within model
+T3,Via-29,0.65,0.3,75,25,75.0,Within model
+T3,Via-29,0.65,0.3,100,25,50.0,Review
+T3,Via-30,0.65,0.3,50,25,100.0,Within model
+T3,Via-30,0.65,0.3,75,25,75.0,Within model
+T3,Via-30,0.65,0.3,100,25,50.0,Review
+T3,Via-31,0.65,0.3,50,25,100.0,Within model
+T3,Via-31,0.65,0.3,75,25,75.0,Within model
+T3,Via-31,0.65,0.3,100,25,50.0,Review
+T3,Via-32,0.65,0.3,50,25,100.0,Within model
+T3,Via-32,0.65,0.3,75,25,75.0,Within model
+T3,Via-32,0.65,0.3,100,25,50.0,Review
+T3,Via-33,0.65,0.3,50,25,100.0,Within model
+T3,Via-33,0.65,0.3,75,25,75.0,Within model
+T3,Via-33,0.65,0.3,100,25,50.0,Review
+T3,Via-34,0.65,0.3,50,25,100.0,Within model
+T3,Via-34,0.65,0.3,75,25,75.0,Within model
+T3,Via-34,0.65,0.3,100,25,50.0,Review
+T3,Via-35,0.65,0.3,50,25,100.0,Within model
+T3,Via-35,0.65,0.3,75,25,75.0,Within model
+T3,Via-35,0.65,0.3,100,25,50.0,Review
+T3,Via-36,0.65,0.3,50,25,100.0,Within model
+T3,Via-36,0.65,0.3,75,25,75.0,Within model
+T3,Via-36,0.65,0.3,100,25,50.0,Review
+T3,Via-37,0.65,0.3,50,25,100.0,Within model
+T3,Via-37,0.65,0.3,75,25,75.0,Within model
+T3,Via-37,0.65,0.3,100,25,50.0,Review
+T3,Via-38,0.65,0.3,50,25,100.0,Within model
+T3,Via-38,0.65,0.3,75,25,75.0,Within model
+T3,Via-38,0.65,0.3,100,25,50.0,Review
+T3,Via-39,0.65,0.3,50,25,100.0,Within model
+T3,Via-39,0.65,0.3,75,25,75.0,Within model
+T3,Via-39,0.65,0.3,100,25,50.0,Review
+T3,Via-40,0.65,0.3,50,25,100.0,Within model
+T3,Via-40,0.65,0.3,75,25,75.0,Within model
+T3,Via-40,0.65,0.3,100,25,50.0,Review
+T3,Via-41,0.65,0.3,50,25,100.0,Within model
+T3,Via-41,0.65,0.3,75,25,75.0,Within model
+T3,Via-41,0.65,0.3,100,25,50.0,Review
+T3,Via-42,0.65,0.3,50,25,100.0,Within model
+T3,Via-42,0.65,0.3,75,25,75.0,Within model
+T3,Via-42,0.65,0.3,100,25,50.0,Review
+T3,Via-43,0.65,0.3,50,25,100.0,Within model
+T3,Via-43,0.65,0.3,75,25,75.0,Within model
+T3,Via-43,0.65,0.3,100,25,50.0,Review
+T3,Via-44,0.65,0.3,50,25,100.0,Within model
+T3,Via-44,0.65,0.3,75,25,75.0,Within model
+T3,Via-44,0.65,0.3,100,25,50.0,Review
+T3,Via-45,0.65,0.3,50,25,100.0,Within model
+T3,Via-45,0.65,0.3,75,25,75.0,Within model
+T3,Via-45,0.65,0.3,100,25,50.0,Review
+T3,Via-46,0.65,0.3,50,25,100.0,Within model
+T3,Via-46,0.65,0.3,75,25,75.0,Within model
+T3,Via-46,0.65,0.3,100,25,50.0,Review
+T3,Via-47,0.65,0.3,50,25,100.0,Within model
+T3,Via-47,0.65,0.3,75,25,75.0,Within model
+T3,Via-47,0.65,0.3,100,25,50.0,Review
+T3,Via-48,0.65,0.3,50,25,100.0,Within model
+T3,Via-48,0.65,0.3,75,25,75.0,Within model
+T3,Via-48,0.65,0.3,100,25,50.0,Review
+T3,Via-49,0.65,0.3,50,25,100.0,Within model
+T3,Via-49,0.65,0.3,75,25,75.0,Within model
+T3,Via-49,0.65,0.3,100,25,50.0,Review
+T3,Via-50,0.65,0.3,50,25,100.0,Within model
+T3,Via-50,0.65,0.3,75,25,75.0,Within model
+T3,Via-50,0.65,0.3,100,25,50.0,Review
+T3,Via-51,0.65,0.3,50,25,100.0,Within model
+T3,Via-51,0.65,0.3,75,25,75.0,Within model
+T3,Via-51,0.65,0.3,100,25,50.0,Review
+T3,Via-52,0.65,0.3,50,25,100.0,Within model
+T3,Via-52,0.65,0.3,75,25,75.0,Within model
+T3,Via-52,0.65,0.3,100,25,50.0,Review
+T3,Via-53,0.65,0.3,50,25,100.0,Within model
+T3,Via-53,0.65,0.3,75,25,75.0,Within model
+T3,Via-53,0.65,0.3,100,25,50.0,Review
+T3,Via-54,0.65,0.3,50,25,100.0,Within model
+T3,Via-54,0.65,0.3,75,25,75.0,Within model
+T3,Via-54,0.65,0.3,100,25,50.0,Review
+T3,Via-55,0.65,0.3,50,25,100.0,Within model
+T3,Via-55,0.65,0.3,75,25,75.0,Within model
+T3,Via-55,0.65,0.3,100,25,50.0,Review
+T3,Via-56,0.65,0.3,50,25,100.0,Within model
+T3,Via-56,0.65,0.3,75,25,75.0,Within model
+T3,Via-56,0.65,0.3,100,25,50.0,Review
+T3,Via-57,0.65,0.3,50,25,100.0,Within model
+T3,Via-57,0.65,0.3,75,25,75.0,Within model
+T3,Via-57,0.65,0.3,100,25,50.0,Review
+T3,Via-58,0.65,0.3,50,25,100.0,Within model
+T3,Via-58,0.65,0.3,75,25,75.0,Within model
+T3,Via-58,0.65,0.3,100,25,50.0,Review
+T3,Via-59,0.65,0.3,50,25,100.0,Within model
+T3,Via-59,0.65,0.3,75,25,75.0,Within model
+T3,Via-59,0.65,0.3,100,25,50.0,Review
+T3,Via-60,0.65,0.3,50,25,100.0,Within model
+T3,Via-60,0.65,0.3,75,25,75.0,Within model
+T3,Via-60,0.65,0.3,100,25,50.0,Review
+T3,Via-61,0.65,0.3,50,25,100.0,Within model
+T3,Via-61,0.65,0.3,75,25,75.0,Within model
+T3,Via-61,0.65,0.3,100,25,50.0,Review
+T3,Via-62,0.65,0.3,50,25,100.0,Within model
+T3,Via-62,0.65,0.3,75,25,75.0,Within model
+T3,Via-62,0.65,0.3,100,25,50.0,Review
+T3,Via-63,0.65,0.3,50,25,100.0,Within model
+T3,Via-63,0.65,0.3,75,25,75.0,Within model
+T3,Via-63,0.65,0.3,100,25,50.0,Review
+T3,Via-64,0.65,0.3,50,25,100.0,Within model
+T3,Via-64,0.65,0.3,75,25,75.0,Within model
+T3,Via-64,0.65,0.3,100,25,50.0,Review
+T3,Via-65,0.65,0.3,50,25,100.0,Within model
+T3,Via-65,0.65,0.3,75,25,75.0,Within model
+T3,Via-65,0.65,0.3,100,25,50.0,Review
+T3,Via-66,0.65,0.3,50,25,100.0,Within model
+T3,Via-66,0.65,0.3,75,25,75.0,Within model
+T3,Via-66,0.65,0.3,100,25,50.0,Review
+T3,Via-67,0.65,0.3,50,25,100.0,Within model
+T3,Via-67,0.65,0.3,75,25,75.0,Within model
+T3,Via-67,0.65,0.3,100,25,50.0,Review
+T3,Via-68,0.65,0.3,50,25,100.0,Within model
+T3,Via-68,0.65,0.3,75,25,75.0,Within model
+T3,Via-68,0.65,0.3,100,25,50.0,Review
+T3,Via-69,0.65,0.3,50,25,100.0,Within model
+T3,Via-69,0.65,0.3,75,25,75.0,Within model
+T3,Via-69,0.65,0.3,100,25,50.0,Review
+T3,Via-70,0.65,0.3,50,25,100.0,Within model
+T3,Via-70,0.65,0.3,75,25,75.0,Within model
+T3,Via-70,0.65,0.3,100,25,50.0,Review
+T3,Via-71,0.65,0.3,50,25,100.0,Within model
+T3,Via-71,0.65,0.3,75,25,75.0,Within model
+T3,Via-71,0.65,0.3,100,25,50.0,Review
+T3,Via-72,0.65,0.3,50,25,100.0,Within model
+T3,Via-72,0.65,0.3,75,25,75.0,Within model
+T3,Via-72,0.65,0.3,100,25,50.0,Review
+T3,Via-73,0.65,0.3,50,25,100.0,Within model
+T3,Via-73,0.65,0.3,75,25,75.0,Within model
+T3,Via-73,0.65,0.3,100,25,50.0,Review
+T3,Via-74,0.65,0.3,50,25,100.0,Within model
+T3,Via-74,0.65,0.3,75,25,75.0,Within model
+T3,Via-74,0.65,0.3,100,25,50.0,Review
+T3,Via-75,0.65,0.3,50,25,100.0,Within model
+T3,Via-75,0.65,0.3,75,25,75.0,Within model
+T3,Via-75,0.65,0.3,100,25,50.0,Review
+T3,Via-76,0.65,0.3,50,25,100.0,Within model
+T3,Via-76,0.65,0.3,75,25,75.0,Within model
+T3,Via-76,0.65,0.3,100,25,50.0,Review
+T3,Via-77,0.65,0.3,50,25,100.0,Within model
+T3,Via-77,0.65,0.3,75,25,75.0,Within model
+T3,Via-77,0.65,0.3,100,25,50.0,Review
+T3,Via-78,0.65,0.3,50,25,100.0,Within model
+T3,Via-78,0.65,0.3,75,25,75.0,Within model
+T3,Via-78,0.65,0.3,100,25,50.0,Review
+T3,Via-79,0.65,0.3,50,25,100.0,Within model
+T3,Via-79,0.65,0.3,75,25,75.0,Within model
+T3,Via-79,0.65,0.3,100,25,50.0,Review
+T3,Via-80,0.65,0.3,50,25,100.0,Within model
+T3,Via-80,0.65,0.3,75,25,75.0,Within model
+T3,Via-80,0.65,0.3,100,25,50.0,Review
+T3,Via-81,0.65,0.3,50,25,100.0,Within model
+T3,Via-81,0.65,0.3,75,25,75.0,Within model
+T3,Via-81,0.65,0.3,100,25,50.0,Review
+T3,Via-82,0.65,0.3,50,25,100.0,Within model
+T3,Via-82,0.65,0.3,75,25,75.0,Within model
+T3,Via-82,0.65,0.3,100,25,50.0,Review
+T3,Via-83,0.65,0.3,50,25,100.0,Within model
+T3,Via-83,0.65,0.3,75,25,75.0,Within model
+T3,Via-83,0.65,0.3,100,25,50.0,Review
+T3,Via-84,0.65,0.3,50,25,100.0,Within model
+T3,Via-84,0.65,0.3,75,25,75.0,Within model
+T3,Via-84,0.65,0.3,100,25,50.0,Review
+T3,Via-85,0.65,0.3,50,25,100.0,Within model
+T3,Via-85,0.65,0.3,75,25,75.0,Within model
+T3,Via-85,0.65,0.3,100,25,50.0,Review
+T3,Via-86,0.65,0.3,50,25,100.0,Within model
+T3,Via-86,0.65,0.3,75,25,75.0,Within model
+T3,Via-86,0.65,0.3,100,25,50.0,Review
+T3,Via-87,0.65,0.3,50,25,100.0,Within model
+T3,Via-87,0.65,0.3,75,25,75.0,Within model
+T3,Via-87,0.65,0.3,100,25,50.0,Review
+T3,Via-88,0.65,0.3,50,25,100.0,Within model
+T3,Via-88,0.65,0.3,75,25,75.0,Within model
+T3,Via-88,0.65,0.3,100,25,50.0,Review
+T3,Via-89,0.65,0.3,50,25,100.0,Within model
+T3,Via-89,0.65,0.3,75,25,75.0,Within model
+T3,Via-89,0.65,0.3,100,25,50.0,Review
+T3,Via-90,0.65,0.3,50,25,100.0,Within model
+T3,Via-90,0.65,0.3,75,25,75.0,Within model
+T3,Via-90,0.65,0.3,100,25,50.0,Review
+T3,Via-91,0.65,0.3,50,25,100.0,Within model
+T3,Via-91,0.65,0.3,75,25,75.0,Within model
+T3,Via-91,0.65,0.3,100,25,50.0,Review
+T3,Via-92,0.65,0.3,50,25,100.0,Within model
+T3,Via-92,0.65,0.3,75,25,75.0,Within model
+T3,Via-92,0.65,0.3,100,25,50.0,Review
+T3,Via-93,0.65,0.3,50,25,100.0,Within model
+T3,Via-93,0.65,0.3,75,25,75.0,Within model
+T3,Via-93,0.65,0.3,100,25,50.0,Review
+T3,Via-94,0.65,0.3,50,25,100.0,Within model
+T3,Via-94,0.65,0.3,75,25,75.0,Within model
+T3,Via-94,0.65,0.3,100,25,50.0,Review
+T3,Via-95,0.65,0.3,50,25,100.0,Within model
+T3,Via-95,0.65,0.3,75,25,75.0,Within model
+T3,Via-95,0.65,0.3,100,25,50.0,Review
+T3,Via-96,0.65,0.3,50,25,100.0,Within model
+T3,Via-96,0.65,0.3,75,25,75.0,Within model
+T3,Via-96,0.65,0.3,100,25,50.0,Review
+T3,Via-97,0.65,0.3,50,25,100.0,Within model
+T3,Via-97,0.65,0.3,75,25,75.0,Within model
+T3,Via-97,0.65,0.3,100,25,50.0,Review
+T3,Via-98,0.65,0.3,50,25,100.0,Within model
+T3,Via-98,0.65,0.3,75,25,75.0,Within model
+T3,Via-98,0.65,0.3,100,25,50.0,Review
+T3,Via-99,0.65,0.3,50,25,100.0,Within model
+T3,Via-99,0.65,0.3,75,25,75.0,Within model
+T3,Via-99,0.65,0.3,100,25,50.0,Review
+T3,Via-100,0.65,0.3,50,25,100.0,Within model
+T3,Via-100,0.65,0.3,75,25,75.0,Within model
+T3,Via-100,0.65,0.3,100,25,50.0,Review
+T3,Via-101,0.65,0.3,50,25,100.0,Within model
+T3,Via-101,0.65,0.3,75,25,75.0,Within model
+T3,Via-101,0.65,0.3,100,25,50.0,Review
+T3,Via-102,0.65,0.3,50,25,100.0,Within model
+T3,Via-102,0.65,0.3,75,25,75.0,Within model
+T3,Via-102,0.65,0.3,100,25,50.0,Review
+T3,Via-103,0.65,0.3,50,25,100.0,Within model
+T3,Via-103,0.65,0.3,75,25,75.0,Within model
+T3,Via-103,0.65,0.3,100,25,50.0,Review
+T3,Via-104,0.65,0.3,50,25,100.0,Within model
+T3,Via-104,0.65,0.3,75,25,75.0,Within model
+T3,Via-104,0.65,0.3,100,25,50.0,Review
+T3,Via-105,0.65,0.3,50,25,100.0,Within model
+T3,Via-105,0.65,0.3,75,25,75.0,Within model
+T3,Via-105,0.65,0.3,100,25,50.0,Review
+T3,Via-106,0.65,0.3,50,25,100.0,Within model
+T3,Via-106,0.65,0.3,75,25,75.0,Within model
+T3,Via-106,0.65,0.3,100,25,50.0,Review
+T3,Via-107,0.65,0.3,50,25,100.0,Within model
+T3,Via-107,0.65,0.3,75,25,75.0,Within model
+T3,Via-107,0.65,0.3,100,25,50.0,Review
+T3,Via-108,0.65,0.3,50,25,100.0,Within model
+T3,Via-108,0.65,0.3,75,25,75.0,Within model
+T3,Via-108,0.65,0.3,100,25,50.0,Review
+T3,Via-109,0.65,0.3,50,25,100.0,Within model
+T3,Via-109,0.65,0.3,75,25,75.0,Within model
+T3,Via-109,0.65,0.3,100,25,50.0,Review
+T3,Via-110,0.65,0.3,50,25,100.0,Within model
+T3,Via-110,0.65,0.3,75,25,75.0,Within model
+T3,Via-110,0.65,0.3,100,25,50.0,Review
+T3,Via-111,0.65,0.3,50,25,100.0,Within model
+T3,Via-111,0.65,0.3,75,25,75.0,Within model
+T3,Via-111,0.65,0.3,100,25,50.0,Review
+T3,Via-112,0.65,0.3,50,25,100.0,Within model
+T3,Via-112,0.65,0.3,75,25,75.0,Within model
+T3,Via-112,0.65,0.3,100,25,50.0,Review
+T3,Via-113,0.65,0.3,50,25,100.0,Within model
+T3,Via-113,0.65,0.3,75,25,75.0,Within model
+T3,Via-113,0.65,0.3,100,25,50.0,Review
+T3,Via-114,0.65,0.3,50,25,100.0,Within model
+T3,Via-114,0.65,0.3,75,25,75.0,Within model
+T3,Via-114,0.65,0.3,100,25,50.0,Review
+T3,Via-115,0.65,0.3,50,25,100.0,Within model
+T3,Via-115,0.65,0.3,75,25,75.0,Within model
+T3,Via-115,0.65,0.3,100,25,50.0,Review
+T3,Via-116,0.65,0.3,50,25,100.0,Within model
+T3,Via-116,0.65,0.3,75,25,75.0,Within model
+T3,Via-116,0.65,0.3,100,25,50.0,Review
+T3,Via-117,0.65,0.3,50,25,100.0,Within model
+T3,Via-117,0.65,0.3,75,25,75.0,Within model
+T3,Via-117,0.65,0.3,100,25,50.0,Review
+T3,Via-118,0.65,0.3,50,25,100.0,Within model
+T3,Via-118,0.65,0.3,75,25,75.0,Within model
+T3,Via-118,0.65,0.3,100,25,50.0,Review
+T3,Via-119,0.65,0.3,50,25,100.0,Within model
+T3,Via-119,0.65,0.3,75,25,75.0,Within model
+T3,Via-119,0.65,0.3,100,25,50.0,Review
+T3,Via-120,0.65,0.3,50,25,100.0,Within model
+T3,Via-120,0.65,0.3,75,25,75.0,Within model
+T3,Via-120,0.65,0.3,100,25,50.0,Review
+T3,Via-121,0.65,0.3,50,25,100.0,Within model
+T3,Via-121,0.65,0.3,75,25,75.0,Within model
+T3,Via-121,0.65,0.3,100,25,50.0,Review
+T3,Via-122,0.65,0.3,50,25,100.0,Within model
+T3,Via-122,0.65,0.3,75,25,75.0,Within model
+T3,Via-122,0.65,0.3,100,25,50.0,Review
+T3,Via-123,0.65,0.3,50,25,100.0,Within model
+T3,Via-123,0.65,0.3,75,25,75.0,Within model
+T3,Via-123,0.65,0.3,100,25,50.0,Review
+T3,Via-124,0.65,0.3,50,25,100.0,Within model
+T3,Via-124,0.65,0.3,75,25,75.0,Within model
+T3,Via-124,0.65,0.3,100,25,50.0,Review
+T3,Via-125,0.65,0.3,50,25,100.0,Within model
+T3,Via-125,0.65,0.3,75,25,75.0,Within model
+T3,Via-125,0.65,0.3,100,25,50.0,Review
+T3,Via-126,0.65,0.3,50,25,100.0,Within model
+T3,Via-126,0.65,0.3,75,25,75.0,Within model
+T3,Via-126,0.65,0.3,100,25,50.0,Review
+T3,Via-127,0.65,0.3,50,25,100.0,Within model
+T3,Via-127,0.65,0.3,75,25,75.0,Within model
+T3,Via-127,0.65,0.3,100,25,50.0,Review
+T3,Via-128,0.65,0.3,50,25,100.0,Within model
+T3,Via-128,0.65,0.3,75,25,75.0,Within model
+T3,Via-128,0.65,0.3,100,25,50.0,Review
+T3,Via-129,0.65,0.3,50,25,100.0,Within model
+T3,Via-129,0.65,0.3,75,25,75.0,Within model
+T3,Via-129,0.65,0.3,100,25,50.0,Review
+T3,Via-130,0.65,0.3,50,25,100.0,Within model
+T3,Via-130,0.65,0.3,75,25,75.0,Within model
+T3,Via-130,0.65,0.3,100,25,50.0,Review
+T3,Via-131,0.65,0.3,50,25,100.0,Within model
+T3,Via-131,0.65,0.3,75,25,75.0,Within model
+T3,Via-131,0.65,0.3,100,25,50.0,Review
+T3,Via-132,0.65,0.3,50,25,100.0,Within model
+T3,Via-132,0.65,0.3,75,25,75.0,Within model
+T3,Via-132,0.65,0.3,100,25,50.0,Review
+T3,Via-133,0.65,0.3,50,25,100.0,Within model
+T3,Via-133,0.65,0.3,75,25,75.0,Within model
+T3,Via-133,0.65,0.3,100,25,50.0,Review
+T3,Via-134,0.65,0.3,50,25,100.0,Within model
+T3,Via-134,0.65,0.3,75,25,75.0,Within model
+T3,Via-134,0.65,0.3,100,25,50.0,Review
+T3,Via-135,0.65,0.3,50,25,100.0,Within model
+T3,Via-135,0.65,0.3,75,25,75.0,Within model
+T3,Via-135,0.65,0.3,100,25,50.0,Review
+T3,Via-136,0.65,0.3,50,25,100.0,Within model
+T3,Via-136,0.65,0.3,75,25,75.0,Within model
+T3,Via-136,0.65,0.3,100,25,50.0,Review
+T3,Via-137,0.65,0.3,50,25,100.0,Within model
+T3,Via-137,0.65,0.3,75,25,75.0,Within model
+T3,Via-137,0.65,0.3,100,25,50.0,Review
+T3,Via-138,0.65,0.3,50,25,100.0,Within model
+T3,Via-138,0.65,0.3,75,25,75.0,Within model
+T3,Via-138,0.65,0.3,100,25,50.0,Review
+T3,Via-139,0.65,0.3,50,25,100.0,Within model
+T3,Via-139,0.65,0.3,75,25,75.0,Within model
+T3,Via-139,0.65,0.3,100,25,50.0,Review
+T3,Via-140,0.65,0.3,50,25,100.0,Within model
+T3,Via-140,0.65,0.3,75,25,75.0,Within model
+T3,Via-140,0.65,0.3,100,25,50.0,Review
+T3,Via-141,0.65,0.3,50,25,100.0,Within model
+T3,Via-141,0.65,0.3,75,25,75.0,Within model
+T3,Via-141,0.65,0.3,100,25,50.0,Review
+T3,Via-142,0.65,0.3,50,25,100.0,Within model
+T3,Via-142,0.65,0.3,75,25,75.0,Within model
+T3,Via-142,0.65,0.3,100,25,50.0,Review
+T3,Via-143,0.65,0.3,50,25,100.0,Within model
+T3,Via-143,0.65,0.3,75,25,75.0,Within model
+T3,Via-143,0.65,0.3,100,25,50.0,Review
+T3,Via-144,0.65,0.3,50,25,100.0,Within model
+T3,Via-144,0.65,0.3,75,25,75.0,Within model
+T3,Via-144,0.65,0.3,100,25,50.0,Review
+T3,Via-145,0.65,0.3,50,25,100.0,Within model
+T3,Via-145,0.65,0.3,75,25,75.0,Within model
+T3,Via-145,0.65,0.3,100,25,50.0,Review
+T3,Via-146,0.65,0.3,50,25,100.0,Within model
+T3,Via-146,0.65,0.3,75,25,75.0,Within model
+T3,Via-146,0.65,0.3,100,25,50.0,Review
+T3,Via-147,0.65,0.3,50,25,100.0,Within model
+T3,Via-147,0.65,0.3,75,25,75.0,Within model
+T3,Via-147,0.65,0.3,100,25,50.0,Review
+T3,Via-148,0.65,0.3,50,25,100.0,Within model
+T3,Via-148,0.65,0.3,75,25,75.0,Within model
+T3,Via-148,0.65,0.3,100,25,50.0,Review
+T3,Via-149,0.65,0.3,50,25,100.0,Within model
+T3,Via-149,0.65,0.3,75,25,75.0,Within model
+T3,Via-149,0.65,0.3,100,25,50.0,Review
+T3,Via-150,0.65,0.3,50,25,100.0,Within model
+T3,Via-150,0.65,0.3,75,25,75.0,Within model
+T3,Via-150,0.65,0.3,100,25,50.0,Review
+T3,Via-151,0.65,0.3,50,25,100.0,Within model
+T3,Via-151,0.65,0.3,75,25,75.0,Within model
+T3,Via-151,0.65,0.3,100,25,50.0,Review
+T3,Via-152,0.65,0.3,50,25,100.0,Within model
+T3,Via-152,0.65,0.3,75,25,75.0,Within model
+T3,Via-152,0.65,0.3,100,25,50.0,Review
+T3,Via-153,0.65,0.3,50,25,100.0,Within model
+T3,Via-153,0.65,0.3,75,25,75.0,Within model
+T3,Via-153,0.65,0.3,100,25,50.0,Review
+T3,Via-154,0.65,0.3,50,25,100.0,Within model
+T3,Via-154,0.65,0.3,75,25,75.0,Within model
+T3,Via-154,0.65,0.3,100,25,50.0,Review
+T3,Via-155,0.65,0.3,50,25,100.0,Within model
+T3,Via-155,0.65,0.3,75,25,75.0,Within model
+T3,Via-155,0.65,0.3,100,25,50.0,Review
+T3,Via-156,0.65,0.3,50,25,100.0,Within model
+T3,Via-156,0.65,0.3,75,25,75.0,Within model
+T3,Via-156,0.65,0.3,100,25,50.0,Review
+T3,Via-157,0.65,0.3,50,25,100.0,Within model
+T3,Via-157,0.65,0.3,75,25,75.0,Within model
+T3,Via-157,0.65,0.3,100,25,50.0,Review
+T3,Via-158,0.65,0.3,50,25,100.0,Within model
+T3,Via-158,0.65,0.3,75,25,75.0,Within model
+T3,Via-158,0.65,0.3,100,25,50.0,Review
+T3,Via-159,0.65,0.3,50,25,100.0,Within model
+T3,Via-159,0.65,0.3,75,25,75.0,Within model
+T3,Via-159,0.65,0.3,100,25,50.0,Review
+T3,Via-160,0.65,0.3,50,25,100.0,Within model
+T3,Via-160,0.65,0.3,75,25,75.0,Within model
+T3,Via-160,0.65,0.3,100,25,50.0,Review
+T3,Via-161,0.65,0.3,50,25,100.0,Within model
+T3,Via-161,0.65,0.3,75,25,75.0,Within model
+T3,Via-161,0.65,0.3,100,25,50.0,Review
+T3,Via-162,0.65,0.3,50,25,100.0,Within model
+T3,Via-162,0.65,0.3,75,25,75.0,Within model
+T3,Via-162,0.65,0.3,100,25,50.0,Review
+T3,Via-163,0.65,0.3,50,25,100.0,Within model
+T3,Via-163,0.65,0.3,75,25,75.0,Within model
+T3,Via-163,0.65,0.3,100,25,50.0,Review
+T3,Via-164,0.65,0.3,50,25,100.0,Within model
+T3,Via-164,0.65,0.3,75,25,75.0,Within model
+T3,Via-164,0.65,0.3,100,25,50.0,Review
+T3,Via-165,0.65,0.3,50,25,100.0,Within model
+T3,Via-165,0.65,0.3,75,25,75.0,Within model
+T3,Via-165,0.65,0.3,100,25,50.0,Review
+T3,Via-166,0.65,0.3,50,25,100.0,Within model
+T3,Via-166,0.65,0.3,75,25,75.0,Within model
+T3,Via-166,0.65,0.3,100,25,50.0,Review
+T3,Via-167,0.65,0.3,50,25,100.0,Within model
+T3,Via-167,0.65,0.3,75,25,75.0,Within model
+T3,Via-167,0.65,0.3,100,25,50.0,Review
+RX,J1.1,1.8,1,50,25,325.0,Within model
+RX,J1.1,1.8,1,75,25,300.0,Within model
+RX,J1.1,1.8,1,100,25,275.0,Within model
+RX,J1.2,1.8,1,50,25,325.0,Within model
+RX,J1.2,1.8,1,75,25,300.0,Within model
+RX,J1.2,1.8,1,100,25,275.0,Within model
+RX,J3.1,1.8,1,50,25,325.0,Within model
+RX,J3.1,1.8,1,75,25,300.0,Within model
+RX,J3.1,1.8,1,100,25,275.0,Within model
+RX,J3.2,1.8,1,50,25,325.0,Within model
+RX,J3.2,1.8,1,75,25,300.0,Within model
+RX,J3.2,1.8,1,100,25,275.0,Within model
+RX,J3.3,1.8,1,50,25,325.0,Within model
+RX,J3.3,1.8,1,75,25,300.0,Within model
+RX,J3.3,1.8,1,100,25,275.0,Within model
+RX,J3.4,1.8,1,50,25,325.0,Within model
+RX,J3.4,1.8,1,75,25,300.0,Within model
+RX,J3.4,1.8,1,100,25,275.0,Within model
+RX,J3.5,1.8,1,50,25,325.0,Within model
+RX,J3.5,1.8,1,75,25,300.0,Within model
+RX,J3.5,1.8,1,100,25,275.0,Within model
+RX,DS1.1,1.8,1,50,25,325.0,Within model
+RX,DS1.1,1.8,1,75,25,300.0,Within model
+RX,DS1.1,1.8,1,100,25,275.0,Within model
+RX,DS1.2,1.8,1,50,25,325.0,Within model
+RX,DS1.2,1.8,1,75,25,300.0,Within model
+RX,DS1.2,1.8,1,100,25,275.0,Within model
+RX,DS1.3,1.8,1,50,25,325.0,Within model
+RX,DS1.3,1.8,1,75,25,300.0,Within model
+RX,DS1.3,1.8,1,100,25,275.0,Within model
+RX,DS1.4,1.8,1,50,25,325.0,Within model
+RX,DS1.4,1.8,1,75,25,300.0,Within model
+RX,DS1.4,1.8,1,100,25,275.0,Within model
+RX,SW1.1,1.68,1,50,25,265.0,Within model
+RX,SW1.1,1.68,1,75,25,240.0,Within model
+RX,SW1.1,1.68,1,100,25,215.0,Within model
+RX,SW1.2,1.68,1,50,25,265.0,Within model
+RX,SW1.2,1.68,1,75,25,240.0,Within model
+RX,SW1.2,1.68,1,100,25,215.0,Within model
+RX,SW2.1,1.68,1,50,25,265.0,Within model
+RX,SW2.1,1.68,1,75,25,240.0,Within model
+RX,SW2.1,1.68,1,100,25,215.0,Within model
+RX,SW2.2,1.68,1,50,25,265.0,Within model
+RX,SW2.2,1.68,1,75,25,240.0,Within model
+RX,SW2.2,1.68,1,100,25,215.0,Within model
+RX,SW3.1,1.68,1,50,25,265.0,Within model
+RX,SW3.1,1.68,1,75,25,240.0,Within model
+RX,SW3.1,1.68,1,100,25,215.0,Within model
+RX,SW3.2,1.68,1,50,25,265.0,Within model
+RX,SW3.2,1.68,1,75,25,240.0,Within model
+RX,SW3.2,1.68,1,100,25,215.0,Within model
+RX,J4.1,1.8,1,50,25,325.0,Within model
+RX,J4.1,1.8,1,75,25,300.0,Within model
+RX,J4.1,1.8,1,100,25,275.0,Within model
+RX,J4.2,1.8,1,50,25,325.0,Within model
+RX,J4.2,1.8,1,75,25,300.0,Within model
+RX,J4.2,1.8,1,100,25,275.0,Within model
+RX,J4.3,1.8,1,50,25,325.0,Within model
+RX,J4.3,1.8,1,75,25,300.0,Within model
+RX,J4.3,1.8,1,100,25,275.0,Within model
+RX,J5.1,1.8,1,50,25,325.0,Within model
+RX,J5.1,1.8,1,75,25,300.0,Within model
+RX,J5.1,1.8,1,100,25,275.0,Within model
+RX,J5.2,1.8,1,50,25,325.0,Within model
+RX,J5.2,1.8,1,75,25,300.0,Within model
+RX,J5.2,1.8,1,100,25,275.0,Within model
+RX,J5.3,1.8,1,50,25,325.0,Within model
+RX,J5.3,1.8,1,75,25,300.0,Within model
+RX,J5.3,1.8,1,100,25,275.0,Within model
+RX,J5.4,1.8,1,50,25,325.0,Within model
+RX,J5.4,1.8,1,75,25,300.0,Within model
+RX,J5.4,1.8,1,100,25,275.0,Within model
+RX,J6.1,1.8,1,50,25,325.0,Within model
+RX,J6.1,1.8,1,75,25,300.0,Within model
+RX,J6.1,1.8,1,100,25,275.0,Within model
+RX,J6.2,1.8,1,50,25,325.0,Within model
+RX,J6.2,1.8,1,75,25,300.0,Within model
+RX,J6.2,1.8,1,100,25,275.0,Within model
+RX,J6.3,1.8,1,50,25,325.0,Within model
+RX,J6.3,1.8,1,75,25,300.0,Within model
+RX,J6.3,1.8,1,100,25,275.0,Within model
+RX,J6.4,1.8,1,50,25,325.0,Within model
+RX,J6.4,1.8,1,75,25,300.0,Within model
+RX,J6.4,1.8,1,100,25,275.0,Within model
+RX,BZ1.1,1.85,1,50,25,350.0,Within model
+RX,BZ1.1,1.85,1,75,25,325.0,Within model
+RX,BZ1.1,1.85,1,100,25,300.0,Within model
+RX,BZ1.2,1.85,1,50,25,350.0,Within model
+RX,BZ1.2,1.85,1,75,25,325.0,Within model
+RX,BZ1.2,1.85,1,100,25,300.0,Within model
+RX,MD1.1,1.85,1.05,50,25,325.0,Within model
+RX,MD1.1,1.85,1.05,75,25,300.0,Within model
+RX,MD1.1,1.85,1.05,100,25,275.0,Within model
+RX,MD1.2,1.85,1.05,50,25,325.0,Within model
+RX,MD1.2,1.85,1.05,75,25,300.0,Within model
+RX,MD1.2,1.85,1.05,100,25,275.0,Within model
+RX,MD1.3,1.85,1.05,50,25,325.0,Within model
+RX,MD1.3,1.85,1.05,75,25,300.0,Within model
+RX,MD1.3,1.85,1.05,100,25,275.0,Within model
+RX,MD1.4,1.85,1.05,50,25,325.0,Within model
+RX,MD1.4,1.85,1.05,75,25,300.0,Within model
+RX,MD1.4,1.85,1.05,100,25,275.0,Within model
+RX,MD1.5,1.85,1.05,50,25,325.0,Within model
+RX,MD1.5,1.85,1.05,75,25,300.0,Within model
+RX,MD1.5,1.85,1.05,100,25,275.0,Within model
+RX,MD1.6,1.85,1.05,50,25,325.0,Within model
+RX,MD1.6,1.85,1.05,75,25,300.0,Within model
+RX,MD1.6,1.85,1.05,100,25,275.0,Within model
+RX,MD1.7,1.85,1.05,50,25,325.0,Within model
+RX,MD1.7,1.85,1.05,75,25,300.0,Within model
+RX,MD1.7,1.85,1.05,100,25,275.0,Within model
+RX,MD1.8,1.85,1.05,50,25,325.0,Within model
+RX,MD1.8,1.85,1.05,75,25,300.0,Within model
+RX,MD1.8,1.85,1.05,100,25,275.0,Within model
+RX,MD1.9,1.85,1.05,50,25,325.0,Within model
+RX,MD1.9,1.85,1.05,75,25,300.0,Within model
+RX,MD1.9,1.85,1.05,100,25,275.0,Within model
+RX,MD1.10,1.85,1.05,50,25,325.0,Within model
+RX,MD1.10,1.85,1.05,75,25,300.0,Within model
+RX,MD1.10,1.85,1.05,100,25,275.0,Within model
+RX,MD1.11,1.85,1.05,50,25,325.0,Within model
+RX,MD1.11,1.85,1.05,75,25,300.0,Within model
+RX,MD1.11,1.85,1.05,100,25,275.0,Within model
+RX,MD1.12,1.85,1.05,50,25,325.0,Within model
+RX,MD1.12,1.85,1.05,75,25,300.0,Within model
+RX,MD1.12,1.85,1.05,100,25,275.0,Within model
+RX,MD1.13,1.85,1.05,50,25,325.0,Within model
+RX,MD1.13,1.85,1.05,75,25,300.0,Within model
+RX,MD1.13,1.85,1.05,100,25,275.0,Within model
+RX,MD1.14,1.85,1.05,50,25,325.0,Within model
+RX,MD1.14,1.85,1.05,75,25,300.0,Within model
+RX,MD1.14,1.85,1.05,100,25,275.0,Within model
+RX,MD1.15,1.85,1.05,50,25,325.0,Within model
+RX,MD1.15,1.85,1.05,75,25,300.0,Within model
+RX,MD1.15,1.85,1.05,100,25,275.0,Within model
+RX,MD1.16,1.85,1.05,50,25,325.0,Within model
+RX,MD1.16,1.85,1.05,75,25,300.0,Within model
+RX,MD1.16,1.85,1.05,100,25,275.0,Within model
+RX,MD1.17,1.85,1.05,50,25,325.0,Within model
+RX,MD1.17,1.85,1.05,75,25,300.0,Within model
+RX,MD1.17,1.85,1.05,100,25,275.0,Within model
+RX,MD1.18,1.85,1.05,50,25,325.0,Within model
+RX,MD1.18,1.85,1.05,75,25,300.0,Within model
+RX,MD1.18,1.85,1.05,100,25,275.0,Within model
+RX,MD1.19,1.85,1.05,50,25,325.0,Within model
+RX,MD1.19,1.85,1.05,75,25,300.0,Within model
+RX,MD1.19,1.85,1.05,100,25,275.0,Within model
+RX,MD1.20,1.85,1.05,50,25,325.0,Within model
+RX,MD1.20,1.85,1.05,75,25,300.0,Within model
+RX,MD1.20,1.85,1.05,100,25,275.0,Within model
+RX,MD1.21,1.85,1.05,50,25,325.0,Within model
+RX,MD1.21,1.85,1.05,75,25,300.0,Within model
+RX,MD1.21,1.85,1.05,100,25,275.0,Within model
+RX,MD1.22,1.85,1.05,50,25,325.0,Within model
+RX,MD1.22,1.85,1.05,75,25,300.0,Within model
+RX,MD1.22,1.85,1.05,100,25,275.0,Within model
+RX,MD1.23,1.85,1.05,50,25,325.0,Within model
+RX,MD1.23,1.85,1.05,75,25,300.0,Within model
+RX,MD1.23,1.85,1.05,100,25,275.0,Within model
+RX,MD1.24,1.85,1.05,50,25,325.0,Within model
+RX,MD1.24,1.85,1.05,75,25,300.0,Within model
+RX,MD1.24,1.85,1.05,100,25,275.0,Within model
+RX,MD1.25,1.85,1.05,50,25,325.0,Within model
+RX,MD1.25,1.85,1.05,75,25,300.0,Within model
+RX,MD1.25,1.85,1.05,100,25,275.0,Within model
+RX,MD1.26,1.85,1.05,50,25,325.0,Within model
+RX,MD1.26,1.85,1.05,75,25,300.0,Within model
+RX,MD1.26,1.85,1.05,100,25,275.0,Within model
+RX,J20.1,1.8,1,50,25,325.0,Within model
+RX,J20.1,1.8,1,75,25,300.0,Within model
+RX,J20.1,1.8,1,100,25,275.0,Within model
+RX,J20.2,1.8,1,50,25,325.0,Within model
+RX,J20.2,1.8,1,75,25,300.0,Within model
+RX,J20.2,1.8,1,100,25,275.0,Within model
+RX,Via-1,0.65,0.3,50,25,100.0,Within model
+RX,Via-1,0.65,0.3,75,25,75.0,Within model
+RX,Via-1,0.65,0.3,100,25,50.0,Review
+RX,Via-2,0.65,0.3,50,25,100.0,Within model
+RX,Via-2,0.65,0.3,75,25,75.0,Within model
+RX,Via-2,0.65,0.3,100,25,50.0,Review
+RX,Via-3,0.65,0.3,50,25,100.0,Within model
+RX,Via-3,0.65,0.3,75,25,75.0,Within model
+RX,Via-3,0.65,0.3,100,25,50.0,Review
+RX,Via-4,0.65,0.3,50,25,100.0,Within model
+RX,Via-4,0.65,0.3,75,25,75.0,Within model
+RX,Via-4,0.65,0.3,100,25,50.0,Review
+RX,Via-5,0.65,0.3,50,25,100.0,Within model
+RX,Via-5,0.65,0.3,75,25,75.0,Within model
+RX,Via-5,0.65,0.3,100,25,50.0,Review
+RX,Via-6,0.65,0.3,50,25,100.0,Within model
+RX,Via-6,0.65,0.3,75,25,75.0,Within model
+RX,Via-6,0.65,0.3,100,25,50.0,Review
+RX,Via-7,0.65,0.3,50,25,100.0,Within model
+RX,Via-7,0.65,0.3,75,25,75.0,Within model
+RX,Via-7,0.65,0.3,100,25,50.0,Review
+RX,Via-8,0.65,0.3,50,25,100.0,Within model
+RX,Via-8,0.65,0.3,75,25,75.0,Within model
+RX,Via-8,0.65,0.3,100,25,50.0,Review
+RX,Via-9,0.65,0.3,50,25,100.0,Within model
+RX,Via-9,0.65,0.3,75,25,75.0,Within model
+RX,Via-9,0.65,0.3,100,25,50.0,Review
+RX,Via-10,0.65,0.3,50,25,100.0,Within model
+RX,Via-10,0.65,0.3,75,25,75.0,Within model
+RX,Via-10,0.65,0.3,100,25,50.0,Review
+RX,Via-11,0.65,0.3,50,25,100.0,Within model
+RX,Via-11,0.65,0.3,75,25,75.0,Within model
+RX,Via-11,0.65,0.3,100,25,50.0,Review
+RX,Via-12,0.65,0.3,50,25,100.0,Within model
+RX,Via-12,0.65,0.3,75,25,75.0,Within model
+RX,Via-12,0.65,0.3,100,25,50.0,Review
+RX,Via-13,0.65,0.3,50,25,100.0,Within model
+RX,Via-13,0.65,0.3,75,25,75.0,Within model
+RX,Via-13,0.65,0.3,100,25,50.0,Review
+RX,Via-14,0.65,0.3,50,25,100.0,Within model
+RX,Via-14,0.65,0.3,75,25,75.0,Within model
+RX,Via-14,0.65,0.3,100,25,50.0,Review
+RX,Via-15,0.65,0.3,50,25,100.0,Within model
+RX,Via-15,0.65,0.3,75,25,75.0,Within model
+RX,Via-15,0.65,0.3,100,25,50.0,Review
+RX,Via-16,0.65,0.3,50,25,100.0,Within model
+RX,Via-16,0.65,0.3,75,25,75.0,Within model
+RX,Via-16,0.65,0.3,100,25,50.0,Review
+RX,Via-17,0.65,0.3,50,25,100.0,Within model
+RX,Via-17,0.65,0.3,75,25,75.0,Within model
+RX,Via-17,0.65,0.3,100,25,50.0,Review
+RX,Via-18,0.65,0.3,50,25,100.0,Within model
+RX,Via-18,0.65,0.3,75,25,75.0,Within model
+RX,Via-18,0.65,0.3,100,25,50.0,Review
+RX,Via-19,0.65,0.3,50,25,100.0,Within model
+RX,Via-19,0.65,0.3,75,25,75.0,Within model
+RX,Via-19,0.65,0.3,100,25,50.0,Review
+RX,Via-20,0.65,0.3,50,25,100.0,Within model
+RX,Via-20,0.65,0.3,75,25,75.0,Within model
+RX,Via-20,0.65,0.3,100,25,50.0,Review
+RX,Via-21,0.65,0.3,50,25,100.0,Within model
+RX,Via-21,0.65,0.3,75,25,75.0,Within model
+RX,Via-21,0.65,0.3,100,25,50.0,Review
+RX,Via-22,0.65,0.3,50,25,100.0,Within model
+RX,Via-22,0.65,0.3,75,25,75.0,Within model
+RX,Via-22,0.65,0.3,100,25,50.0,Review
+RX,Via-23,0.65,0.3,50,25,100.0,Within model
+RX,Via-23,0.65,0.3,75,25,75.0,Within model
+RX,Via-23,0.65,0.3,100,25,50.0,Review
+RX,Via-24,0.65,0.3,50,25,100.0,Within model
+RX,Via-24,0.65,0.3,75,25,75.0,Within model
+RX,Via-24,0.65,0.3,100,25,50.0,Review
+RX,Via-25,0.65,0.3,50,25,100.0,Within model
+RX,Via-25,0.65,0.3,75,25,75.0,Within model
+RX,Via-25,0.65,0.3,100,25,50.0,Review
+RX,Via-26,0.65,0.3,50,25,100.0,Within model
+RX,Via-26,0.65,0.3,75,25,75.0,Within model
+RX,Via-26,0.65,0.3,100,25,50.0,Review
+RX,Via-27,0.65,0.3,50,25,100.0,Within model
+RX,Via-27,0.65,0.3,75,25,75.0,Within model
+RX,Via-27,0.65,0.3,100,25,50.0,Review
+RX,Via-28,0.65,0.3,50,25,100.0,Within model
+RX,Via-28,0.65,0.3,75,25,75.0,Within model
+RX,Via-28,0.65,0.3,100,25,50.0,Review
+RX,Via-29,0.65,0.3,50,25,100.0,Within model
+RX,Via-29,0.65,0.3,75,25,75.0,Within model
+RX,Via-29,0.65,0.3,100,25,50.0,Review
+RX,Via-30,0.65,0.3,50,25,100.0,Within model
+RX,Via-30,0.65,0.3,75,25,75.0,Within model
+RX,Via-30,0.65,0.3,100,25,50.0,Review
+RX,Via-31,0.65,0.3,50,25,100.0,Within model
+RX,Via-31,0.65,0.3,75,25,75.0,Within model
+RX,Via-31,0.65,0.3,100,25,50.0,Review
+RX,Via-32,0.65,0.3,50,25,100.0,Within model
+RX,Via-32,0.65,0.3,75,25,75.0,Within model
+RX,Via-32,0.65,0.3,100,25,50.0,Review
+RX,Via-33,0.65,0.3,50,25,100.0,Within model
+RX,Via-33,0.65,0.3,75,25,75.0,Within model
+RX,Via-33,0.65,0.3,100,25,50.0,Review
+RX,Via-34,0.65,0.3,50,25,100.0,Within model
+RX,Via-34,0.65,0.3,75,25,75.0,Within model
+RX,Via-34,0.65,0.3,100,25,50.0,Review
+RX,Via-35,0.65,0.3,50,25,100.0,Within model
+RX,Via-35,0.65,0.3,75,25,75.0,Within model
+RX,Via-35,0.65,0.3,100,25,50.0,Review
+RX,Via-36,0.65,0.3,50,25,100.0,Within model
+RX,Via-36,0.65,0.3,75,25,75.0,Within model
+RX,Via-36,0.65,0.3,100,25,50.0,Review
+RX,Via-37,0.65,0.3,50,25,100.0,Within model
+RX,Via-37,0.65,0.3,75,25,75.0,Within model
+RX,Via-37,0.65,0.3,100,25,50.0,Review
+RX,Via-38,0.65,0.3,50,25,100.0,Within model
+RX,Via-38,0.65,0.3,75,25,75.0,Within model
+RX,Via-38,0.65,0.3,100,25,50.0,Review
+RX,Via-39,0.65,0.3,50,25,100.0,Within model
+RX,Via-39,0.65,0.3,75,25,75.0,Within model
+RX,Via-39,0.65,0.3,100,25,50.0,Review
+RX,Via-40,0.65,0.3,50,25,100.0,Within model
+RX,Via-40,0.65,0.3,75,25,75.0,Within model
+RX,Via-40,0.65,0.3,100,25,50.0,Review
+RX,Via-41,0.65,0.3,50,25,100.0,Within model
+RX,Via-41,0.65,0.3,75,25,75.0,Within model
+RX,Via-41,0.65,0.3,100,25,50.0,Review
+RX,Via-42,0.65,0.3,50,25,100.0,Within model
+RX,Via-42,0.65,0.3,75,25,75.0,Within model
+RX,Via-42,0.65,0.3,100,25,50.0,Review
+RX,Via-43,0.65,0.3,50,25,100.0,Within model
+RX,Via-43,0.65,0.3,75,25,75.0,Within model
+RX,Via-43,0.65,0.3,100,25,50.0,Review
+RX,Via-44,0.65,0.3,50,25,100.0,Within model
+RX,Via-44,0.65,0.3,75,25,75.0,Within model
+RX,Via-44,0.65,0.3,100,25,50.0,Review
+RX,Via-45,0.65,0.3,50,25,100.0,Within model
+RX,Via-45,0.65,0.3,75,25,75.0,Within model
+RX,Via-45,0.65,0.3,100,25,50.0,Review
+RX,Via-46,0.65,0.3,50,25,100.0,Within model
+RX,Via-46,0.65,0.3,75,25,75.0,Within model
+RX,Via-46,0.65,0.3,100,25,50.0,Review
+RX,Via-47,0.65,0.3,50,25,100.0,Within model
+RX,Via-47,0.65,0.3,75,25,75.0,Within model
+RX,Via-47,0.65,0.3,100,25,50.0,Review
+RX,Via-48,0.65,0.3,50,25,100.0,Within model
+RX,Via-48,0.65,0.3,75,25,75.0,Within model
+RX,Via-48,0.65,0.3,100,25,50.0,Review
+RX,Via-49,0.65,0.3,50,25,100.0,Within model
+RX,Via-49,0.65,0.3,75,25,75.0,Within model
+RX,Via-49,0.65,0.3,100,25,50.0,Review
+RX,Via-50,0.65,0.3,50,25,100.0,Within model
+RX,Via-50,0.65,0.3,75,25,75.0,Within model
+RX,Via-50,0.65,0.3,100,25,50.0,Review
+RX,Via-51,0.65,0.3,50,25,100.0,Within model
+RX,Via-51,0.65,0.3,75,25,75.0,Within model
+RX,Via-51,0.65,0.3,100,25,50.0,Review
+RX,Via-52,0.65,0.3,50,25,100.0,Within model
+RX,Via-52,0.65,0.3,75,25,75.0,Within model
+RX,Via-52,0.65,0.3,100,25,50.0,Review
+RX,Via-53,0.65,0.3,50,25,100.0,Within model
+RX,Via-53,0.65,0.3,75,25,75.0,Within model
+RX,Via-53,0.65,0.3,100,25,50.0,Review
+RX,Via-54,0.65,0.3,50,25,100.0,Within model
+RX,Via-54,0.65,0.3,75,25,75.0,Within model
+RX,Via-54,0.65,0.3,100,25,50.0,Review
+RX,Via-55,0.65,0.3,50,25,100.0,Within model
+RX,Via-55,0.65,0.3,75,25,75.0,Within model
+RX,Via-55,0.65,0.3,100,25,50.0,Review
+RX,Via-56,0.65,0.3,50,25,100.0,Within model
+RX,Via-56,0.65,0.3,75,25,75.0,Within model
+RX,Via-56,0.65,0.3,100,25,50.0,Review
+RX,Via-57,0.65,0.3,50,25,100.0,Within model
+RX,Via-57,0.65,0.3,75,25,75.0,Within model
+RX,Via-57,0.65,0.3,100,25,50.0,Review
+RX,Via-58,0.65,0.3,50,25,100.0,Within model
+RX,Via-58,0.65,0.3,75,25,75.0,Within model
+RX,Via-58,0.65,0.3,100,25,50.0,Review
+RX,Via-59,0.65,0.3,50,25,100.0,Within model
+RX,Via-59,0.65,0.3,75,25,75.0,Within model
+RX,Via-59,0.65,0.3,100,25,50.0,Review
+RX,Via-60,0.65,0.3,50,25,100.0,Within model
+RX,Via-60,0.65,0.3,75,25,75.0,Within model
+RX,Via-60,0.65,0.3,100,25,50.0,Review
+RX,Via-61,0.65,0.3,50,25,100.0,Within model
+RX,Via-61,0.65,0.3,75,25,75.0,Within model
+RX,Via-61,0.65,0.3,100,25,50.0,Review
+RX,Via-62,0.65,0.3,50,25,100.0,Within model
+RX,Via-62,0.65,0.3,75,25,75.0,Within model
+RX,Via-62,0.65,0.3,100,25,50.0,Review
+RX,Via-63,0.65,0.3,50,25,100.0,Within model
+RX,Via-63,0.65,0.3,75,25,75.0,Within model
+RX,Via-63,0.65,0.3,100,25,50.0,Review
+RX,Via-64,0.65,0.3,50,25,100.0,Within model
+RX,Via-64,0.65,0.3,75,25,75.0,Within model
+RX,Via-64,0.65,0.3,100,25,50.0,Review
+RX,Via-65,0.65,0.3,50,25,100.0,Within model
+RX,Via-65,0.65,0.3,75,25,75.0,Within model
+RX,Via-65,0.65,0.3,100,25,50.0,Review
+RX,Via-66,0.65,0.3,50,25,100.0,Within model
+RX,Via-66,0.65,0.3,75,25,75.0,Within model
+RX,Via-66,0.65,0.3,100,25,50.0,Review
+RX,Via-67,0.65,0.3,50,25,100.0,Within model
+RX,Via-67,0.65,0.3,75,25,75.0,Within model
+RX,Via-67,0.65,0.3,100,25,50.0,Review
+RX,Via-68,0.65,0.3,50,25,100.0,Within model
+RX,Via-68,0.65,0.3,75,25,75.0,Within model
+RX,Via-68,0.65,0.3,100,25,50.0,Review
+RX,Via-69,0.65,0.3,50,25,100.0,Within model
+RX,Via-69,0.65,0.3,75,25,75.0,Within model
+RX,Via-69,0.65,0.3,100,25,50.0,Review
+RX,Via-70,0.65,0.3,50,25,100.0,Within model
+RX,Via-70,0.65,0.3,75,25,75.0,Within model
+RX,Via-70,0.65,0.3,100,25,50.0,Review
+RX,Via-71,0.65,0.3,50,25,100.0,Within model
+RX,Via-71,0.65,0.3,75,25,75.0,Within model
+RX,Via-71,0.65,0.3,100,25,50.0,Review
+RX,Via-72,0.65,0.3,50,25,100.0,Within model
+RX,Via-72,0.65,0.3,75,25,75.0,Within model
+RX,Via-72,0.65,0.3,100,25,50.0,Review
+RX,Via-73,0.65,0.3,50,25,100.0,Within model
+RX,Via-73,0.65,0.3,75,25,75.0,Within model
+RX,Via-73,0.65,0.3,100,25,50.0,Review
+RX,Via-74,0.65,0.3,50,25,100.0,Within model
+RX,Via-74,0.65,0.3,75,25,75.0,Within model
+RX,Via-74,0.65,0.3,100,25,50.0,Review
+RX,Via-75,0.65,0.3,50,25,100.0,Within model
+RX,Via-75,0.65,0.3,75,25,75.0,Within model
+RX,Via-75,0.65,0.3,100,25,50.0,Review
+RX,Via-76,0.65,0.3,50,25,100.0,Within model
+RX,Via-76,0.65,0.3,75,25,75.0,Within model
+RX,Via-76,0.65,0.3,100,25,50.0,Review
+RX,Via-77,0.65,0.3,50,25,100.0,Within model
+RX,Via-77,0.65,0.3,75,25,75.0,Within model
+RX,Via-77,0.65,0.3,100,25,50.0,Review
+RX,Via-78,0.65,0.3,50,25,100.0,Within model
+RX,Via-78,0.65,0.3,75,25,75.0,Within model
+RX,Via-78,0.65,0.3,100,25,50.0,Review
+RX,Via-79,0.65,0.3,50,25,100.0,Within model
+RX,Via-79,0.65,0.3,75,25,75.0,Within model
+RX,Via-79,0.65,0.3,100,25,50.0,Review
+RX,Via-80,0.65,0.3,50,25,100.0,Within model
+RX,Via-80,0.65,0.3,75,25,75.0,Within model
+RX,Via-80,0.65,0.3,100,25,50.0,Review
+RX,Via-81,0.65,0.3,50,25,100.0,Within model
+RX,Via-81,0.65,0.3,75,25,75.0,Within model
+RX,Via-81,0.65,0.3,100,25,50.0,Review
+RX,Via-82,0.65,0.3,50,25,100.0,Within model
+RX,Via-82,0.65,0.3,75,25,75.0,Within model
+RX,Via-82,0.65,0.3,100,25,50.0,Review
+RX,Via-83,0.65,0.3,50,25,100.0,Within model
+RX,Via-83,0.65,0.3,75,25,75.0,Within model
+RX,Via-83,0.65,0.3,100,25,50.0,Review
+RX,Via-84,0.65,0.3,50,25,100.0,Within model
+RX,Via-84,0.65,0.3,75,25,75.0,Within model
+RX,Via-84,0.65,0.3,100,25,50.0,Review
+RX,Via-85,0.65,0.3,50,25,100.0,Within model
+RX,Via-85,0.65,0.3,75,25,75.0,Within model
+RX,Via-85,0.65,0.3,100,25,50.0,Review
+RX,Via-86,0.65,0.3,50,25,100.0,Within model
+RX,Via-86,0.65,0.3,75,25,75.0,Within model
+RX,Via-86,0.65,0.3,100,25,50.0,Review
+RX,Via-87,0.65,0.3,50,25,100.0,Within model
+RX,Via-87,0.65,0.3,75,25,75.0,Within model
+RX,Via-87,0.65,0.3,100,25,50.0,Review
+RX,Via-88,0.65,0.3,50,25,100.0,Within model
+RX,Via-88,0.65,0.3,75,25,75.0,Within model
+RX,Via-88,0.65,0.3,100,25,50.0,Review
+RX,Via-89,0.65,0.3,50,25,100.0,Within model
+RX,Via-89,0.65,0.3,75,25,75.0,Within model
+RX,Via-89,0.65,0.3,100,25,50.0,Review
+RX,Via-90,0.65,0.3,50,25,100.0,Within model
+RX,Via-90,0.65,0.3,75,25,75.0,Within model
+RX,Via-90,0.65,0.3,100,25,50.0,Review
+RX,Via-91,0.65,0.3,50,25,100.0,Within model
+RX,Via-91,0.65,0.3,75,25,75.0,Within model
+RX,Via-91,0.65,0.3,100,25,50.0,Review
+RX,Via-92,0.65,0.3,50,25,100.0,Within model
+RX,Via-92,0.65,0.3,75,25,75.0,Within model
+RX,Via-92,0.65,0.3,100,25,50.0,Review
+RX,Via-93,0.65,0.3,50,25,100.0,Within model
+RX,Via-93,0.65,0.3,75,25,75.0,Within model
+RX,Via-93,0.65,0.3,100,25,50.0,Review

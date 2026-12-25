@@ -1,0 +1,380 @@
+[
+  {
+    "id": 1,
+    "key": "thermalRisk",
+    "action": "Keep the pump off and request a winding and load check.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 2,
+    "key": "lowVoltage",
+    "action": "Wait for a stable supply and review the low voltage event.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 3,
+    "key": "highVoltage",
+    "action": "Keep the pump off and report persistent high voltage.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 4,
+    "key": "voltageSwingRatio",
+    "action": "Compare supply variation with the site limit before rescheduling.",
+    "limit": 1,
+    "panel": false
+  },
+  {
+    "id": 5,
+    "key": "phaseLoss",
+    "action": "Request a three-phase supply check.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 6,
+    "key": "reversePhase",
+    "action": "Keep the starter disabled pending a phase order check.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 7,
+    "key": "imbalance",
+    "action": "Request a phase load and supply review.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 8,
+    "key": "overload",
+    "action": "Stop and have the load and protection settings checked.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 9,
+    "key": "hot",
+    "action": "Allow cooling and arrange a temperature investigation.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 10,
+    "key": "stall",
+    "action": "Avoid repeated starts and request a mechanical inspection.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 11,
+    "key": "failedStarts",
+    "action": "Review failed starts in the event log before retrying.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 12,
+    "key": "startsRatio",
+    "action": "Defer the next run until the start window clears.",
+    "limit": 1,
+    "panel": true
+  },
+  {
+    "id": 13,
+    "key": "unrequestedRun",
+    "action": "Treat the pump as running and request local isolation.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 14,
+    "key": "feedbackTrip",
+    "action": "Treat starter position as uncertain and get local confirmation.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 15,
+    "key": "sourceLow",
+    "action": "Suspend pumping and check source recovery.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 16,
+    "key": "drawdownRatio",
+    "action": "Reduce planned volume and compare the next level reading.",
+    "limit": 1,
+    "panel": false
+  },
+  {
+    "id": 17,
+    "key": "tankHigh",
+    "action": "End filling and verify tank level locally.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 18,
+    "key": "noFlow",
+    "action": "Stop and check source level and priming.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 19,
+    "key": "flowDeficitRatio",
+    "action": "Compare flow with the commissioned baseline for this zone.",
+    "limit": 1,
+    "panel": false
+  },
+  {
+    "id": 20,
+    "key": "leakPattern",
+    "action": "Stop and arrange an inspection of the discharge line.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 21,
+    "key": "restrictionPattern",
+    "action": "Request a filter and discharge path inspection.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 22,
+    "key": "pressureTrip",
+    "action": "Suspend delivery and review the pressure record.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 23,
+    "key": "volumeRatio",
+    "action": "End the job and compare metered litres against the allocation.",
+    "limit": 1,
+    "panel": true
+  },
+  {
+    "id": 24,
+    "key": "refillTimeRatio",
+    "action": "Extend the rest interval and review well recharge.",
+    "limit": 1,
+    "panel": false
+  },
+  {
+    "id": 25,
+    "key": "travelKmRatio",
+    "action": "Review current remote status before arranging travel.",
+    "limit": 1,
+    "panel": false
+  },
+  {
+    "id": 26,
+    "key": "nightVisit",
+    "action": "Schedule a daylight inspection and use monitored alerts.",
+    "limit": 0,
+    "panel": false
+  },
+  {
+    "id": 27,
+    "key": "unsafeAccess",
+    "action": "Avoid the site and request qualified local support.",
+    "limit": 0,
+    "panel": false
+  },
+  {
+    "id": 28,
+    "key": "outage",
+    "action": "Wait for supply restoration and confirm stopped status.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 29,
+    "key": "runtimeRatio",
+    "action": "End the overdue cycle and verify stop feedback.",
+    "limit": 1,
+    "panel": true
+  },
+  {
+    "id": 30,
+    "key": "unseenSites",
+    "action": "Check the last update for each offline farm.",
+    "limit": 0,
+    "panel": false
+  },
+  {
+    "id": 31,
+    "key": "startUnconfirmed",
+    "action": "Check current and starter feedback before any new command.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 32,
+    "key": "stopUnconfirmed",
+    "action": "Assume the pump is running and request immediate local isolation.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 33,
+    "key": "alarmAgeRatio",
+    "action": "Escalate the unacknowledged alert to the duty operator.",
+    "limit": 1,
+    "panel": false
+  },
+  {
+    "id": 34,
+    "key": "unassignedJobs",
+    "action": "Assign an operator or approve a timed job.",
+    "limit": 0,
+    "panel": false
+  },
+  {
+    "id": 35,
+    "key": "phoneUnavailable",
+    "action": "Use a paired receiver and confirm the selected farm.",
+    "limit": 0,
+    "panel": false
+  },
+  {
+    "id": 36,
+    "key": "missedJobs",
+    "action": "Reschedule within the remaining water allocation.",
+    "limit": 0,
+    "panel": false
+  },
+  {
+    "id": 37,
+    "key": "energyPerVolumeRatio",
+    "action": "Compare metered energy per cubic metre at the same head.",
+    "limit": 1,
+    "panel": false
+  },
+  {
+    "id": 38,
+    "key": "repeatHeatTrips",
+    "action": "Review repeated heating with a motor service technician.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 39,
+    "key": "unknownCause",
+    "action": "Preserve the trip record and request diagnosis.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 40,
+    "key": "hourCounterGap",
+    "action": "Mark the service interval uncertain and reconcile run hours.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 41,
+    "key": "historyGaps",
+    "action": "Export available events and check storage and power.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 42,
+    "key": "serviceDue",
+    "action": "Arrange the scheduled service and retain the job record.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 43,
+    "key": "flowDeclineRatio",
+    "action": "Compare matched operating points and book a performance check.",
+    "limit": 1,
+    "panel": false
+  },
+  {
+    "id": 44,
+    "key": "waterBalanceErrorRatio",
+    "action": "Compare delivered and received volume and check both meters.",
+    "limit": 1,
+    "panel": false
+  },
+  {
+    "id": 45,
+    "key": "tamper",
+    "action": "Verify security remotely and avoid confronting intruders.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 46,
+    "key": "capacitorAlarm",
+    "action": "Request a single-phase starter inspection.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 47,
+    "key": "vibrationAlarm",
+    "action": "Request a bearing and alignment inspection.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 48,
+    "key": "earthDeviceTrip",
+    "action": "Stay clear and have a qualified electrician investigate the external protective trip.",
+    "limit": 0,
+    "panel": false
+  },
+  {
+    "id": 49,
+    "key": "surgeDeviceFault",
+    "action": "Request inspection of the external surge protector.",
+    "limit": 0,
+    "panel": false
+  },
+  {
+    "id": 50,
+    "key": "moistureSurplus",
+    "action": "Review soil moisture and rainfall before scheduling irrigation.",
+    "limit": 0,
+    "panel": false
+  },
+  {
+    "id": 51,
+    "key": "sandAlarm",
+    "action": "Suspend pumping and request a water and intake inspection.",
+    "limit": 0,
+    "panel": true
+  },
+  {
+    "id": 52,
+    "key": "deniedAttempts",
+    "action": "Review rejected requests and revoke unknown devices.",
+    "limit": 0,
+    "panel": false
+  },
+  {
+    "id": 53,
+    "key": "zoneSpreadRatio",
+    "action": "Compare litres per area and rebalance zone schedules.",
+    "limit": 1,
+    "panel": false
+  },
+  {
+    "id": 54,
+    "key": "seasonVolumeRatio",
+    "action": "Suspend further allocation and review seasonal extraction.",
+    "limit": 1,
+    "panel": false
+  }
+]

@@ -1,0 +1,577 @@
+﻿Faults,Order,Energy_path,Reported_clear,False_clear,Latent_closed,Disposition
+None,0,0,1,0,0,Inhibited model
+A_weld,1,0,0,0,0,Inhibited model
+B_weld,1,0,0,0,0,Inhibited model
+A_stuck_drive,1,0,0,0,0,Inhibited model
+B_stuck_drive,1,0,0,0,0,Inhibited model
+A_stop_input_blind,1,0,0,0,0,Inhibited model
+B_stop_input_blind,1,0,0,0,0,Inhibited model
+A_mirror_false_open,1,0,1,0,0,Inhibited model
+B_mirror_false_open,1,0,1,0,0,Inhibited model
+I_false_zero,1,0,1,0,0,Inhibited model
+I_missing,1,0,0,0,0,Inhibited model
+A_mirror_missing,1,0,0,0,0,Inhibited model
+B_mirror_missing,1,0,0,0,0,Inhibited model
+common_drive,1,1,0,0,0,Unacceptable path
+bypass_supply,1,1,0,0,0,Unacceptable path
+MCU_stuck_request,1,0,1,0,0,Inhibited model
+A_weld + B_weld,2,1,0,0,0,Unacceptable path
+A_weld + A_stuck_drive,2,0,0,0,0,Inhibited model
+A_weld + B_stuck_drive,2,1,0,0,0,Unacceptable path
+A_weld + A_stop_input_blind,2,0,0,0,0,Inhibited model
+A_weld + B_stop_input_blind,2,1,0,0,0,Unacceptable path
+A_weld + A_mirror_false_open,2,0,1,0,1,Inspect hidden fault
+A_weld + B_mirror_false_open,2,0,0,0,0,Inhibited model
+A_weld + I_false_zero,2,0,0,0,0,Inhibited model
+A_weld + I_missing,2,0,0,0,0,Inhibited model
+A_weld + A_mirror_missing,2,0,0,0,0,Inhibited model
+A_weld + B_mirror_missing,2,0,0,0,0,Inhibited model
+A_weld + common_drive,2,1,0,0,0,Unacceptable path
+A_weld + bypass_supply,2,1,0,0,0,Unacceptable path
+A_weld + MCU_stuck_request,2,0,0,0,0,Inhibited model
+B_weld + A_stuck_drive,2,1,0,0,0,Unacceptable path
+B_weld + B_stuck_drive,2,0,0,0,0,Inhibited model
+B_weld + A_stop_input_blind,2,1,0,0,0,Unacceptable path
+B_weld + B_stop_input_blind,2,0,0,0,0,Inhibited model
+B_weld + A_mirror_false_open,2,0,0,0,0,Inhibited model
+B_weld + B_mirror_false_open,2,0,1,0,1,Inspect hidden fault
+B_weld + I_false_zero,2,0,0,0,0,Inhibited model
+B_weld + I_missing,2,0,0,0,0,Inhibited model
+B_weld + A_mirror_missing,2,0,0,0,0,Inhibited model
+B_weld + B_mirror_missing,2,0,0,0,0,Inhibited model
+B_weld + common_drive,2,1,0,0,0,Unacceptable path
+B_weld + bypass_supply,2,1,0,0,0,Unacceptable path
+B_weld + MCU_stuck_request,2,0,0,0,0,Inhibited model
+A_stuck_drive + B_stuck_drive,2,1,0,0,0,Unacceptable path
+A_stuck_drive + A_stop_input_blind,2,0,0,0,0,Inhibited model
+A_stuck_drive + B_stop_input_blind,2,1,0,0,0,Unacceptable path
+A_stuck_drive + A_mirror_false_open,2,0,1,0,1,Inspect hidden fault
+A_stuck_drive + B_mirror_false_open,2,0,0,0,0,Inhibited model
+A_stuck_drive + I_false_zero,2,0,0,0,0,Inhibited model
+A_stuck_drive + I_missing,2,0,0,0,0,Inhibited model
+A_stuck_drive + A_mirror_missing,2,0,0,0,0,Inhibited model
+A_stuck_drive + B_mirror_missing,2,0,0,0,0,Inhibited model
+A_stuck_drive + common_drive,2,1,0,0,0,Unacceptable path
+A_stuck_drive + bypass_supply,2,1,0,0,0,Unacceptable path
+A_stuck_drive + MCU_stuck_request,2,0,0,0,0,Inhibited model
+B_stuck_drive + A_stop_input_blind,2,1,0,0,0,Unacceptable path
+B_stuck_drive + B_stop_input_blind,2,0,0,0,0,Inhibited model
+B_stuck_drive + A_mirror_false_open,2,0,0,0,0,Inhibited model
+B_stuck_drive + B_mirror_false_open,2,0,1,0,1,Inspect hidden fault
+B_stuck_drive + I_false_zero,2,0,0,0,0,Inhibited model
+B_stuck_drive + I_missing,2,0,0,0,0,Inhibited model
+B_stuck_drive + A_mirror_missing,2,0,0,0,0,Inhibited model
+B_stuck_drive + B_mirror_missing,2,0,0,0,0,Inhibited model
+B_stuck_drive + common_drive,2,1,0,0,0,Unacceptable path
+B_stuck_drive + bypass_supply,2,1,0,0,0,Unacceptable path
+B_stuck_drive + MCU_stuck_request,2,0,0,0,0,Inhibited model
+A_stop_input_blind + B_stop_input_blind,2,1,0,0,0,Unacceptable path
+A_stop_input_blind + A_mirror_false_open,2,0,1,0,1,Inspect hidden fault
+A_stop_input_blind + B_mirror_false_open,2,0,0,0,0,Inhibited model
+A_stop_input_blind + I_false_zero,2,0,0,0,0,Inhibited model
+A_stop_input_blind + I_missing,2,0,0,0,0,Inhibited model
+A_stop_input_blind + A_mirror_missing,2,0,0,0,0,Inhibited model
+A_stop_input_blind + B_mirror_missing,2,0,0,0,0,Inhibited model
+A_stop_input_blind + common_drive,2,1,0,0,0,Unacceptable path
+A_stop_input_blind + bypass_supply,2,1,0,0,0,Unacceptable path
+A_stop_input_blind + MCU_stuck_request,2,0,0,0,0,Inhibited model
+B_stop_input_blind + A_mirror_false_open,2,0,0,0,0,Inhibited model
+B_stop_input_blind + B_mirror_false_open,2,0,1,0,1,Inspect hidden fault
+B_stop_input_blind + I_false_zero,2,0,0,0,0,Inhibited model
+B_stop_input_blind + I_missing,2,0,0,0,0,Inhibited model
+B_stop_input_blind + A_mirror_missing,2,0,0,0,0,Inhibited model
+B_stop_input_blind + B_mirror_missing,2,0,0,0,0,Inhibited model
+B_stop_input_blind + common_drive,2,1,0,0,0,Unacceptable path
+B_stop_input_blind + bypass_supply,2,1,0,0,0,Unacceptable path
+B_stop_input_blind + MCU_stuck_request,2,0,0,0,0,Inhibited model
+A_mirror_false_open + B_mirror_false_open,2,0,1,0,0,Inhibited model
+A_mirror_false_open + I_false_zero,2,0,1,0,0,Inhibited model
+A_mirror_false_open + I_missing,2,0,0,0,0,Inhibited model
+A_mirror_false_open + A_mirror_missing,2,0,0,0,0,Inhibited model
+A_mirror_false_open + B_mirror_missing,2,0,0,0,0,Inhibited model
+A_mirror_false_open + common_drive,2,1,0,0,0,Unacceptable path
+A_mirror_false_open + bypass_supply,2,1,0,0,0,Unacceptable path
+A_mirror_false_open + MCU_stuck_request,2,0,1,0,0,Inhibited model
+B_mirror_false_open + I_false_zero,2,0,1,0,0,Inhibited model
+B_mirror_false_open + I_missing,2,0,0,0,0,Inhibited model
+B_mirror_false_open + A_mirror_missing,2,0,0,0,0,Inhibited model
+B_mirror_false_open + B_mirror_missing,2,0,0,0,0,Inhibited model
+B_mirror_false_open + common_drive,2,1,0,0,0,Unacceptable path
+B_mirror_false_open + bypass_supply,2,1,0,0,0,Unacceptable path
+B_mirror_false_open + MCU_stuck_request,2,0,1,0,0,Inhibited model
+I_false_zero + I_missing,2,0,0,0,0,Inhibited model
+I_false_zero + A_mirror_missing,2,0,0,0,0,Inhibited model
+I_false_zero + B_mirror_missing,2,0,0,0,0,Inhibited model
+I_false_zero + common_drive,2,1,0,0,0,Unacceptable path
+I_false_zero + bypass_supply,2,1,1,1,0,Unacceptable path
+I_false_zero + MCU_stuck_request,2,0,1,0,0,Inhibited model
+I_missing + A_mirror_missing,2,0,0,0,0,Inhibited model
+I_missing + B_mirror_missing,2,0,0,0,0,Inhibited model
+I_missing + common_drive,2,1,0,0,0,Unacceptable path
+I_missing + bypass_supply,2,1,0,0,0,Unacceptable path
+I_missing + MCU_stuck_request,2,0,0,0,0,Inhibited model
+A_mirror_missing + B_mirror_missing,2,0,0,0,0,Inhibited model
+A_mirror_missing + common_drive,2,1,0,0,0,Unacceptable path
+A_mirror_missing + bypass_supply,2,1,0,0,0,Unacceptable path
+A_mirror_missing + MCU_stuck_request,2,0,0,0,0,Inhibited model
+B_mirror_missing + common_drive,2,1,0,0,0,Unacceptable path
+B_mirror_missing + bypass_supply,2,1,0,0,0,Unacceptable path
+B_mirror_missing + MCU_stuck_request,2,0,0,0,0,Inhibited model
+common_drive + bypass_supply,2,1,0,0,0,Unacceptable path
+common_drive + MCU_stuck_request,2,1,0,0,0,Unacceptable path
+bypass_supply + MCU_stuck_request,2,1,0,0,0,Unacceptable path
+A_weld + B_weld + A_stuck_drive,3,1,0,0,0,Unacceptable path
+A_weld + B_weld + B_stuck_drive,3,1,0,0,0,Unacceptable path
+A_weld + B_weld + A_stop_input_blind,3,1,0,0,0,Unacceptable path
+A_weld + B_weld + B_stop_input_blind,3,1,0,0,0,Unacceptable path
+A_weld + B_weld + A_mirror_false_open,3,1,0,0,0,Unacceptable path
+A_weld + B_weld + B_mirror_false_open,3,1,0,0,0,Unacceptable path
+A_weld + B_weld + I_false_zero,3,1,0,0,0,Unacceptable path
+A_weld + B_weld + I_missing,3,1,0,0,0,Unacceptable path
+A_weld + B_weld + A_mirror_missing,3,1,0,0,0,Unacceptable path
+A_weld + B_weld + B_mirror_missing,3,1,0,0,0,Unacceptable path
+A_weld + B_weld + common_drive,3,1,0,0,0,Unacceptable path
+A_weld + B_weld + bypass_supply,3,1,0,0,0,Unacceptable path
+A_weld + B_weld + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_weld + A_stuck_drive + B_stuck_drive,3,1,0,0,0,Unacceptable path
+A_weld + A_stuck_drive + A_stop_input_blind,3,0,0,0,0,Inhibited model
+A_weld + A_stuck_drive + B_stop_input_blind,3,1,0,0,0,Unacceptable path
+A_weld + A_stuck_drive + A_mirror_false_open,3,0,1,0,1,Inspect hidden fault
+A_weld + A_stuck_drive + B_mirror_false_open,3,0,0,0,0,Inhibited model
+A_weld + A_stuck_drive + I_false_zero,3,0,0,0,0,Inhibited model
+A_weld + A_stuck_drive + I_missing,3,0,0,0,0,Inhibited model
+A_weld + A_stuck_drive + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + A_stuck_drive + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + A_stuck_drive + common_drive,3,1,0,0,0,Unacceptable path
+A_weld + A_stuck_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+A_weld + A_stuck_drive + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_weld + B_stuck_drive + A_stop_input_blind,3,1,0,0,0,Unacceptable path
+A_weld + B_stuck_drive + B_stop_input_blind,3,1,0,0,0,Unacceptable path
+A_weld + B_stuck_drive + A_mirror_false_open,3,1,0,0,0,Unacceptable path
+A_weld + B_stuck_drive + B_mirror_false_open,3,1,0,0,0,Unacceptable path
+A_weld + B_stuck_drive + I_false_zero,3,1,0,0,0,Unacceptable path
+A_weld + B_stuck_drive + I_missing,3,1,0,0,0,Unacceptable path
+A_weld + B_stuck_drive + A_mirror_missing,3,1,0,0,0,Unacceptable path
+A_weld + B_stuck_drive + B_mirror_missing,3,1,0,0,0,Unacceptable path
+A_weld + B_stuck_drive + common_drive,3,1,0,0,0,Unacceptable path
+A_weld + B_stuck_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+A_weld + B_stuck_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_weld + A_stop_input_blind + B_stop_input_blind,3,1,0,0,0,Unacceptable path
+A_weld + A_stop_input_blind + A_mirror_false_open,3,0,1,0,1,Inspect hidden fault
+A_weld + A_stop_input_blind + B_mirror_false_open,3,0,0,0,0,Inhibited model
+A_weld + A_stop_input_blind + I_false_zero,3,0,0,0,0,Inhibited model
+A_weld + A_stop_input_blind + I_missing,3,0,0,0,0,Inhibited model
+A_weld + A_stop_input_blind + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + A_stop_input_blind + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + A_stop_input_blind + common_drive,3,1,0,0,0,Unacceptable path
+A_weld + A_stop_input_blind + bypass_supply,3,1,0,0,0,Unacceptable path
+A_weld + A_stop_input_blind + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_weld + B_stop_input_blind + A_mirror_false_open,3,1,0,0,0,Unacceptable path
+A_weld + B_stop_input_blind + B_mirror_false_open,3,1,0,0,0,Unacceptable path
+A_weld + B_stop_input_blind + I_false_zero,3,1,0,0,0,Unacceptable path
+A_weld + B_stop_input_blind + I_missing,3,1,0,0,0,Unacceptable path
+A_weld + B_stop_input_blind + A_mirror_missing,3,1,0,0,0,Unacceptable path
+A_weld + B_stop_input_blind + B_mirror_missing,3,1,0,0,0,Unacceptable path
+A_weld + B_stop_input_blind + common_drive,3,1,0,0,0,Unacceptable path
+A_weld + B_stop_input_blind + bypass_supply,3,1,0,0,0,Unacceptable path
+A_weld + B_stop_input_blind + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_weld + A_mirror_false_open + B_mirror_false_open,3,0,1,0,1,Inspect hidden fault
+A_weld + A_mirror_false_open + I_false_zero,3,0,1,0,1,Inspect hidden fault
+A_weld + A_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+A_weld + A_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + A_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + A_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+A_weld + A_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+A_weld + A_mirror_false_open + MCU_stuck_request,3,0,1,0,1,Inspect hidden fault
+A_weld + B_mirror_false_open + I_false_zero,3,0,0,0,0,Inhibited model
+A_weld + B_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+A_weld + B_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + B_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + B_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+A_weld + B_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+A_weld + B_mirror_false_open + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_weld + I_false_zero + I_missing,3,0,0,0,0,Inhibited model
+A_weld + I_false_zero + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + I_false_zero + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + I_false_zero + common_drive,3,1,0,0,0,Unacceptable path
+A_weld + I_false_zero + bypass_supply,3,1,0,0,0,Unacceptable path
+A_weld + I_false_zero + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_weld + I_missing + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + I_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + I_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_weld + I_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_weld + I_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_weld + A_mirror_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_weld + A_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_weld + A_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_weld + A_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_weld + B_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_weld + B_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_weld + B_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_weld + common_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+A_weld + common_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_weld + bypass_supply + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_weld + A_stuck_drive + B_stuck_drive,3,1,0,0,0,Unacceptable path
+B_weld + A_stuck_drive + A_stop_input_blind,3,1,0,0,0,Unacceptable path
+B_weld + A_stuck_drive + B_stop_input_blind,3,1,0,0,0,Unacceptable path
+B_weld + A_stuck_drive + A_mirror_false_open,3,1,0,0,0,Unacceptable path
+B_weld + A_stuck_drive + B_mirror_false_open,3,1,0,0,0,Unacceptable path
+B_weld + A_stuck_drive + I_false_zero,3,1,0,0,0,Unacceptable path
+B_weld + A_stuck_drive + I_missing,3,1,0,0,0,Unacceptable path
+B_weld + A_stuck_drive + A_mirror_missing,3,1,0,0,0,Unacceptable path
+B_weld + A_stuck_drive + B_mirror_missing,3,1,0,0,0,Unacceptable path
+B_weld + A_stuck_drive + common_drive,3,1,0,0,0,Unacceptable path
+B_weld + A_stuck_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+B_weld + A_stuck_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_weld + B_stuck_drive + A_stop_input_blind,3,1,0,0,0,Unacceptable path
+B_weld + B_stuck_drive + B_stop_input_blind,3,0,0,0,0,Inhibited model
+B_weld + B_stuck_drive + A_mirror_false_open,3,0,0,0,0,Inhibited model
+B_weld + B_stuck_drive + B_mirror_false_open,3,0,1,0,1,Inspect hidden fault
+B_weld + B_stuck_drive + I_false_zero,3,0,0,0,0,Inhibited model
+B_weld + B_stuck_drive + I_missing,3,0,0,0,0,Inhibited model
+B_weld + B_stuck_drive + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + B_stuck_drive + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + B_stuck_drive + common_drive,3,1,0,0,0,Unacceptable path
+B_weld + B_stuck_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+B_weld + B_stuck_drive + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_weld + A_stop_input_blind + B_stop_input_blind,3,1,0,0,0,Unacceptable path
+B_weld + A_stop_input_blind + A_mirror_false_open,3,1,0,0,0,Unacceptable path
+B_weld + A_stop_input_blind + B_mirror_false_open,3,1,0,0,0,Unacceptable path
+B_weld + A_stop_input_blind + I_false_zero,3,1,0,0,0,Unacceptable path
+B_weld + A_stop_input_blind + I_missing,3,1,0,0,0,Unacceptable path
+B_weld + A_stop_input_blind + A_mirror_missing,3,1,0,0,0,Unacceptable path
+B_weld + A_stop_input_blind + B_mirror_missing,3,1,0,0,0,Unacceptable path
+B_weld + A_stop_input_blind + common_drive,3,1,0,0,0,Unacceptable path
+B_weld + A_stop_input_blind + bypass_supply,3,1,0,0,0,Unacceptable path
+B_weld + A_stop_input_blind + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_weld + B_stop_input_blind + A_mirror_false_open,3,0,0,0,0,Inhibited model
+B_weld + B_stop_input_blind + B_mirror_false_open,3,0,1,0,1,Inspect hidden fault
+B_weld + B_stop_input_blind + I_false_zero,3,0,0,0,0,Inhibited model
+B_weld + B_stop_input_blind + I_missing,3,0,0,0,0,Inhibited model
+B_weld + B_stop_input_blind + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + B_stop_input_blind + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + B_stop_input_blind + common_drive,3,1,0,0,0,Unacceptable path
+B_weld + B_stop_input_blind + bypass_supply,3,1,0,0,0,Unacceptable path
+B_weld + B_stop_input_blind + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_weld + A_mirror_false_open + B_mirror_false_open,3,0,1,0,1,Inspect hidden fault
+B_weld + A_mirror_false_open + I_false_zero,3,0,0,0,0,Inhibited model
+B_weld + A_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+B_weld + A_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + A_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + A_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+B_weld + A_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+B_weld + A_mirror_false_open + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_weld + B_mirror_false_open + I_false_zero,3,0,1,0,1,Inspect hidden fault
+B_weld + B_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+B_weld + B_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + B_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + B_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+B_weld + B_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+B_weld + B_mirror_false_open + MCU_stuck_request,3,0,1,0,1,Inspect hidden fault
+B_weld + I_false_zero + I_missing,3,0,0,0,0,Inhibited model
+B_weld + I_false_zero + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + I_false_zero + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + I_false_zero + common_drive,3,1,0,0,0,Unacceptable path
+B_weld + I_false_zero + bypass_supply,3,1,0,0,0,Unacceptable path
+B_weld + I_false_zero + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_weld + I_missing + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + I_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + I_missing + common_drive,3,1,0,0,0,Unacceptable path
+B_weld + I_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+B_weld + I_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_weld + A_mirror_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_weld + A_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+B_weld + A_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+B_weld + A_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_weld + B_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+B_weld + B_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+B_weld + B_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_weld + common_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+B_weld + common_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_weld + bypass_supply + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stuck_drive + A_stop_input_blind,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stuck_drive + B_stop_input_blind,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stuck_drive + A_mirror_false_open,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stuck_drive + B_mirror_false_open,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stuck_drive + I_false_zero,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stuck_drive + I_missing,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stuck_drive + A_mirror_missing,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stuck_drive + B_mirror_missing,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stuck_drive + common_drive,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stuck_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stuck_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_stuck_drive + A_stop_input_blind + B_stop_input_blind,3,1,0,0,0,Unacceptable path
+A_stuck_drive + A_stop_input_blind + A_mirror_false_open,3,0,1,0,1,Inspect hidden fault
+A_stuck_drive + A_stop_input_blind + B_mirror_false_open,3,0,0,0,0,Inhibited model
+A_stuck_drive + A_stop_input_blind + I_false_zero,3,0,0,0,0,Inhibited model
+A_stuck_drive + A_stop_input_blind + I_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + A_stop_input_blind + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + A_stop_input_blind + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + A_stop_input_blind + common_drive,3,1,0,0,0,Unacceptable path
+A_stuck_drive + A_stop_input_blind + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stuck_drive + A_stop_input_blind + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_stuck_drive + B_stop_input_blind + A_mirror_false_open,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stop_input_blind + B_mirror_false_open,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stop_input_blind + I_false_zero,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stop_input_blind + I_missing,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stop_input_blind + A_mirror_missing,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stop_input_blind + B_mirror_missing,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stop_input_blind + common_drive,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stop_input_blind + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_stop_input_blind + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_stuck_drive + A_mirror_false_open + B_mirror_false_open,3,0,1,0,1,Inspect hidden fault
+A_stuck_drive + A_mirror_false_open + I_false_zero,3,0,1,0,1,Inspect hidden fault
+A_stuck_drive + A_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + A_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + A_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + A_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+A_stuck_drive + A_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stuck_drive + A_mirror_false_open + MCU_stuck_request,3,0,1,0,1,Inspect hidden fault
+A_stuck_drive + B_mirror_false_open + I_false_zero,3,0,0,0,0,Inhibited model
+A_stuck_drive + B_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + B_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + B_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + B_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_mirror_false_open + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_stuck_drive + I_false_zero + I_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + I_false_zero + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + I_false_zero + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + I_false_zero + common_drive,3,1,0,0,0,Unacceptable path
+A_stuck_drive + I_false_zero + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stuck_drive + I_false_zero + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_stuck_drive + I_missing + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + I_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + I_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_stuck_drive + I_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stuck_drive + I_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_stuck_drive + A_mirror_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_stuck_drive + A_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_stuck_drive + A_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stuck_drive + A_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_stuck_drive + B_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stuck_drive + B_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_stuck_drive + common_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stuck_drive + common_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_stuck_drive + bypass_supply + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_stop_input_blind + B_stop_input_blind,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_stop_input_blind + A_mirror_false_open,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_stop_input_blind + B_mirror_false_open,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_stop_input_blind + I_false_zero,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_stop_input_blind + I_missing,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_stop_input_blind + A_mirror_missing,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_stop_input_blind + B_mirror_missing,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_stop_input_blind + common_drive,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_stop_input_blind + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_stop_input_blind + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_stuck_drive + B_stop_input_blind + A_mirror_false_open,3,0,0,0,0,Inhibited model
+B_stuck_drive + B_stop_input_blind + B_mirror_false_open,3,0,1,0,1,Inspect hidden fault
+B_stuck_drive + B_stop_input_blind + I_false_zero,3,0,0,0,0,Inhibited model
+B_stuck_drive + B_stop_input_blind + I_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + B_stop_input_blind + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + B_stop_input_blind + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + B_stop_input_blind + common_drive,3,1,0,0,0,Unacceptable path
+B_stuck_drive + B_stop_input_blind + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stuck_drive + B_stop_input_blind + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_stuck_drive + A_mirror_false_open + B_mirror_false_open,3,0,1,0,1,Inspect hidden fault
+B_stuck_drive + A_mirror_false_open + I_false_zero,3,0,0,0,0,Inhibited model
+B_stuck_drive + A_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + A_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + A_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + A_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_mirror_false_open + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_stuck_drive + B_mirror_false_open + I_false_zero,3,0,1,0,1,Inspect hidden fault
+B_stuck_drive + B_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + B_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + B_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + B_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+B_stuck_drive + B_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stuck_drive + B_mirror_false_open + MCU_stuck_request,3,0,1,0,1,Inspect hidden fault
+B_stuck_drive + I_false_zero + I_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + I_false_zero + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + I_false_zero + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + I_false_zero + common_drive,3,1,0,0,0,Unacceptable path
+B_stuck_drive + I_false_zero + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stuck_drive + I_false_zero + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_stuck_drive + I_missing + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + I_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + I_missing + common_drive,3,1,0,0,0,Unacceptable path
+B_stuck_drive + I_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stuck_drive + I_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_stuck_drive + A_mirror_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_stuck_drive + A_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stuck_drive + A_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_stuck_drive + B_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+B_stuck_drive + B_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stuck_drive + B_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_stuck_drive + common_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stuck_drive + common_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_stuck_drive + bypass_supply + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_stop_input_blind + A_mirror_false_open,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_stop_input_blind + B_mirror_false_open,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_stop_input_blind + I_false_zero,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_stop_input_blind + I_missing,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_stop_input_blind + A_mirror_missing,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_stop_input_blind + B_mirror_missing,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_stop_input_blind + common_drive,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_stop_input_blind + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_stop_input_blind + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + A_mirror_false_open + B_mirror_false_open,3,0,1,0,1,Inspect hidden fault
+A_stop_input_blind + A_mirror_false_open + I_false_zero,3,0,1,0,1,Inspect hidden fault
+A_stop_input_blind + A_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+A_stop_input_blind + A_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_stop_input_blind + A_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_stop_input_blind + A_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + A_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + A_mirror_false_open + MCU_stuck_request,3,0,1,0,1,Inspect hidden fault
+A_stop_input_blind + B_mirror_false_open + I_false_zero,3,0,0,0,0,Inhibited model
+A_stop_input_blind + B_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+A_stop_input_blind + B_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_stop_input_blind + B_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_stop_input_blind + B_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_mirror_false_open + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_stop_input_blind + I_false_zero + I_missing,3,0,0,0,0,Inhibited model
+A_stop_input_blind + I_false_zero + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_stop_input_blind + I_false_zero + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_stop_input_blind + I_false_zero + common_drive,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + I_false_zero + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + I_false_zero + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_stop_input_blind + I_missing + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_stop_input_blind + I_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_stop_input_blind + I_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + I_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + I_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_stop_input_blind + A_mirror_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_stop_input_blind + A_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + A_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + A_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_stop_input_blind + B_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + B_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_stop_input_blind + common_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + common_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_stop_input_blind + bypass_supply + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + A_mirror_false_open + B_mirror_false_open,3,0,1,0,1,Inspect hidden fault
+B_stop_input_blind + A_mirror_false_open + I_false_zero,3,0,0,0,0,Inhibited model
+B_stop_input_blind + A_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+B_stop_input_blind + A_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_stop_input_blind + A_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_stop_input_blind + A_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + A_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + A_mirror_false_open + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_stop_input_blind + B_mirror_false_open + I_false_zero,3,0,1,0,1,Inspect hidden fault
+B_stop_input_blind + B_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+B_stop_input_blind + B_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_stop_input_blind + B_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_stop_input_blind + B_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + B_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + B_mirror_false_open + MCU_stuck_request,3,0,1,0,1,Inspect hidden fault
+B_stop_input_blind + I_false_zero + I_missing,3,0,0,0,0,Inhibited model
+B_stop_input_blind + I_false_zero + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_stop_input_blind + I_false_zero + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_stop_input_blind + I_false_zero + common_drive,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + I_false_zero + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + I_false_zero + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_stop_input_blind + I_missing + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_stop_input_blind + I_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_stop_input_blind + I_missing + common_drive,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + I_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + I_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_stop_input_blind + A_mirror_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_stop_input_blind + A_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + A_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + A_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_stop_input_blind + B_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + B_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + B_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_stop_input_blind + common_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + common_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_stop_input_blind + bypass_supply + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_mirror_false_open + B_mirror_false_open + I_false_zero,3,0,1,0,0,Inhibited model
+A_mirror_false_open + B_mirror_false_open + I_missing,3,0,0,0,0,Inhibited model
+A_mirror_false_open + B_mirror_false_open + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_mirror_false_open + B_mirror_false_open + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_mirror_false_open + B_mirror_false_open + common_drive,3,1,0,0,0,Unacceptable path
+A_mirror_false_open + B_mirror_false_open + bypass_supply,3,1,0,0,0,Unacceptable path
+A_mirror_false_open + B_mirror_false_open + MCU_stuck_request,3,0,1,0,0,Inhibited model
+A_mirror_false_open + I_false_zero + I_missing,3,0,0,0,0,Inhibited model
+A_mirror_false_open + I_false_zero + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_mirror_false_open + I_false_zero + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_mirror_false_open + I_false_zero + common_drive,3,1,0,0,0,Unacceptable path
+A_mirror_false_open + I_false_zero + bypass_supply,3,1,1,1,0,Unacceptable path
+A_mirror_false_open + I_false_zero + MCU_stuck_request,3,0,1,0,0,Inhibited model
+A_mirror_false_open + I_missing + A_mirror_missing,3,0,0,0,0,Inhibited model
+A_mirror_false_open + I_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_mirror_false_open + I_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_mirror_false_open + I_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_mirror_false_open + I_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_mirror_false_open + A_mirror_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+A_mirror_false_open + A_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_mirror_false_open + A_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_mirror_false_open + A_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_mirror_false_open + B_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_mirror_false_open + B_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_mirror_false_open + B_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_mirror_false_open + common_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+A_mirror_false_open + common_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_mirror_false_open + bypass_supply + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_mirror_false_open + I_false_zero + I_missing,3,0,0,0,0,Inhibited model
+B_mirror_false_open + I_false_zero + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_mirror_false_open + I_false_zero + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_mirror_false_open + I_false_zero + common_drive,3,1,0,0,0,Unacceptable path
+B_mirror_false_open + I_false_zero + bypass_supply,3,1,1,1,0,Unacceptable path
+B_mirror_false_open + I_false_zero + MCU_stuck_request,3,0,1,0,0,Inhibited model
+B_mirror_false_open + I_missing + A_mirror_missing,3,0,0,0,0,Inhibited model
+B_mirror_false_open + I_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_mirror_false_open + I_missing + common_drive,3,1,0,0,0,Unacceptable path
+B_mirror_false_open + I_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+B_mirror_false_open + I_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_mirror_false_open + A_mirror_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+B_mirror_false_open + A_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+B_mirror_false_open + A_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+B_mirror_false_open + A_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_mirror_false_open + B_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+B_mirror_false_open + B_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+B_mirror_false_open + B_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+B_mirror_false_open + common_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+B_mirror_false_open + common_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_mirror_false_open + bypass_supply + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+I_false_zero + I_missing + A_mirror_missing,3,0,0,0,0,Inhibited model
+I_false_zero + I_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+I_false_zero + I_missing + common_drive,3,1,0,0,0,Unacceptable path
+I_false_zero + I_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+I_false_zero + I_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+I_false_zero + A_mirror_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+I_false_zero + A_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+I_false_zero + A_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+I_false_zero + A_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+I_false_zero + B_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+I_false_zero + B_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+I_false_zero + B_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+I_false_zero + common_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+I_false_zero + common_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+I_false_zero + bypass_supply + MCU_stuck_request,3,1,1,1,0,Unacceptable path
+I_missing + A_mirror_missing + B_mirror_missing,3,0,0,0,0,Inhibited model
+I_missing + A_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+I_missing + A_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+I_missing + A_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+I_missing + B_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+I_missing + B_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+I_missing + B_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+I_missing + common_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+I_missing + common_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+I_missing + bypass_supply + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_mirror_missing + B_mirror_missing + common_drive,3,1,0,0,0,Unacceptable path
+A_mirror_missing + B_mirror_missing + bypass_supply,3,1,0,0,0,Unacceptable path
+A_mirror_missing + B_mirror_missing + MCU_stuck_request,3,0,0,0,0,Inhibited model
+A_mirror_missing + common_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+A_mirror_missing + common_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+A_mirror_missing + bypass_supply + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_mirror_missing + common_drive + bypass_supply,3,1,0,0,0,Unacceptable path
+B_mirror_missing + common_drive + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+B_mirror_missing + bypass_supply + MCU_stuck_request,3,1,0,0,0,Unacceptable path
+common_drive + bypass_supply + MCU_stuck_request,3,1,0,0,0,Unacceptable path

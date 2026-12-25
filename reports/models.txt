@@ -1,0 +1,8 @@
+S1 340 pads, contract PASS
+T3 372 pads, contract PASS
+RX 199 pads, contract PASS
+Motor review: 30 phase mappings, 50 voltage cases, 22 current cases including three family proxies. All disabled.
+{'misses': [], 'n': 7424, 'clip': 1040, 'forward': 640, 'reverse': 640, 'loss': 640, 'peak': {'Voltage_error_pct': 0.0123, 'Prior_quarter_pct': 8.7722, 'Quarter_pct': 1.6341, 'Full_pct': 0.4312, 'Starting_pct': 0.0889}}
+Offline only. 50 V points and 39 current scenarios. 3 discrepancies retained.
+ADC frames 3120 voltage 3912 current
+Simulated 385 of 792 pairs in 27808 frames. No physical approvals.

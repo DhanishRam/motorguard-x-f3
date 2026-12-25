@@ -1,0 +1,47 @@
+# MotorGuard X F2 release blockers
+
+**25 December 2026 · Hold all 30 installations.** Each row names the record needed to reconsider a hold. No requests have been sent. [Profile review](Profile-review.csv) joins the per-model evidence to the common gates below. [Farmer actions](Farmer-actions.csv) gives the signal, scope, response and outstanding acceptance evidence for each of the 54 issues.
+
+## Motor evidence
+
+| Record | What is still missing |
+|---|---|
+| Shakti IDs 1–7 | A signed sheet for 9000024903, 9000024978, 9000013832, 9000013801, 9000013802, 9000013804 and 9000013805 with starting RMS A, test voltage, frequency, starter method, time envelope and permitted starts. No multiplier substitutes for this. |
+| Shakti IDs 2, 5, 7 | For 9000024978, 9000013802 and 9000013805, reconcile same-load line A, efficiency, PF and shaft kW at 415 V. Computed output exceeds the printed rating by 6.27%, 5.90% and 5.54%. Obtain the actual test points or manufacturer tolerances. Do not substitute the reverse-calculated current. See [rounding bounds](Shakti-reconciliation.csv). |
+| Kirloskar IDs 17–27 | Full-load and starting A for each phase and voltage variant. Obtain the product code, nameplate and motor test certificate for each [row](Kirloskar-11.csv). KDS-325++ single and three phase are separate. All eleven fetched shop pages lacked matches for the screened current terms. Images and unpublished data could contain more. |
+| Waterman IDs 28–30 | The [SS range](https://www.watermanpump.com/4-single-piece-ss-design-motor.php) identifies W4TP0030H5SS, W4TP0050H5SS and W4TP0075H5SS at 2.2, 3.7 and 5.5 kW. Obtain winding-specific rated voltage, FLA, starting A and duty for each. The family band and [415 V table](https://www.watermanpump.com/pdf/export-submersible-motor.pdf#page=32) do not bind those currents to a code. |
+| All, including Shakti IDs 8–16 | Match actual winding, capacitor or leads, line frequency, load, hot/cold start, minimum rest, starts per hour and acceleration to the installed unit. Published IA and locked-rotor values are screening inputs only. |
+
+## Electrical and component review
+
+| Gate | Evidence needed |
+|---|---|
+| CT and VT | Per-channel isolated transducer datasheets, transfer curves, burden, phase error, saturation at maximum start, peak crest factor, low-load noise, tolerance stack, surge and insulation ratings. Repeat [50-point sweep](Input-sweep.csv) and [792 trials](review/CT-trials.csv) with real bounds. IDs 19, 20, 24 and 25 need revised ranges or dual-range analysis under the assumed grid. Ideal ADC headroom cannot verify CT linearity. |
+| Five process loops | Traceable zero/span, units, range, stale/open/short limits, tank geometry, flow total reconciliation and process trip limits. Qualify temperature at the winding, source depth, tank level, flow and pressure separately. Direct irrigation can omit tank feedback at runtime. Missing tank data must inhibit filling. |
+| Starter and supervisor | Provide a rated schematic and terminal schedule for PA15 permit, PB3 request, PB4 auxiliary, PB7 stop and supply/chain supervision. Require proof of contact polarity, isolation, coil load and suppression, de-energized behavior, welded contacts, reset and loss of supply. TLP222A outputs are reserved for a qualified signal interface. No coil rating is assumed. Check start failure, unexpected run, partial phase current and disagreement after stop. Local isolation must work independently. |
+| Independent protection | Obtain fault level, earthing study, cable data, starter and overload curves, short-circuit rating and coordination table for the exact combination. Require independent leakage, surge, phase and emergency-stop provisions as applicable, with documented disconnection paths and qualified review. [Coordination reference](https://www.se.com/us/en/faqs/FA99443/). Software alerts give no protective credit. |
+| Board parts | Retain STM32G030K8T6 for the diagnostic build. Check watchdog timeout and reset on [TPS3828](https://www.ti.com/lit/ds/symlink/tps3828.pdf), converter address, common mode and settling on [ADS1115](https://www.ti.com/lit/ds/symlink/ads1115.pdf), bus supply and isolation on [ISO1410](https://www.ti.com/lit/ds/symlink/iso1410.pdf). Require package drawings, sourcing status, thermal and tolerance review, connector keying and ratings for each [BOM line](reports/Budget-parts.csv). Resolve four isolated NPTH flashes per board on each copper layer with CAM review. Check enclosure, slots, creepage and transients separately from DRC. |
+
+## Seven optional modules
+
+| Function | Software coverage and closure evidence |
+|---|---|
+| Energy | Read-only SDM import energy, aligned water intervals, reset and gap rejection. Confirm exact single/three-phase meter, FC04 register 0x0048, float order, scaling, address and reference readings. |
+| Tamper | Closed loop, open alarm and missing data. Provide supervised loop resistance windows and discrimination of open, short and enclosure access. |
+| Vibration | RMS comparison. Provide mounting, axis, bandwidth, units, baseline and load-specific thresholds. |
+| S1 capacitor | Deviation check, excluded on T3. Require an independently isolated monitor and approved capacitor type, operating state and tolerance. |
+| Soil and weather | Advisory only. Require calibrated moisture by crop and depth, forecast time and location, validity and stale-data policy. |
+| Sand | Only qualified sand-specific measurements. Provide sensor selectivity, reference concentration and calibration across turbidity. |
+| Zones | Only selected exclusive feedback qualifies. Require independent position contacts, communication age, travel limits and evidence for stuck, both-open, wrong and lost paths. No valve actuation backend. |
+
+All six gateway functions need a selected device, confirmed FC04 map, bus termination, source timestamps, scaling and electrical isolation. [Protocol](review/Energy.md) and [emulator](Lab/out/emulation.txt) document simulation. Addresses stay disabled by default.
+
+## Integration and evidence limits
+
+* **Storage and firmware.** Require approved configuration provenance, version migration, rollback policy, complete outage timeline with trusted time, start/rest history across reboot, EEPROM wear and brownout analysis, watchdog timing, foreground write latency and stack margin. The two-slot journal stores the trip, whole seconds, litres and outage count. Invalid or blank storage stays inhibited. No field authorization path is supplied.
+* **Cellular.** Select carrier, band and SIM/APN for each site. Require a qualified modem firmware and packet-data interface, secure device identity storage, certificate lifecycle and real end-to-end delivery records including delayed, lost and duplicate acknowledgements. The host adapter consumes simulated network state. Native firmware only probes registration. No credentials shipped.
+* **RX.** Verify NX4832T035 font resources, Hindi shaping, translated terminology, touch targets, pump selection, mute and stop priority on the actual HMI. The host has English and Hindi. Native text uses ASCII transliteration and the device remains offline pending a trusted feed.
+* **Power.** Agree panel alert duration and retained loads. Confirm [UPS HAT E](https://www.waveshare.com/product/ups-hat-e.htm), cell capacity, discharge curve, charging, cutoff, gauge, temperature, aging and [modem](https://www.waveshare.com/product/raspberry-pi/sim7600g-h-4g-module.htm) peak current. Require actual rail and endurance records for each signal scenario in [power review](Power-review.csv). No pack is approved.
+* **Farmer outcomes.** Collect matched site, time and job records for the 21 supplementary inputs, including travel, staffing, alarms, water balance and protection status. Keep missing data unknown. Independently review all 54 responses with farmers and protection specialists. Simulated threshold results do not demonstrate avoided failures.
+* **Cost and release.** Obtain dated supplier quotes with exact suffixes, quantity, validity, GST, freight, assembly, sensors, backup, enclosure, starter, installation and recurring service. Review CAD metadata and rights before any sharing. Physical continuity, protection, environmental and regulatory evidence remain outside this review.
+

@@ -1,0 +1,188 @@
+Native SchDoc parsed from pin tips, wire endpoints, taps and labels
+Altium PCAD netlist matches native schematic
+Library includes all 19 patterns.
+Matching unique component IDs: 110 Matching pins: 340
+Active nets: 66 Unused pins: 30 Native copper tracks: 728
+Altium 3D bodies: 462
+Native PCB copper: all active nets form one group per net. Minimum different-net distance within 0.5mm search: 0.1814 mm
+Min same-layer bus to other copper excluding U3 NC pads: 4.2898 mm. No safety rating.
+Altium PCB vs actual Gerber and NC files
+GTL has four isolated drill-sized NPTH flashes, reported separately for CAM review.
+GTL: outside 4 micron tolerance, excess 0.00000 mm2, missing 0.00000 mm2
+GBL has four isolated drill-sized NPTH flashes, reported separately for CAM review.
+GBL: outside 4 micron tolerance, excess 0.00000 mm2, missing 0.00000 mm2
+Minimum different-net gap 0.1814 mm, edge clearance 0.6200 mm
+Plotted copper: all active nets form a single group each across the two layers. No merged nets.
+Outline, top and bottom masks and top legend present. Stencil has 253 intended SMD openings.
+Drill audit: all 245 plated and four nonplated positions and diameters agree to 0.001 mm.
+Placement: all designators matched, including test pads.
+Baseline comparison: F1 pin-to-net assignment retained. No added directives.
+Electrical model: 39 contextual terminal roles, 63 simulated broken endpoints rejected by path audit.
+Altium ERC: 0 errors, 0 warnings. 14 historical paths rechecked. Hardware verification pending.
+Altium DRC: zero warnings, zero violations.
+Native SchDoc parsed from pin tips, wire endpoints, taps and labels
+Altium PCAD netlist matches native schematic
+Library includes all 19 patterns.
+Matching unique component IDs: 126 Matching pins: 372
+Active nets: 74 Unused pins: 26 Native copper tracks: 801
+Altium 3D bodies: 498
+Native PCB copper: all active nets form one group per net. Minimum different-net distance within 0.5mm search: 0.1814 mm
+Min same-layer bus to other copper excluding U3 NC pads: 4.2898 mm. No safety rating.
+Altium PCB vs actual Gerber and NC files
+GTL has four isolated drill-sized NPTH flashes, reported separately for CAM review.
+GTL: outside 4 micron tolerance, excess 0.00000 mm2, missing 0.00000 mm2
+GBL has four isolated drill-sized NPTH flashes, reported separately for CAM review.
+GBL: outside 4 micron tolerance, excess 0.00000 mm2, missing 0.00000 mm2
+Minimum different-net gap 0.1814 mm, edge clearance 0.6200 mm
+Plotted copper: all active nets form a single group each across the two layers. No merged nets.
+Outline, top and bottom masks and top legend present. Stencil has 277 intended SMD openings.
+Drill audit: all 259 plated and four nonplated positions and diameters agree to 0.001 mm.
+Placement: all designators matched, including test pads.
+Baseline comparison: F1 pin-to-net assignment retained. No added directives.
+Electrical model: 51 contextual terminal roles, 83 simulated broken endpoints rejected by path audit.
+Altium ERC: 0 errors, 0 warnings. 18 historical paths rechecked. Hardware verification pending.
+Altium DRC: zero warnings, zero violations.
+Native SchDoc parsed from pin tips, wire endpoints, taps and labels
+Altium PCAD netlist matches native schematic
+Library includes all 17 patterns.
+Matching unique component IDs: 59 Matching pins: 199
+Active nets: 31 Unused pins: 34 Native copper tracks: 392
+Altium 3D bodies: 286
+Native PCB copper: all active nets form one group per net. Minimum different-net distance within 0.5mm search: 0.19 mm
+Altium PCB vs actual Gerber and NC files
+GTL has four isolated drill-sized NPTH flashes, reported separately for CAM review.
+GTL: outside 4 micron tolerance, excess 0.00000 mm2, missing 0.00000 mm2
+GBL has four isolated drill-sized NPTH flashes, reported separately for CAM review.
+GBL: outside 4 micron tolerance, excess 0.00000 mm2, missing 0.00000 mm2
+Minimum different-net gap 0.1900 mm, edge clearance 0.6199 mm
+Plotted copper: all active nets form a single group each across the two layers. No merged nets.
+Outline, top and bottom masks and top legend present. Stencil has 138 intended SMD openings.
+Drill audit: all 151 plated and four nonplated positions and diameters agree to 0.001 mm.
+Placement: all designators matched, including test pads.
+Baseline comparison: F1 pin-to-net assignment retained. No added directives.
+Electrical model: 7 contextual terminal roles, 20 simulated broken endpoints rejected by path audit.
+Altium ERC: 0 errors, 0 warnings. 5 historical paths rechecked. Hardware verification pending.
+Altium DRC: zero warnings, zero violations.
+S1 340 pads, contract PASS
+T3 372 pads, contract PASS
+RX 199 pads, contract PASS
+911 verified pins 37 resolved ERC paths 81 CAD artifacts
+Motor review: 30 phase mappings, 50 voltage cases, 22 current cases including three family proxies. All disabled.
+{'misses': [], 'n': 7424, 'clip': 1040, 'forward': 640, 'reverse': 640, 'loss': 640, 'peak': {'Voltage_error_pct': 0.0123, 'Prior_quarter_pct': 8.7722, 'Quarter_pct': 1.6341, 'Full_pct': 0.4312, 'Starting_pct': 0.0889}}
+Verified 22 panel interfaces and 72 CT sensitivities across 18 unconfirmed starts. No field authorizations.
+Motor variants Counter({'Missing start data': 18, 'Within ideal rails only': 9, 'Family proxy within ideal rails': 3})
+Offline only. 50 V points and 39 current scenarios. 3 discrepancies retained.
+ADC frames 3120 voltage 3912 current
+Simulated 385 of 792 pairs in 27808 frames. No physical approvals.
+30 held profiles, 4 CT gaps, 54 evidence rows, 9 power scenarios
+Native SchDoc parsed from pin tips, wire endpoints, taps and labels
+Library includes all 19 patterns.
+Matching unique component IDs: 110 Matching pins: 340
+Active nets: 66 Unused pins: 30 Native copper tracks: 728
+Altium 3D bodies: 462
+S1 J20 to MD1 forward trace mV at hypothetical 2 A excluding stubs 7.416 6.285
+Native SchDoc parsed from pin tips, wire endpoints, taps and labels
+Library includes all 19 patterns.
+Matching unique component IDs: 126 Matching pins: 372
+Active nets: 74 Unused pins: 26 Native copper tracks: 801
+Altium 3D bodies: 498
+T3 J20 to MD1 forward trace mV at hypothetical 2 A excluding stubs 7.416 6.285
+Native SchDoc parsed from pin tips, wire endpoints, taps and labels
+Library includes all 17 patterns.
+Matching unique component IDs: 59 Matching pins: 199
+Active nets: 31 Unused pins: 34 Native copper tracks: 392
+Altium 3D bodies: 286
+RX J20 to MD1 forward trace mV at hypothetical 2 A excluding stubs 7.416 6.285
+Segments widened 193
+Counter({'Connector': 85, 'Fixture review': 77, 'TP': 9})
+['F1 scenario', 50, 0, 0.499938, 0.497187, 0.502713, 0.735993, 0.995731, 64] ['F2', 50, 0, 0.4998, 0.499259, 0.500338, 0.01635, 0.344978, 64]
+69 scenarios 31 outside screening targets
+S1 110 BOM values matched against Altium placement export
+T3 126 BOM values matched against Altium placement export
+RX 59 BOM values matched against Altium placement export
+['All three', 146008.58, 46417.4, 98400.0, 144817.4, 1191.18, 121153.4, 24855.18, 17.02, 49100.0, 9600.0, 203517.4, 179853.4, 125401.4]
+PASS 54 rules, 594 input cases and three panel scenarios. 33 panel signals
+PASS all 30 supplemental inputs, stale data and missing denominators
+PASS S1 monitor idle and hot trip, output, clearance and reset
+PASS S1 monitor fresh priming interval per observed run
+PASS S1 tripOnly idle and hot trip, output, clearance and reset
+PASS S1 tripOnly fresh priming interval per observed run
+PASS S1 monitor high pressure immediate at rest and while priming
+PASS S1 tripOnly high pressure immediate at rest and while priming
+PASS S1 full high pressure immediate at rest and while priming
+PASS S1 exact calibrated tank thresholds and receiver display
+PASS S1 local two seconds after localStop at 2900 ms
+PASS S1 local two seconds after stop at 2900 ms
+PASS S1 remote two seconds after localStop at 2900 ms
+PASS S1 remote two seconds after stop at 2900 ms
+PASS S1 auto two seconds after localStop at 2900 ms
+PASS S1 auto two seconds after stop at 2900 ms
+PASS S1 irregular post-stop samples clipped at 500 ms
+PASS T3 monitor idle and hot trip, output, clearance and reset
+PASS T3 monitor fresh priming interval per observed run
+PASS T3 tripOnly idle and hot trip, output, clearance and reset
+PASS T3 tripOnly fresh priming interval per observed run
+PASS T3 monitor high pressure immediate at rest and while priming
+PASS T3 tripOnly high pressure immediate at rest and while priming
+PASS T3 full high pressure immediate at rest and while priming
+PASS T3 exact calibrated tank thresholds and receiver display
+PASS T3 local two seconds after localStop at 2900 ms
+PASS T3 local two seconds after stop at 2900 ms
+PASS T3 remote two seconds after localStop at 2900 ms
+PASS T3 remote two seconds after stop at 2900 ms
+PASS T3 auto two seconds after localStop at 2900 ms
+PASS T3 auto two seconds after stop at 2900 ms
+PASS T3 irregular post-stop samples clipped at 500 ms
+PASS S1 complete-set validity for every three-bit current mask and both auxiliary states
+PASS S1 full currentMissing blocks confirmation, latches and requires fresh reset
+PASS S1 monitor currentMissing blocks confirmation, latches and requires fresh reset
+PASS S1 tripOnly currentMissing blocks confirmation, latches and requires fresh reset
+PASS S1 currentMissing at rest cannot prove stop or accept start
+PASS S1 full currentStale blocks confirmation, latches and requires fresh reset
+PASS S1 monitor currentStale blocks confirmation, latches and requires fresh reset
+PASS S1 tripOnly currentStale blocks confirmation, latches and requires fresh reset
+PASS S1 currentStale at rest cannot prove stop or accept start
+PASS S1 full currentClip blocks confirmation, latches and requires fresh reset
+PASS S1 monitor currentClip blocks confirmation, latches and requires fresh reset
+PASS S1 tripOnly currentClip blocks confirmation, latches and requires fresh reset
+PASS S1 currentClip at rest cannot prove stop or accept start
+PASS S1 full auxStale blocks confirmation, latches and requires fresh reset
+PASS S1 monitor auxStale blocks confirmation, latches and requires fresh reset
+PASS S1 tripOnly auxStale blocks confirmation, latches and requires fresh reset
+PASS S1 auxStale at rest cannot prove stop or accept start
+PASS T3 complete-set validity for every three-bit current mask and both auxiliary states
+PASS T3 full currentMissing blocks confirmation, latches and requires fresh reset
+PASS T3 monitor currentMissing blocks confirmation, latches and requires fresh reset
+PASS T3 tripOnly currentMissing blocks confirmation, latches and requires fresh reset
+PASS T3 currentMissing at rest cannot prove stop or accept start
+PASS T3 full currentStale blocks confirmation, latches and requires fresh reset
+PASS T3 monitor currentStale blocks confirmation, latches and requires fresh reset
+PASS T3 tripOnly currentStale blocks confirmation, latches and requires fresh reset
+PASS T3 currentStale at rest cannot prove stop or accept start
+PASS T3 full currentClip blocks confirmation, latches and requires fresh reset
+PASS T3 monitor currentClip blocks confirmation, latches and requires fresh reset
+PASS T3 tripOnly currentClip blocks confirmation, latches and requires fresh reset
+PASS T3 currentClip at rest cannot prove stop or accept start
+PASS T3 full auxStale blocks confirmation, latches and requires fresh reset
+PASS T3 monitor auxStale blocks confirmation, latches and requires fresh reset
+PASS T3 tripOnly auxStale blocks confirmation, latches and requires fresh reset
+PASS T3 auxStale at rest cannot prove stop or accept start
+PASS T3 full partialCurrent blocks confirmation, latches and requires fresh reset
+PASS T3 monitor partialCurrent blocks confirmation, latches and requires fresh reset
+PASS T3 tripOnly partialCurrent blocks confirmation, latches and requires fresh reset
+node:net:2368
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted 127.0.0.1
+    at Server.setupListenHandle [as _listen2] (node:net:2368:21)
+    at listenInCluster (node:net:2504:12)
+    at node:net:2733:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '127.0.0.1'
+}
+
+Node.js v24.24.0

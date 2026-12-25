@@ -1,0 +1,25 @@
+﻿Basis,Item,Assumed INR
+Device,Bare PCB,850
+Device,Assembly and inspection,1100
+Device,Enclosure and antenna,1500
+Device,Harness and connectors outside board,850
+Device,Installation and commissioning,2000
+Panel,Backup and isolated power,4000
+Panel,Temperature,1500
+Panel,Depth,4500
+Panel,Tank,3000
+Panel,Flow,5000
+Panel,Pressure,2500
+Panel,Starter and supervisor,6500
+Panel,Independent protection including leakage and surge,6500
+Phase,Isolated CT and VT pair,2500
+RX,Cells and charger,2500
+Options per panel,Energy,3000
+Options per panel,Tamper,800
+Options per panel,Vibration,2500
+Options per panel,Soil and weather,4500
+Options per panel,Sand,6000
+Options per panel,Two zones and valves,7000
+Option S1,Capacitor monitor,1500
+Annual per device,SIM,1200
+Annual per site,Hosting and support,6000

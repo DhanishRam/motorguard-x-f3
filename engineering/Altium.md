@@ -1,0 +1,30 @@
+# F3 Altium verification • 25 December 2026
+
+**All three projects compiled cleanly. The release remains on hold.** Altium Designer Professional 26.12.2 in the existing Windows 11 VM ran the local Checks container on separate working copies. The reports below are the native results. No PCB fixes were indicated by the configured ERC or DRC.
+
+| Project | Electrical rules | Design rules | Warnings | Finish time in Windows | Plotted minimum gap |
+|---|---|---|---:|---|---:|
+| S1 | [Clean](<../CAD/MGX-S1-F3/Project Outputs for MGX-S1-F3/Checks/ERC/MGX-S1-F3.html>) | [0 violations](<../CAD/MGX-S1-F3/Project Outputs for MGX-S1-F3/Checks/DRC/MGX-S1-F3.html>) | 0 | 16:49:54 | 0.18148 mm |
+| T3 | [Clean](<../CAD/MGX-T3-F3/Project Outputs for MGX-T3-F3/Checks/ERC/MGX-T3-F3.html>) | [0 violations](<../CAD/MGX-T3-F3/Project Outputs for MGX-T3-F3/Checks/DRC/MGX-T3-F3.html>) | 0 | 16:50:25 | 0.18148 mm |
+| RX | [Clean](<../CAD/MGX-RX-F3/Project Outputs for MGX-RX-F3/Checks/ERC/MGX-RX-F3.html>) | [0 violations](<../CAD/MGX-RX-F3/Project Outputs for MGX-RX-F3/Checks/DRC/MGX-RX-F3.html>) | 0 | 16:50:37 | 0.18999 mm |
+
+## What changed
+
+The first F3 review lacked native editor results. The current copy retains all original F3 circuit and layout files. The [parent comparison](../reports/delta.txt) confirms that the F2 rule streams were preserved, as were the project and output settings apart from revision names. Every report contains the [same 15 rule rows](../verification/F2-DRC-rules.txt) with zero counts, including 0.175 mm clearance, shorts prohibited, unrouted nets, 0.19–2 mm widths, 0.10 mm minimum mask web and 0.13 mm silk clearance. These are configured checks. They do not certify rule adequacy or final safety.
+
+The [run inventory](../reports/Altium-files.csv) fingerprints 21 existing project files and 66 exports. The runner checked the active project path before compilation. The working copy had an extra nested Checks folder from the job path and medium name. One redundant folder level was removed when packaging. The private design archive retains the original bytes. This GitHub copy removes workstation-specific text from 18 exports. The [edit ledger](../reports/Path-edits.csv) lists the before and after hashes for those exports, three logs and one runner. All 21 design inputs match their native run hashes. Use the table above or the dashboard for local navigation. The [runner](../verification/Altium/Checks.pas) and its logs are historical records with local paths removed and an empty-directory guard. Do not run them against a live project. Altium generated no new STEP file in this batch. The three supplied STEP files are unchanged and separately reimported.
+
+## Independent checks and unresolved points
+
+- [Native and CAM audit](../reports/native.txt) agrees across schematic connectivity, compiled P-CAD netlists and PCB assignments for 911 pins including 90 unused. The 171 active nets each form one connected group in reconstructed copper. The 37 historical driver paths use contextual terminal roles. A compile cannot confirm actual field sources. No live schematic-to-PCB ECO comparison or application was performed.
+- On each of six copper layers, reconstructed geometry outside the 4 µm comparison band was below 0.001 mm² in each direction. Four isolated 3.2 mm drill-sized flashes on each layer were checked separately. Confirm removal, drill registration and annular expectations in CAM before any fabrication decision. All 655 plated and 12 nonplated drill records matched within 1 µm.
+- [Gap map](../reports/Gaps.csv) records the closest plotted location per distinct net pair and layer within 0.25 mm. S1 and T3 top GND near (19.930, 5.430) is about 6.5 µm above the rule relative to VMID. RX top GND and V5 have about 15 µm margin. Values use polygonal arc approximations and plot quantization. They describe design geometry only. Seek etch and registration evidence.
+- [Mask and stencil](../reports/Apertures.csv) checks pair each flash once, with 40 µm radial mask expansion and nominal 1:1 paste. The maximum allowed geometric comparison error was 0.5 µm. All 923 top mask, 246 bottom mask and 668 paste openings matched. The [smallest top mask web](../reports/CAM.csv) was about 0.135 mm and the smallest plotted ink-to-mask clearance about 0.190 mm. Actual paste transfer, tolerances and legend readability remain open.
+- [Placement register](../reports/Placement.csv) matches all 295 values, patterns, sides and rotations. On each MD1 the exported Y coordinate lies 3.84 mm below the body origin. It equals the 26 header pad centroid. Panel origins are (97, 84) versus (97, 80.16) exported, RX (121, 50) versus (121, 46.16). Keep the footprint fixed. Confirm carrier variant, pin one, header direction and assembler datum before use.
+- [Bare-board continuity plan](../reports/Bare-board.csv) pairs a reference land with every other land on each active net, 821 connected pins minus 171 references giving 650 comparisons. NC positions remain in [All-pins](../All-pins.csv). Hole centers are locators. Contact must be on accessible metal. This list omits isolation test limits, head clearances, fixture settings and execution. The 13 outstanding assembled-board access gaps remain open.
+
+## Recheck
+
+Use a fresh disposable copy of the editable files and the original Checks container for each project. Start with no previous Project Outputs directory in that copy. Review status, compiled netlists, ERC and DRC filenames before running the offline audit. The full replay of this snapshot validates the saved evidence without invoking Altium. Any CAD change needs new native evidence and a new manifest.
+
+The batch used the vendor's [Altium command-line scripting method](https://resources.altium.com/p/continuous-integration-implementation-using-altium-designer) and [OutputJob folder generation parameters](https://docs.developer.altium.com/ad-sdk-docs/samples/OutputJobGenerate/). It did not close the editor, apply an ECO or invoke a project release.

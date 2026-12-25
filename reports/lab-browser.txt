@@ -1,0 +1,2 @@
+PASS supplemental site review, energy, water balance, seasonal limit, wrong panel and expiration
+PASS isolated headless browser, English review + litre completion, Hindi, T3 partial-current interlock and reference check before reset, missing tank, 360 px layout

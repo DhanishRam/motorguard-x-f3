@@ -1,0 +1,3 @@
+S1 width changes 61 other copper, holes, rules, placement, libraries, STEP unchanged
+T3 width changes 73 other copper, holes, rules, placement, libraries, STEP unchanged
+RX width changes 58 other copper, holes, rules, placement, libraries, STEP unchanged

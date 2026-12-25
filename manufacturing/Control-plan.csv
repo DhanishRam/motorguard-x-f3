@@ -1,0 +1,13 @@
+Gate,Failure,Owner,Evidence,Rejection_or_hold,Containment,Status
+M01,Wrong revision,Configuration,PCB and firmware hashes plus change record,Unknown or mismatched build,Quarantine lot and audit affected serials,HOLD
+M02,Substitute part,Procurement,Manufacturer code and supplier and lot trace,Proxy code or unscreened alternative,Block stock and compare electrical and package drawings,HOLD
+M03,Insufficient ring or spacing,PCB,Stack and tolerance study plus coupon report,Unknown capability or exhausted etch margin,Return to layout and process review,HOLD
+M04,Unconnected or bridged copper,Test,Netlist and bare-board results including isolation,Unmeasured path or unexplained discrepancy,Segregate board and trace to panel,HOLD
+M05,Insufficient paste transfer,Process,Stencil and paste inspection evidence,VSSOP study exception or absent process window,Hold print and review deposition,HOLD
+M06,Wrong orientation or datum,Assembly,Pin-one overlay and placement origin acceptance,MD1 datum or interface unresolved,Reject machine setup and compare first article,HOLD
+M07,Probe obstruction,Fixture,Access plan plus pitch and force validation,Missing coverage or invalid registration allowance,Reject fixture approval and track redesign,HOLD
+M08,Unsafe restart or false status,Safety,Independent protection evidence and invalid feedback challenge,Unexpected enable or isolation claim,Inhibit build and escalate to safety review,HOLD
+M09,Inadequate endurance,Power,Qualified supply battery and transfer traces,Unapproved pack or duty-dependent dropout,Reject backup claim and isolate suspect lot,HOLD
+M10,Uncontrolled firmware,Embedded,Approved build identity and controlled recovery evidence,Unrecognized image or failed recovery check,Block provisioning and preserve diagnostic record,HOLD
+M11,Field or regulatory gap,Product,Jurisdiction-specific assessment and environmental evidence,Missing approvals or failed limits,Hold distribution and resolve scope,HOLD
+M12,Unresolved deviation,Quality,Serial traveler plus corrective action and independent disposition,Missing evidence or open defect,Trace affected serials and repeat impacted checks,HOLD

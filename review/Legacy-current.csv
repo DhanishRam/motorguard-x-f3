@@ -1,0 +1,12 @@
+﻿ID,Model,Phase,Reference_V,Approx_A,Finding,Source
+17,KDS-112,Single,210,6.5,Standard KDS-112 only. Low-voltage variant differs.,https://img2.exportersindia.com/product_images/bc-full/dir_51/1501044/tbl_spec_44414_p_1304667.pdf#page=6
+18,KDS-225+,Single,230,,KDS-225++ is a different suffix. Exclude its current.,https://img2.exportersindia.com/product_images/bc-full/dir_51/1501044/tbl_spec_44414_p_1304667.pdf#page=6
+19,KDS-325++,Single,230,14.0,230 V single phase only. Exclude the three-phase version.,https://img2.exportersindia.com/product_images/bc-full/dir_51/1501044/tbl_spec_44414_p_1304667.pdf#page=6
+20,KDS-325++,Three,415,,Exclude the single-phase 230 V table entry.,https://img2.exportersindia.com/product_images/bc-full/dir_51/1501044/tbl_spec_44414_p_1304667.pdf#page=6
+21,KDS 515+,Three,400,,Exclude single-phase 230 V data.,https://img2.exportersindia.com/product_images/bc-full/dir_51/1501044/tbl_spec_44414_p_1304667.pdf#page=6
+22,KDS 538+,Three,400,,Exclude single-phase 230 V data.,https://img2.exportersindia.com/product_images/bc-full/dir_51/1501044/tbl_spec_44414_p_1304667.pdf#page=6
+23,KDS 550++,Three,400,,Exclude single-phase 230 V data.,https://img2.exportersindia.com/product_images/bc-full/dir_51/1501044/tbl_spec_44414_p_1304667.pdf#page=6
+24,KDS 822++,Three,400,,Similar KOS series entries are not KDS.,https://img2.exportersindia.com/product_images/bc-full/dir_51/1501044/tbl_spec_44414_p_1304667.pdf#page=4
+25,KDS 844++,Three,400,,Similar KOS series entries are not KDS.,https://img2.exportersindia.com/product_images/bc-full/dir_51/1501044/tbl_spec_44414_p_1304667.pdf#page=4
+26,KOSi-216,Single,210,,KDS-216 and KOSi-216 are different series.,https://img2.exportersindia.com/product_images/bc-full/dir_51/1501044/tbl_spec_44414_p_1304667.pdf#page=6
+27,KOS 538+,Three,380,,Legacy 415 V KOS-538+ lists 9 A. Exclude it for the 380 V listing.,https://img2.exportersindia.com/product_images/bc-full/dir_51/1501044/tbl_spec_44414_p_1304667.pdf#page=4

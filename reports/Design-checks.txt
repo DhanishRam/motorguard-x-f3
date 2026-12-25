@@ -1,0 +1,10 @@
+PASS C observer 65536 validity/value pairs, 512 timed disturbances, wrap and held acknowledgements
+Original 576 live 288 positive synthetic indications 32 false indications 0 F3 indications 0
+Expanded 2952 live 816 positive synthetic indications 84 false indications 0 F3 indications 0
+Residual adversarial controls 3 live 3 positive synthetic indications 3 false indications 3 F3 indications 0
+PASS 4032 synthetic controller starts, 28 points, 18 missing OEM currents preserved
+PASS 720 degraded 24 h C traces cross-checked, worst 360 Wh residual 28.22222 %
+PASS 480 DC transfer bounds checked against numerical integration, minimum microseconds [(47, 31.45207), (100, 66.9193), (220, 147.22245), (470, 314.5207)]
+470 uF, source tolerance 1 %, passes 27 of 27
+470 uF, source tolerance 2 %, passes 27 of 27
+470 uF, source tolerance 4 %, passes 0 of 27

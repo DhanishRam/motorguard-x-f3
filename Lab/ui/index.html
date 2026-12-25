@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MotorGuard X · F1 lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f1;color:#132f32;font:15px/1.45 'Segoe UI','Nirmala UI',sans-serif}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{background:#102f33;color:white;padding:16px max(calc((100vw - 1140px)/2),4%);font-weight:600}
+header b{letter-spacing:.04em;font-size:20px}header span{color:#f3cc89}
+main{margin:26px auto;max-width:1140px;width:92%;display:grid;grid-template-columns:1.45fr 1fr;gap:22px;align-items:start}
+section,details{background:white;border:1px solid #d3e1df;border-radius:16px;padding:20px;margin-bottom:14px}
+h1,h2,h3,p{margin:0 0 9px}h1{font-size:32px;line-height:1.2}h2{font-size:21px}h3,summary{font-size:16px;font-weight:700}
+summary{cursor:pointer}details[open] summary{margin-bottom:15px}small,.quiet{color:#4e6769;font-size:13px}
+button,input,select{font:inherit;border:1px solid #bdcecb;border-radius:9px;padding:9px;background:white;color:#17393c;max-width:100%}
+button{font-weight:600;cursor:pointer;padding:10px 14px}button:hover:not(:disabled){filter:brightness(.92)}
+button:disabled{opacity:.45;cursor:default}.go{background:#076e58;color:white;border-color:#076e58}.stop{background:#b53930;color:white;border-color:#b53930}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.grid label select,.grid label input[type=number]{display:block;width:100%;margin-top:5px}
+input[type=checkbox]{accent-color:#076e58;transform:scale(1.2);margin-right:9px}
+#status{font-size:21px;font-weight:600;color:#096753}#alerts,#ask{background:#fff1dc;color:#85341a;padding:12px;border-radius:10px;margin:10px 0;font-weight:600}
+#alerts:empty{display:none}.tile{padding:10px 12px;background:#f0f6f5;border-radius:10px}.tile b{font-size:19px;display:block}
+#sensors div:nth-child(7){grid-column:1/-1}#job,#totals,#extras{margin:9px 0;line-height:1.65}
+hr{border:0;border-top:1px solid #dce6e4;margin:18px 0}#result{padding-top:10px;font-weight:600}
+#events div{padding:6px 0;border-top:1px solid #edf3f1}#events time{font-variant-numeric:tabular-nums;color:#57716e;margin-right:12px}
+#target{width:104px}#ask p{font-size:18px}.grow{flex:1}#link{margin-top:8px}
+@media(max-width:820px){main{grid-template-columns:1fr;gap:0}section,details{padding:15px}h1{font-size:27px}}
+</style></head>
+<body><header><b>MotorGuard X <small style="color:#a3d3c6">/ F1</small></b><span data-t="sim"></span><select id="lang" aria-label="Language"></select></header>
+<main><div><section>
+<div class="row"><span id="rx" class="quiet"></span><button data-op="select" data-t="next"></button></div>
+<h1 id="name"></h1><p class="quiet" id="setting"></p><div id="alerts" role="alert"></div>
+<div id="status" aria-live="polite"></div><div class="grid" id="sensors"></div>
+<div class="row" id="entry"><select id="unit" aria-label="Target unit"></select>
+<input type="number" id="target" min="1" value="5" aria-label="Target"><button id="start" class="go grow" data-op="review" data-t="start"></button></div>
+<div id="ask" hidden><p id="question"></p><div class="row"><button class="go" data-op="confirm" data-t="confirm"></button><button data-op="cancel" data-t="cancel"></button></div></div>
+<small data-t="limitNote"></small>
+<div class="row" style="margin-top:12px"><button class="stop grow" data-op="stop" data-t="stop"></button><button data-op="mute" data-t="mute"></button></div>
+<div id="result" role="status"></div><small data-t="offlineHelp"></small><hr>
+<div id="job"></div><h3 data-t="totals"></h3><div id="totals"></div><div id="actions"></div>
+<details id="context"><summary>Review site readings (English)</summary>
+<p>Local advisory simulation only. Enter a single job or site snapshot. Blank readings remain unknown. Results expire after five seconds.</p>
+<textarea id="readings" style="width:100%;box-sizing:border-box" rows="5" maxlength="10000" aria-label="Site readings"></textarea>
+<button id="example">Load example</button> <button id="assess">Review readings</button>
+<p id="sourceStatus" role="status"></p><ol id="advisories"></ol></details><div id="extras" class="quiet"></div>
+</section><details open><summary data-t="events"></summary><div id="events"></div></details></div>
+<div><section><h2 data-t="fixture"></h2><p class="quiet" data-t="help"></p>
+<div class="row"><button data-op="local" data-t="local"></button><button class="stop" data-op="localStop" data-t="localStop"></button>
+<button data-op="ctTest" data-t="ctTest" hidden></button><button data-op="reset" data-t="reset"></button><button data-op="arm" data-t="arm"></button></div>
+<div class="grid" id="setup"></div><div class="row"><button data-op="link" id="link"></button><button data-op="reboot" data-t="reboot"></button></div>
+</section>
+<details open><summary data-t="faultLab"></summary><div id="issues" class="grid"></div></details>
+<details><summary data-t="optional"></summary><div id="modules" class="grid"></div><button data-op="service" data-t="service"></button></details>
+</div></main>
+<script src="/packs.js"></script><script>
+const token='TOKEN_HERE';
+const el=id=>document.getElementById(id);
+let state,language=0,busy=0,lastTone=0,audio,selected='S1',lastId=0,received=0;
+const tr=s=>phrases[s]?.[language]??phrases[s]?.[0]??s;
+const number=(x,n=1)=>Number(x).toFixed(n);
+const channels=['temperature','source','tank','flow','pressure'];
+const unitText=['°C','m','%','L/min','bar'];
+const join=a=>a.filter(x=>x!==''&&x!=null).join(' · ');
+const list=(id,items,chosen)=>{const x=el(id);x.replaceChildren(...items.map(v=>new Option(tr(v),v)));if(items.includes(chosen))x.value=chosen};
+languages.forEach((v,i)=>el('lang').add(new Option(v,i)));
+const fieldsets={
+ setup:{mode:'direct fill',access:'full tripOnly monitor',tank:100,flow:1000,permit:1,authorized:1,power:1,backup:1,loss:1,external:1},
+ issues:{issue:'normal hot dry noFlow pressureLow pressureHigh overload stall supplyLow supplyHigh consentStale currentMissing currentStale currentClip bypassLive proofLost partialCurrent auxStale phaseLoss sequence imbalance failedStart stuck feedback protection watchdog',
+ ...Object.fromEntries(channels.map((ch,i)=>['q'+i,'good missing stale below above uncalibrated']))},
+ modules:{meter:'absent connected gap meterReset',diag:'absent healthy tamper cable vibration capacitor sand adviceStale',branch:'zoneA zoneB',valve:'absent open openB stuckValve noPath lostValve',zone:1}
+};
+function translate(){
+ document.documentElement.lang=language===1?'hi':'en';
+ document.querySelectorAll('[data-t]').forEach(x=>x.textContent=tr(x.dataset.t));
+ list('unit',['run','min','L'],el('unit').value||'L');
+ for(const [group,items] of Object.entries(fieldsets)){
+   el(group).replaceChildren();
+   for(const [key,type] of Object.entries(items)){
+     const label=document.createElement('label'), isQ=key[0]==='q', index=Number(key[1]);
+     const input=document.createElement(typeof type==='string'?'select':'input');
+     input.id=key;
+     label.textContent=tr(isQ?channels[index]:key)+(key==='flow'?' (L/min)':key==='tank'?' (%)':'');
+     if(type===1){input.type='checkbox';label.prepend(input)}
+     else label.append(input);
+     el(group).append(label);
+     if(typeof type==='string')list(key,type.split(' '));
+     else if(type!==1){input.type='number';input.min=key==='tank'?0:1;input.max=type;input.step='0.01'}
+     input.onchange=()=>post(isQ?'quality':key,{value:type===1?input.checked:typeof type==='string'?input.value:Number(input.value),index:isQ?index:undefined});
+   }
+ }
+ if(state)render(state);
+}
+el('lang').onchange=()=>{language=Number(el('lang').value);translate()};
+el('unit').onchange=()=>{el('target').hidden=el('unit').value==='run';el('target').max=el('unit').value==='min'?10:100000};
+function render(s){
+ state=s;selected=s.selected;
+ const p=s.data[selected],f=s.fixture, pending=s.pending;
+ el('name').textContent=tr(selected)+' · '+selected;
+ el('rx').textContent='RX 01  /  '+tr('battery')+' 86%'+(p?'  /  '+tr('age')+' '+number(p.age/1000)+' s':'');
+ el('setting').textContent=p?join([tr(p.mode),tr(p.access),p.bits&8?tr('armed'):'',p.service?tr('due'):'']):'';
+ el('alerts').textContent=s.alarm.map(k=>join([tr(k)+' — '+tr(s.data[k].alarm),
+   s.data[k].tripOnly?tr('tripOutput'):'',s.data[k].trip?tr(s.data[k].trip&131072?'ctTest':'reset'):''])).join(' / ');
+ if(s.ringing && audio && Date.now()-lastTone>2500){
+   const osc=audio.createOscillator(),g=audio.createGain();g.gain.value=.04;osc.connect(g);g.connect(audio.destination);
+   osc.start();osc.stop(audio.currentTime+.14);lastTone=Date.now();
+ }
+ const water=p?.values?.[3].v;
+ el('status').textContent=!p?tr('offline'):!p.power?tr('outage'):
+   join([tr(p.bits&2?'running':p.bits&4?'stopped':p.bits&1?'starting':'unknown'),
+     water>0?tr('water'):p.bits&2&&water===0?tr('noWater'):'']);
+ el('sensors').replaceChildren();
+ function tile(name,value,age){
+   const div=document.createElement('div'),b=document.createElement('b');
+   div.className='tile';div.textContent=tr(name);b.textContent=value;div.append(b);
+   if(age!=null)div.title=tr('age')+' '+(age+p.age)+' ms';
+   el('sensors').append(div);
+ }
+ if(p?.values){
+   p.values.forEach(({v,q,age},i)=>tile(channels[i],q==='good'?(i===2?number(v,2):v)+' '+unitText[i]:tr(q),age));
+   tile('volts',p.volts.map(a=>a??'—').join(' / ')+' V');tile('amps',p.amps.map(a=>a??'—').join(' / ')+' A');
+ }
+ document.querySelector('[data-op="ctTest"]').hidden=!(f.trip&131072);
+ document.querySelector('[data-op="reset"]').disabled=!!(f.trip&131072);
+ el('start').disabled=!s.allowed;el('entry').hidden=!!pending;
+ document.querySelector('[data-op="stop"]').disabled=p?.access!=='full';
+ for(const op of ['local','localStop','arm'])
+    document.querySelector('[data-op="'+op+'"]').disabled=f.access!=='full'||(op==='arm' && f.mode!=='fill');
+ el('external').disabled=f.access==='full' || !f.power;
+ el('entry').style.display=pending?'none':'flex';el('ask').hidden=!pending;
+ if(pending)el('question').textContent=join([tr(pending.pump),pending.pump,(pending.target||'')+' '+tr(pending.unit),pending.left+' s']);
+ el('result').textContent=tr(s.result);
+ const j=p?.job||p?.last;
+ el('job').textContent=j?join([tr(p.job?'job':'last'),tr(j.source),j.target?tr('target')+' '+j.target+' '+tr(j.unit):'',
+   number(j.ms/1000)+' s',number(j.litres,2)+' L',j.reason?tr(j.reason):'',
+   j.reason?tr('after')+' '+number(j.after,2)+' L':'',!j.complete?tr('incomplete'):'',
+   j.complete&&j.reason&&j.unit==='L'?tr(j.target>=j.litres?'short':'over')+' '+number(Math.abs(j.target-j.litres),2)+' L':'']):'—';
+ el('totals').textContent=p?join([number(p.hours,4)+' h',number(p.litres,2)+' L',tr('cuts')+' '+p.cuts,tr('failed')+' '+p.failed,tr('gaps')+' '+p.gaps]):'—';
+ el('extras').textContent=p?join([tr('meter')+' '+tr(p.meter),number(p.energy,4)+' kWh',
+   p.paired>0&&p.meter==='connected'?number(p.energy*1000/p.paired,3)+' kWh/m³':'',p.diag==='healthy'&&p.advice?tr('advice'):tr(p.diag),p.zone?tr(p.branch):'',tr('valve')+' '+tr(p.valve)]):'';
+ el('actions').textContent=(p?.actions||[]).map(([id,a])=>'#'+id+' '+a).join(' / ');
+   el('events').replaceChildren();
+ for(const e of p?.events||[]){
+   const row=document.createElement('div'),time=document.createElement('time');
+   time.textContent=new Date(e.at).toLocaleTimeString();row.append(time,join([tr(e.code),e.detail.split(' ').map(tr).join(' ')]));el('events').append(row);
+ }
+ for(const fields of Object.values(fieldsets))for(const [key,type] of Object.entries(fields)){
+    const x=el(key),v=key[0]==='q'?f.quality[Number(key[1])]:f[key];
+    if(type===1)x.checked=v;else if(document.activeElement!==x||x.tagName==='SELECT')x.value=typeof v==='number'?number(v,2):v;
+ }
+ for(const o of el('issue').options)o.disabled=selected==='S1'&&['phaseLoss','sequence','imbalance','partialCurrent'].includes(o.value);
+ for(const o of el('diag').options)o.disabled=selected==='T3'&&o.value==='capacitor';
+ el('link').textContent=tr(s.online?'link':'connect');
+}
+async function post(op,extra={}){
+ if(op==='pulse'&&busy)return;
+ busy++;const id=++lastId;
+ try{
+   const r=await fetch('/lab',{method:'POST',headers:{'x-lab':token},body:JSON.stringify({op,selected,...extra}),signal:AbortSignal.timeout(2500)});
+   if(r.status===409)return;
+   if(!r.ok)throw Error('offline');
+   const s=await r.json();
+   if(id>=received){received=id;render(s)}
+ }catch{
+   if(id>=received && state)render({...state,data:{},alarm:[],pending:null,ringing:false,allowed:false,result:'offline'});
+   else if(!state)el('status').textContent=tr('offline');
+ }finally{busy--}
+}
+document.querySelectorAll('[data-op]').forEach(b=>b.onclick=()=>{
+  if(!audio&&window.AudioContext)audio=new AudioContext();
+  const op=b.dataset.op,unit=el('unit').value;
+  if(op==='review')post(op,{unit,target:unit==='run'?0:Number(el('target').value)});
+  else if(op==='confirm'&&state.pending)post(op,{...state.pending});
+  else post(op);
+});
+translate();post('state');setInterval(()=>post('pulse'),650);
+</script><script type="module">
+import {context} from '/context.mjs';
+import {assess} from '/farmer.mjs';
+const get=id=>document.getElementById(id);
+let snapshot;
+function expire(text){
+ snapshot=null;get('advisories').replaceChildren();get('sourceStatus').textContent=text;
+}
+get('example').onclick=()=>{
+ expire('Example only');
+ get('readings').value=JSON.stringify({panel:selected,litres:2000,kWh:5,maxKWhPerM3:2,received:1550,allowedLoss:250,seasonLitres:8200,seasonLimit:8000},null,2)
+};
+get('readings').oninput=()=>expire('');
+get('assess').onclick=()=>{
+ expire('');
+ try{
+  const x=JSON.parse(get('readings').value);
+  if(!x||x.panel!==selected)throw Error();
+  const data=context(x),list=assess(data,0),known=list.filter(r=>r.state!=='unknown');
+  if(!known.length)throw Error();
+  snapshot={at:performance.now(),id:selected};
+  get('sourceStatus').textContent=selected+' / '+known.length+' of 30 supplementary signals evaluated';
+  for(const item of known.filter(r=>r.state==='review')){
+    const li=document.createElement('li');li.value=item.id;li.textContent=item.action;get('advisories').append(li);
+  }
+ }catch{expire('Check the panel ID, JSON and reading units. No assessment.')}
+};
+setInterval(()=>{if(snapshot&&(selected!==snapshot.id||performance.now()-snapshot.at>=5000))expire('Snapshot expired. Review fresh readings.')},100);
+</script></body></html>

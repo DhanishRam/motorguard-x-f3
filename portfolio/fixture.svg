@@ -1,0 +1,36 @@
+<svg width="1250" height="454" viewBox="0 0 1250 454" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif"><title>RX simultaneous probe spacing, before and after the geometric study</title>
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#254458"/></pattern></defs>
+<rect width="100%" height="100%" fill="#0a1c2a"/><rect width="100%" height="100%" fill="url(#dots)"/>
+<text x="40" y="54" fill="#fff" text-anchor="start" font-size="36" font-weight="700">RX    /    Closing a 0.10 mm gap in probe spacing</text>
+<text x="42" y="115" fill="#bcd8e6" text-anchor="start" font-size="24" font-weight="600">Original</text>
+<rect x="52.800" y="171.000" width="134.400" height="174.000" rx="5" fill="#ab874a"/>
+<rect x="52.800" y="183.000" width="67.200" height="150.000" rx="2" fill="#586975"/>
+<text x="119.99999999999983" y="377" fill="#c6e1ed" text-anchor="middle" font-size="18" font-weight="600">R3.2</text>
+<rect x="412.800" y="171.000" width="134.400" height="174.000" rx="5" fill="#ab874a"/>
+<rect x="480.000" y="183.000" width="67.200" height="150.000" rx="2" fill="#586975"/>
+<text x="479.99999999999983" y="377" fill="#c6e1ed" text-anchor="middle" font-size="18" font-weight="600">R48.1</text>
+<path d="M153.59999999999997 214.55999999999977L446.3999999999997 214.55999999999977" stroke="#ffb47b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="153.59999999999997" cy="214.55999999999977" r="24" fill="#0a1c2a"/>
+<circle cx="153.59999999999997" cy="214.55999999999977" r="19" fill="#ffb47b"/>
+<circle cx="153.59999999999997" cy="214.55999999999977" r="5" fill="#0a1c2a"/>
+<circle cx="446.3999999999997" cy="214.55999999999977" r="24" fill="#0a1c2a"/>
+<circle cx="446.3999999999997" cy="214.55999999999977" r="19" fill="#ffb47b"/>
+<circle cx="446.3999999999997" cy="214.55999999999977" r="5" fill="#0a1c2a"/>
+<text x="547" y="115" fill="#ffb47b" text-anchor="end" font-size="23" font-weight="600">2.440 mm</text>
+<text x="652" y="115" fill="#bcd8e6" text-anchor="start" font-size="24" font-weight="600">Staggered</text>
+<rect x="662.800" y="171.000" width="134.400" height="174.000" rx="5" fill="#ab874a"/>
+<rect x="662.800" y="183.000" width="67.200" height="150.000" rx="2" fill="#586975"/>
+<text x="729.9999999999998" y="377" fill="#c6e1ed" text-anchor="middle" font-size="18" font-weight="600">R3.2</text>
+<rect x="1022.800" y="171.000" width="134.400" height="174.000" rx="5" fill="#ab874a"/>
+<rect x="1090.000" y="183.000" width="67.200" height="150.000" rx="2" fill="#586975"/>
+<text x="1089.9999999999998" y="377" fill="#c6e1ed" text-anchor="middle" font-size="18" font-weight="600">R48.1</text>
+<path d="M762.3999999999997 205.20000000000027L1057.6 310.7999999999997" stroke="#79ebce" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="762.3999999999997" cy="205.20000000000027" r="24" fill="#0a1c2a"/>
+<circle cx="762.3999999999997" cy="205.20000000000027" r="19" fill="#79ebce"/>
+<circle cx="762.3999999999997" cy="205.20000000000027" r="5" fill="#0a1c2a"/>
+<circle cx="1057.6" cy="310.7999999999997" r="24" fill="#0a1c2a"/>
+<circle cx="1057.6" cy="310.7999999999997" r="19" fill="#79ebce"/>
+<circle cx="1057.6" cy="310.7999999999997" r="5" fill="#0a1c2a"/>
+<text x="1157" y="115" fill="#79ebce" text-anchor="end" font-size="23" font-weight="600">2.613 mm</text>
+<text x="40" y="428" fill="#bcd8e6" text-anchor="start" font-size="20" font-weight="500">2.54 mm assumed pitch     /     0.40 mm probe diameter     /     Board geometry unchanged     /     Unqualified</text>
+</svg>

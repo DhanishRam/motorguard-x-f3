@@ -1,0 +1,13 @@
+# Preserve exact bytes of Altium reports, audit inputs and checksummed files.
+* -text
+*.PcbDoc binary
+*.SchDoc binary
+*.PcbLib binary
+*.wasm binary
+*.o binary
+*.png binary
+*.step -diff
+CAD/**/Checks/** linguist-generated=true
+Dashboard.html linguist-generated=true
+Board-explorer.html linguist-generated=true
+Lab/out/** linguist-generated=true

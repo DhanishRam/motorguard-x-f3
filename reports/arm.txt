@@ -1,0 +1,32 @@
+UART S1 four replies drove five diagnostic queries
+GATEWAY S1 FC04 ten-register frame accepted
+METER S1 1.5 kWh, no ratio without valid flow
+EEPROM S1 outage saved, previous totals preserved
+TRACE S1 75 decisions, outage and restore, variant mismatch, profile held
+PASS S1 180 ms foreground pause latched watchdog hold across 650 ms of resumed work
+Stack watermark bytes in scripted run, excluding hardware exception stacking 1540
+PASS S1 scripted peripheral flags 10112 ADC samples 13 watchdog transitions 16 USART1 bytes
+METER S1 reply timeout
+TRACE S1 76 decisions, outage and restore, variant mismatch, profile held
+Stack watermark bytes in scripted run, excluding hardware exception stacking 1540
+PASS S1 I2C NACK and ADC unavailable 0 ADC samples 0 watchdog transitions 8 USART1 bytes
+UART T3 four replies drove five diagnostic queries
+GATEWAY T3 FC04 ten-register frame accepted
+METER T3 1.5 kWh, no ratio without valid flow
+EEPROM T3 outage saved, previous totals preserved
+TRACE T3 75 decisions, outage and restore, variant mismatch, profile held
+PASS T3 180 ms foreground pause latched watchdog hold across 650 ms of resumed work
+Stack watermark bytes in scripted run, excluding hardware exception stacking 1588
+PASS T3 scripted peripheral flags 30336 ADC samples 13 watchdog transitions 16 USART1 bytes
+METER T3 reply timeout
+TRACE T3 76 decisions, outage and restore, variant mismatch, profile held
+Stack watermark bytes in scripted run, excluding hardware exception stacking 1588
+PASS T3 I2C NACK and ADC unavailable 0 ADC samples 0 watchdog transitions 8 USART1 bytes
+UART RX four replies drove five diagnostic queries
+RX MUTE long hold toggles Roman Hindi
+PASS RX 15 s idle dim and switch wake, no control command
+PASS RX critical gauge, held key dim and invalid ID fallback
+Stack watermark bytes in scripted run, excluding hardware exception stacking 548
+PASS RX scripted peripheral flags 0 ADC samples 177 watchdog transitions 4274 USART1 bytes
+Stack watermark bytes in scripted run, excluding hardware exception stacking 548
+PASS RX I2C NACK and ADC unavailable 0 ADC samples 8 watchdog transitions 529 USART1 bytes

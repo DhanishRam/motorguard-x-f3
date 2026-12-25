@@ -1,0 +1,73 @@
+﻿Pack,Network,Wakes_h,Idle_s,Radio_pct,Mean_W,Needed_Wh,Remaining_Wh,First_empty_h,Budget
+reference,scheduled,3,30,13.33333,0.89511,35.1024,5.69013,Beyond 24,Within
+reference,scheduled,3,15,13.33333,0.87361,34.25926,6.20613,Beyond 24,Within
+reference,scheduled,3,8,13.33333,0.86358,33.8658,6.44693,Beyond 24,Within
+reference,scheduled,6,30,13.33333,0.93811,36.78867,4.65813,Beyond 24,Within
+reference,scheduled,6,15,13.33333,0.89511,35.1024,5.69013,Beyond 24,Within
+reference,scheduled,6,8,13.33333,0.87504,34.31547,6.17173,Beyond 24,Within
+reference,scheduled,12,30,13.33333,1.02411,40.16122,2.59413,Beyond 24,Within
+reference,scheduled,12,15,13.33333,0.93811,36.78867,4.65813,Beyond 24,Within
+reference,scheduled,12,8,13.33333,0.89798,35.21481,5.62133,Beyond 24,Within
+reference,weak,3,30,25.0,1.10278,43.24619,0.70613,Beyond 24,Within
+reference,weak,3,15,25.0,1.08128,42.40305,1.22213,Beyond 24,Within
+reference,weak,3,8,25.0,1.07124,42.00959,1.46293,Beyond 24,Within
+reference,weak,6,30,25.0,1.14578,44.93246,-0.32587,23.67333,Miss
+reference,weak,6,15,25.0,1.10278,43.24619,0.70613,Beyond 24,Within
+reference,weak,6,8,25.0,1.08271,42.45926,1.18773,Beyond 24,Within
+reference,weak,12,30,25.0,1.23178,48.30501,-2.38987,22.03528,Miss
+reference,weak,12,15,25.0,1.14578,44.93246,-0.32587,23.67944,Miss
+reference,weak,12,8,25.0,1.10564,43.35861,0.63733,Beyond 24,Within
+reference,search,3,30,52.5,1.59228,62.44227,-11.04187,17.03972,Miss
+reference,search,3,15,52.5,1.57078,61.59913,-10.52587,17.22889,Miss
+reference,search,3,8,52.5,1.56074,61.20566,-10.28507,17.34556,Miss
+reference,search,6,30,52.5,1.63528,64.12854,-12.07387,16.56778,Miss
+reference,search,6,15,52.5,1.59228,62.44227,-11.04187,17.04278,Miss
+reference,search,6,8,52.5,1.57221,61.65534,-10.56027,17.20694,Miss
+reference,search,12,30,52.5,1.72128,67.50109,-14.13787,15.75694,Miss
+reference,search,12,15,52.5,1.63528,64.12854,-12.07387,16.57833,Miss
+reference,search,12,8,52.5,1.59514,62.55468,-11.11067,17.02167,Miss
+reference,continuous,3,30,100.0,2.43778,95.59913,-31.33387,11.14361,Miss
+reference,continuous,3,15,100.0,2.41628,94.75599,-30.81787,11.24556,Miss
+reference,continuous,3,8,100.0,2.40624,94.36253,-30.57707,11.29306,Miss
+reference,continuous,6,30,100.0,2.48078,97.2854,-32.36587,10.95167,Miss
+reference,continuous,6,15,100.0,2.43778,95.59913,-31.33387,11.14667,Miss
+reference,continuous,6,8,100.0,2.41771,94.8122,-30.85227,11.23889,Miss
+reference,continuous,12,30,100.0,2.56678,100.65795,-34.42987,10.585,Miss
+reference,continuous,12,15,100.0,2.48078,97.2854,-32.36587,10.95167,Miss
+reference,continuous,12,8,100.0,2.44064,95.71155,-31.40267,11.13333,Miss
+degraded,scheduled,3,30,13.33333,0.89511,45.90313,-0.70347,23.14667,Miss
+degraded,scheduled,3,15,13.33333,0.87361,44.80057,-0.18747,23.75778,Miss
+degraded,scheduled,3,8,13.33333,0.86358,44.28604,0.05333,Beyond 24,Within
+degraded,scheduled,6,30,13.33333,0.93811,48.10826,-1.73547,22.11,Miss
+degraded,scheduled,6,15,13.33333,0.89511,45.90313,-0.70347,23.15667,Miss
+degraded,scheduled,6,8,13.33333,0.87504,44.87407,-0.22187,23.72278,Miss
+degraded,scheduled,12,30,13.33333,1.02411,52.51852,-3.79947,20.24639,Miss
+degraded,scheduled,12,15,13.33333,0.93811,48.10826,-1.73547,22.11,Miss
+degraded,scheduled,12,8,13.33333,0.89798,46.05014,-0.77227,23.09639,Miss
+degraded,weak,3,30,25.0,1.10278,56.55271,-5.68747,18.81278,Miss
+degraded,weak,3,15,25.0,1.08128,55.45014,-5.17147,19.14722,Miss
+degraded,weak,3,8,25.0,1.07124,54.93561,-4.93067,19.33639,Miss
+degraded,weak,6,30,25.0,1.14578,58.75783,-6.71947,18.09,Miss
+degraded,weak,6,15,25.0,1.10278,56.55271,-5.68747,18.82472,Miss
+degraded,weak,6,8,25.0,1.08271,55.52365,-5.20587,19.13167,Miss
+degraded,weak,12,30,25.0,1.23178,63.16809,-8.78347,16.84139,Miss
+degraded,weak,12,15,25.0,1.14578,58.75783,-6.71947,18.09,Miss
+degraded,weak,12,8,25.0,1.10564,56.69972,-5.75627,18.76861,Miss
+degraded,search,3,30,52.5,1.59228,81.65527,-17.43547,13.02944,Miss
+degraded,search,3,15,52.5,1.57078,80.55271,-16.91947,13.15778,Miss
+degraded,search,3,8,52.5,1.56074,80.03818,-16.67867,13.24917,Miss
+degraded,search,6,30,52.5,1.63528,83.8604,-18.46747,12.67167,Miss
+degraded,search,6,15,52.5,1.59228,81.65527,-17.43547,13.0325,Miss
+degraded,search,6,8,52.5,1.57221,80.62621,-16.95387,13.15139,Miss
+degraded,search,12,30,52.5,1.72128,88.27066,-20.53147,12.04806,Miss
+degraded,search,12,15,52.5,1.63528,83.8604,-18.46747,12.67194,Miss
+degraded,search,12,8,52.5,1.59514,81.80228,-17.50427,13.01611,Miss
+degraded,continuous,3,30,100.0,2.43778,125.01425,-37.72747,8.52056,Miss
+degraded,continuous,3,15,100.0,2.41628,123.91168,-37.21147,8.59833,Miss
+degraded,continuous,3,8,100.0,2.40624,123.39715,-36.97067,8.63472,Miss
+degraded,continuous,6,30,100.0,2.48078,127.21937,-38.75947,8.3725,Miss
+degraded,continuous,6,15,100.0,2.43778,125.01425,-37.72747,8.52056,Miss
+degraded,continuous,6,8,100.0,2.41771,123.98519,-37.24587,8.59333,Miss
+degraded,continuous,12,30,100.0,2.56678,131.62963,-40.82347,8.09111,Miss
+degraded,continuous,12,15,100.0,2.48078,127.21937,-38.75947,8.37556,Miss
+degraded,continuous,12,8,100.0,2.44064,125.16125,-37.79627,8.51167,Miss

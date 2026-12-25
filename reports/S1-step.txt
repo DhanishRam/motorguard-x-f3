@@ -1,0 +1,4 @@
+STEP solid instances: 887
+Invalid solids: 0
+Assembly bounds (mm): [0.0, 0.0, 0.0, 126.0, 106.0, 17.7]
+Largest solids (mm): [[126.0, 106.0, 1.6], [38.78, 42.0, 1.6], [30.0, 30.0, 3.0], [26.0, 13.0, 3.5]]

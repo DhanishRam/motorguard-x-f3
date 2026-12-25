@@ -1,0 +1,13 @@
+﻿Outcome,Order,Contributors
+Path remains,1,common_drive
+Path remains,1,bypass_supply
+Path remains,2,A_weld + B_weld
+Path remains,2,A_weld + B_stuck_drive
+Path remains,2,A_weld + B_stop_input_blind
+Path remains,2,A_stuck_drive + B_weld
+Path remains,2,A_stop_input_blind + B_weld
+Path remains,2,A_stuck_drive + B_stuck_drive
+Path remains,2,A_stuck_drive + B_stop_input_blind
+Path remains,2,A_stop_input_blind + B_stuck_drive
+Path remains,2,A_stop_input_blind + B_stop_input_blind
+False clear,2,I_false_zero + bypass_supply

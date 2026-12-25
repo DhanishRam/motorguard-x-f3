@@ -1,0 +1,4 @@
+﻿Board,Components,Pins,Connected,Unused,Nets,Vias,ERC_errors,ERC_warnings,Historical_paths,DRC_violations,DRC_warnings,Min_copper_mm,ARM_object_allocated_file_bytes,ARM_object_writable_bytes,Field
+S1,110,340,310,30,66,161,0,0,14,0,0,0.1814,4222,1084,HOLD
+T3,126,372,346,26,74,167,0,0,18,0,0,0.1814,4202,1084,HOLD
+RX,59,199,165,34,31,93,0,0,5,0,0,0.1900,4618,1840,HOLD

@@ -1,0 +1,2 @@
+PASS Chrome 1440 px, 11 sections including assembly, 3 board pairs, filter, quantity, retry, 7 languages x 2 states, mute and simulated stop
+PASS Chrome 360 px, 11 sections including assembly, 3 board pairs, filter, quantity, retry, 7 languages x 2 states, mute and simulated stop

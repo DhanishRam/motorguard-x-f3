@@ -1,0 +1,4 @@
+﻿Faults,Energy_path,Valid_mask,Observed_mask,Request,Legacy_false,Proposed_evidence,False_clear,F3_clear,Release
+I_false_zero + bypass_supply + shared_blind,1,255,255,0,1,1,1,0,HOLD
+bypass_supply + open_load + shared_blind,1,255,255,0,1,1,1,0,HOLD
+I_false_zero + V1_false_zero + V2_false_zero + bypass_supply,1,255,255,0,1,1,1,0,HOLD

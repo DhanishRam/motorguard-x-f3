@@ -1,0 +1,31 @@
+﻿ID,Model,HP,Phase,Board,Missing,Nameplate_reference,Rated_V,Hz,Rated_A,Starting_A,Start_time_s,Starter_and_leads,Coil_V_AC_DC,Supervisor_and_feedback,Protection_approval,CT_model_range_and_test,VT_model_range_and_test,Duty_and_rest,Calibrations,Reviewer_and_date,Status
+1,9000024903,2,Single,S1,"start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+2,9000024978,2,Three,T3,"start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+3,9000013832,3,Single,S1,"start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+4,9000013801,3,Three,T3,"start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+5,9000013802,4,Three,T3,"start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+6,9000013804,5.5,Three,T3,"start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+7,9000013805,7.5,Three,T3,"start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+8,9000008295,1,Single,S1,"nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+9,9000008296,1.5,Single,S1,"nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+10,9000013747,3,Single,S1,"nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+11,9000013738,3,Three,T3,"nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+12,9000008325,5,Single,S1,"nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+13,9000008307,5,Three,T3,"nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+14,9000008309,7.5,Three,T3,"nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+15,9000029654,7.5,Three,T3,"nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+16,9000029655,10,Three,T3,"nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+17,KDS-112,1,Single,S1,"Full-load current, start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+18,KDS-225+,2,Single,S1,"Full-load current, start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+19,KDS-325++,3,Single,S1,"Full-load current, start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+20,KDS-325++,3,Three,T3,"Full-load current, Resolve conflicting voltage text, start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+21,KDS 515+,5,Three,T3,"Full-load current, Resolve conflicting voltage text, start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+22,KDS 538+,5,Three,T3,"Full-load current, Resolve conflicting voltage text, start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+23,KDS 550++,5,Three,T3,"Full-load current, Resolve conflicting voltage text, start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+24,KDS 822++,7.5,Three,T3,"Full-load current, Resolve conflicting voltage text, start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+25,KDS 844++,7.5,Three,T3,"Full-load current, Resolve conflicting voltage text, start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+26,KOSi-216,2,Single,S1,"Full-load current, start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+27,KOS 538+,5,Three,T3,"Full-load current, start current, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+28,W4TP0030H5SS,3,Three,T3,"Confirm actual winding, voltage, running and starting currents, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+29,W4TP0050H5SS,5,Three,T3,"Confirm actual winding, voltage, running and starting currents, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD
+30,W4TP0075H5SS,7.5,Three,T3,"Confirm actual winding, voltage, running and starting currents, nameplate, measured start duration, CT range, coil interface, protection, leads, rest interval and five calibrated sensors",,,,,,,,,,,,,,,,HOLD

@@ -1,0 +1,6 @@
+Board,Net,Altium ERC,Signal terminal,Role,Origin pins,Series or bias,Receiving pins,Origin net,Bench check
+RX,HMI_IN,Clean,R3.2,Passive transfer,DS1.2,R3,U11.2,HMI_TX,Display TX through series resistor. Confirm cable direction and levels
+RX,HMI_RX,Clean,R4.2,Passive transfer,U12.4,R4,DS1.3,HMI_OUT,Buffer output through series resistor. Verify power sequencing
+RX,MUTE_N,Clean,SW3.1,Sink or open,U2.5,R12,SW3.1 U1.16,V33,"Active low. Check pull-up, debounce and switch continuity"
+RX,START_N,Clean,SW1.1,Sink or open,U2.5,R10,SW1.1 U1.15,V33,"Active low. Check pull-up, debounce and switch continuity"
+RX,STOP_N,Clean,SW2.1,Sink or open,U2.5,R11,SW2.1 U1.14,V33,"Active low. Check pull-up, debounce and switch continuity"

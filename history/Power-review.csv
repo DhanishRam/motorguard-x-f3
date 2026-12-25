@@ -1,0 +1,10 @@
+﻿Board,Scenario,Hours target,Average W,Required nominal Wh,Equivalent Ah at 14.4 V,Runtime h with hypothetical 44.4 Wh,Status
+S1,normal,0.5,1.2,0.98,,,Estimate only
+S1,weak signal,0.5,1.95,1.59,,,Estimate only
+S1,reconnection stress,0.5,2.65,2.17,,,Estimate only
+T3,normal,0.5,1.4,1.14,,,Estimate only
+T3,weak signal,0.5,2.15,1.76,,,Estimate only
+T3,reconnection stress,0.5,2.85,2.33,,,Estimate only
+RX,normal,24,0.948,37.18,2.58,28.66,Estimate only
+RX,weak signal,24,1.778,69.73,4.84,15.28,Estimate only
+RX,reconnection stress,24,2.583,101.29,7.03,10.52,Estimate only

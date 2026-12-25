@@ -1,0 +1,10 @@
+['F2 nominal cap', 5, 22, 0.12, 0.04, 1, 4.5508, 5.1883, 0.4492, 923.93, 'Review']
+['Biased cap', 5, 11, 0.12, 0.04, 1, 4.3877, 5.3568, 0.6123, 923.93, 'Review']
+['Candidate', 5, 680, 0.045, 0.025, 0.3, 4.9055, 4.9955, 0.0945, 923.93, 'Within assumed floor']
+['Candidate low line', 4.75, 680, 0.045, 0.025, 0.3, 4.6555, 4.7455, 0.0945, 923.93, 'Review']
+['Long lead', 5, 680, 0.2, 0.06, 3, 4.5807, 4.9793, 0.4193, 923.93, 'Review']
+Repeated 22 uF 9 of 27 within. Worst margins mV -150.42 range V 4.59958 5.31577
+Repeated 220 uF 27 of 27 within. Worst margins mV 60.4 range V 4.8104 5.09514
+Repeated 470 uF 27 of 27 within. Worst margins mV 74.0 range V 4.824 5.06647
+Repeated 680 uF 27 of 27 within. Worst margins mV 74.0 range V 4.824 5.06584
+16 finer step low/high repeats within 1 mV

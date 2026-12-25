@@ -1,0 +1,70 @@
+Condition,Assumption,Result,Units,Review criterion,Screen
+4k7 pull-up +5% RC 30 to 70 percent,50 pF,209.07128,ns,300,Within assumption
+4k7 pull-up +5% RC 30 to 70 percent,50 pF,209.07128,ns,1000,Within assumption
+4k7 pull-up +5% RC 30 to 70 percent,100 pF,418.14255,ns,300,Review
+4k7 pull-up +5% RC 30 to 70 percent,100 pF,418.14255,ns,1000,Within assumption
+4k7 pull-up +5% RC 30 to 70 percent,200 pF,836.2851,ns,300,Review
+4k7 pull-up +5% RC 30 to 70 percent,200 pF,836.2851,ns,1000,Within assumption
+4k7 pull-up +5% RC 30 to 70 percent,300 pF,1254.42765,ns,300,Review
+4k7 pull-up +5% RC 30 to 70 percent,300 pF,1254.42765,ns,1000,Review
+4k7 pull-up +5% RC 30 to 70 percent,400 pF,1672.5702,ns,300,Review
+4k7 pull-up +5% RC 30 to 70 percent,400 pF,1672.5702,ns,1000,Review
+U2 scenario Tj at 60 C ambient and 180 K/W,"4.75 V less 0.15 V, 40 mA",69.36,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"4.75 V less 0.15 V, 100 mA",83.4,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"4.75 V less 0.15 V, 200 mA",106.8,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"4.75 V less 0.15 V, 300 mA",130.2,C,110,Review
+U2 scenario Tj at 60 C ambient and 180 K/W,"4.75 V less 0.45 V, 40 mA",67.2,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"4.75 V less 0.45 V, 100 mA",78.0,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"4.75 V less 0.45 V, 200 mA",96.0,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"4.75 V less 0.45 V, 300 mA",114.0,C,110,Review
+U2 scenario Tj at 60 C ambient and 180 K/W,"5 V less 0.15 V, 40 mA",71.16,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"5 V less 0.15 V, 100 mA",87.9,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"5 V less 0.15 V, 200 mA",115.8,C,110,Review
+U2 scenario Tj at 60 C ambient and 180 K/W,"5 V less 0.15 V, 300 mA",143.7,C,110,Review
+U2 scenario Tj at 60 C ambient and 180 K/W,"5 V less 0.45 V, 40 mA",69.0,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"5 V less 0.45 V, 100 mA",82.5,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"5 V less 0.45 V, 200 mA",105.0,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"5 V less 0.45 V, 300 mA",127.5,C,110,Review
+U2 scenario Tj at 60 C ambient and 180 K/W,"5.25 V less 0.15 V, 40 mA",72.96,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"5.25 V less 0.15 V, 100 mA",92.4,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"5.25 V less 0.15 V, 200 mA",124.8,C,110,Review
+U2 scenario Tj at 60 C ambient and 180 K/W,"5.25 V less 0.15 V, 300 mA",157.2,C,110,Review
+U2 scenario Tj at 60 C ambient and 180 K/W,"5.25 V less 0.45 V, 40 mA",70.8,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"5.25 V less 0.45 V, 100 mA",87.0,C,110,Within assumption
+U2 scenario Tj at 60 C ambient and 180 K/W,"5.25 V less 0.45 V, 200 mA",114.0,C,110,Review
+U2 scenario Tj at 60 C ambient and 180 K/W,"5.25 V less 0.45 V, 300 mA",141.0,C,110,Review
+Loop shunt +0.1%,4 mA,0.4004,V,3.15,Within assumption
+Loop 0.25 W assumed 50% budget,4 mA,0.0016,W,0.125,Within assumption
+Loop shunt +0.1%,20 mA,2.002,V,3.15,Within assumption
+Loop 0.25 W assumed 50% budget,20 mA,0.04004,W,0.125,Within assumption
+Loop shunt +0.1%,24 mA,2.4024,V,3.15,Within assumption
+Loop 0.25 W assumed 50% budget,24 mA,0.05766,W,0.125,Within assumption
+Loop shunt +0.1%,30 mA,3.003,V,3.15,Within assumption
+Loop 0.25 W assumed 50% budget,30 mA,0.09009,W,0.125,Within assumption
+Loop shunt +0.1%,32 mA,3.2032,V,3.15,Review
+Loop 0.25 W assumed 50% budget,32 mA,0.1025,W,0.125,Within assumption
+Loop shunt +0.1%,35 mA,3.5035,V,3.15,Review
+Loop 0.25 W assumed 50% budget,35 mA,0.12262,W,0.125,Within assumption
+Loop shunt +0.1%,50 mA,5.005,V,3.15,Review
+Loop 0.25 W assumed 50% budget,50 mA,0.25025,W,0.125,Review
+"2 A step capacitor only, 40 mOhm ESR","11 uF, 1 us",0.26182,V demand,0.25,Review
+"2 A step capacitor only, 40 mOhm ESR","11 uF, 10 us",1.89818,V demand,0.25,Review
+"2 A step capacitor only, 40 mOhm ESR","11 uF, 100 us",18.26182,V demand,0.25,Review
+"2 A step capacitor only, 40 mOhm ESR","22 uF, 1 us",0.17091,V demand,0.25,Within assumption
+"2 A step capacitor only, 40 mOhm ESR","22 uF, 10 us",0.98909,V demand,0.25,Review
+"2 A step capacitor only, 40 mOhm ESR","22 uF, 100 us",9.17091,V demand,0.25,Review
+"2 A step capacitor only, 40 mOhm ESR","220 uF, 1 us",0.08909,V demand,0.25,Within assumption
+"2 A step capacitor only, 40 mOhm ESR","220 uF, 10 us",0.17091,V demand,0.25,Within assumption
+"2 A step capacitor only, 40 mOhm ESR","220 uF, 100 us",0.98909,V demand,0.25,Review
+"2 A step capacitor only, 40 mOhm ESR","1000 uF, 1 us",0.082,V demand,0.25,Within assumption
+"2 A step capacitor only, 40 mOhm ESR","1000 uF, 10 us",0.1,V demand,0.25,Within assumption
+"2 A step capacitor only, 40 mOhm ESR","1000 uF, 100 us",0.28,V demand,0.25,Review
+50 Hz sample offset,1 us,0.018,deg,0.1,Within assumption
+50 Hz sample offset,5 us,0.09,deg,0.1,Within assumption
+50 Hz sample offset,10 us,0.18,deg,0.1,Review
+50 Hz sample offset,50 us,0.9,deg,0.1,Review
+WDI hypothetical 190 uA sourcing,1000 ohms +5%,0.1995,V,0.945,Within assumption
+WDI hypothetical 190 uA sourcing,10000 ohms +5%,1.995,V,0.945,Review
+RX capacity at 24 h,normal,37.17647,Wh,44.4,Within assumption
+RX capacity at 24 h,weak signal,69.72549,Wh,44.4,Review
+RX capacity at 24 h,reconnection stress,101.29412,Wh,44.4,Review

@@ -1,0 +1,91 @@
+﻿Hz,RMS_counts,Noise_sigma,Frames,Clipped,Peak_abs_error_counts,Interpretation
+45,0,0,128,0,0.0,Flat input ambiguous
+45,0,1,128,0,1.30494,Flat input ambiguous
+45,0,3,128,0,3.55537,Flat input ambiguous
+45,2,0,128,0,0.19374,Synthetic
+45,2,1,128,0,0.55487,Synthetic
+45,2,3,128,0,2.31111,Synthetic
+45,10,0,128,0,0.68352,Synthetic
+45,10,1,128,0,0.82911,Synthetic
+45,10,3,128,0,1.75107,Synthetic
+45,100,0,128,0,6.61808,Synthetic
+45,100,1,128,0,6.7135,Synthetic
+45,100,3,128,0,7.43128,Synthetic
+45,1000,0,128,0,66.13656,Synthetic
+45,1000,1,128,0,66.32242,Synthetic
+45,1000,3,128,0,66.66022,Synthetic
+45,1500,0,128,128,Rejected,Synthetic
+45,1500,1,128,128,Rejected,Synthetic
+45,1500,3,128,128,Rejected,Synthetic
+49,0,0,128,0,0.0,Flat input ambiguous
+49,0,1,128,0,1.24961,Flat input ambiguous
+49,0,3,128,0,3.78057,Flat input ambiguous
+49,2,0,128,0,0.12494,Synthetic
+49,2,1,128,0,0.66927,Synthetic
+49,2,3,128,0,2.36603,Synthetic
+49,10,0,128,0,0.12066,Synthetic
+49,10,1,128,0,0.44751,Synthetic
+49,10,3,128,0,1.31292,Synthetic
+49,100,0,128,0,1.13637,Synthetic
+49,100,1,128,0,1.26667,Synthetic
+49,100,3,128,0,2.14618,Synthetic
+49,1000,0,128,0,10.65403,Synthetic
+49,1000,1,128,0,10.73929,Synthetic
+49,1000,3,128,0,11.0514,Synthetic
+49,1500,0,128,128,Rejected,Synthetic
+49,1500,1,128,128,Rejected,Synthetic
+49,1500,3,128,128,Rejected,Synthetic
+50,0,0,128,0,0.0,Flat input ambiguous
+50,0,1,128,0,1.2713,Flat input ambiguous
+50,0,3,128,0,3.80737,Flat input ambiguous
+50,2,0,128,0,0.07666,Synthetic
+50,2,1,128,0,0.72646,Synthetic
+50,2,3,128,0,2.37489,Synthetic
+50,10,0,128,0,0.12579,Synthetic
+50,10,1,128,0,0.32542,Synthetic
+50,10,3,128,0,1.46938,Synthetic
+50,100,0,128,0,0.11415,Synthetic
+50,100,1,128,0,0.43451,Synthetic
+50,100,3,128,0,1.53436,Synthetic
+50,1000,0,128,0,0.08706,Synthetic
+50,1000,1,128,0,0.27934,Synthetic
+50,1000,3,128,0,1.22799,Synthetic
+50,1500,0,128,128,Rejected,Synthetic
+50,1500,1,128,128,Rejected,Synthetic
+50,1500,3,128,128,Rejected,Synthetic
+51,0,0,128,0,0.0,Flat input ambiguous
+51,0,1,128,0,1.38032,Flat input ambiguous
+51,0,3,128,0,3.65598,Flat input ambiguous
+51,2,0,128,0,0.1204,Synthetic
+51,2,1,128,0,0.56098,Synthetic
+51,2,3,128,0,2.45855,Synthetic
+51,10,0,128,0,0.12846,Synthetic
+51,10,1,128,0,0.42983,Synthetic
+51,10,3,128,0,1.46309,Synthetic
+51,100,0,128,0,1.04697,Synthetic
+51,100,1,128,0,1.20177,Synthetic
+51,100,3,128,0,2.06179,Synthetic
+51,1000,0,128,0,9.90334,Synthetic
+51,1000,1,128,0,9.8669,Synthetic
+51,1000,3,128,0,10.1226,Synthetic
+51,1500,0,128,128,Rejected,Synthetic
+51,1500,1,128,128,Rejected,Synthetic
+51,1500,3,128,128,Rejected,Synthetic
+55,0,0,128,0,0.0,Flat input ambiguous
+55,0,1,128,0,1.26389,Flat input ambiguous
+55,0,3,128,0,3.68896,Flat input ambiguous
+55,2,0,128,0,0.18281,Synthetic
+55,2,1,128,0,0.55563,Synthetic
+55,2,3,128,0,2.26273,Synthetic
+55,10,0,128,0,0.50587,Synthetic
+55,10,1,128,0,0.73293,Synthetic
+55,10,3,128,0,1.63406,Synthetic
+55,100,0,128,0,4.36021,Synthetic
+55,100,1,128,0,4.55386,Synthetic
+55,100,3,128,0,4.60731,Synthetic
+55,1000,0,128,0,43.57405,Synthetic
+55,1000,1,128,0,43.79599,Synthetic
+55,1000,3,128,0,43.91538,Synthetic
+55,1500,0,128,128,Rejected,Synthetic
+55,1500,1,128,128,Rejected,Synthetic
+55,1500,3,128,128,Rejected,Synthetic

@@ -1,0 +1,883 @@
+{COMPONENT PROTEL.PCB
+  {ENVIRONMENT PROTEL.SCH}
+  {DETAIL
+    {SUBCOMP
+      {I X_C0805.PRT C1
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C2
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C3
+        {CN
+        1 NRST
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C4
+        {CN
+        1 V5
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C5
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C6
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C7
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C8
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C9
+        {CN
+        1 BIAS_IN
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C10
+        {CN
+        1 ADC_V1
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C11
+        {CN
+        1 ADC_I1
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C12
+        {CN
+        1 ADC_V2
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C13
+        {CN
+        1 ADC_I2
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C14
+        {CN
+        1 ADC_V3
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C15
+        {CN
+        1 ADC_I3
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C16
+        {CN
+        1 TEMP
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C20
+        {CN
+        1 CELL5
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C21
+        {CN
+        1 CELL5
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C22
+        {CN
+        1 AI_TEMP
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C23
+        {CN
+        1 AI_DEPTH
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C24
+        {CN
+        1 AI_TANK
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C25
+        {CN
+        1 AI_FLOW
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C26
+        {CN
+        1 AI_PRESS
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C27
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C28
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C29
+        {CN
+        1 ISO5
+        2 ISO_GND
+        }
+      }
+      {I X_C0805.PRT C30
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C31
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C34
+        {CN
+        1 SUPPLY_OK
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C35
+        {CN
+        1 AI_REMOTE
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C36
+        {CN
+        1 AI_UPS
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C37
+        {CN
+        1 AI_TAMP
+        2 GND
+        }
+      }
+      {I X_SMA.PRT D1
+        {CN
+        1 V5
+        2 RAW5
+        }
+      }
+      {I X_SOT23_3.PRT D2
+        {CN
+        1 RS_A
+        2 RS_B
+        3 ISO_GND
+        }
+      }
+      {I X_LED0805.PRT D3
+        {CN
+        1 GND
+        2 L_RUN
+        }
+      }
+      {I X_PAD2P254.PRT J1
+        {CN
+        1 RAW5
+        2 GND
+        }
+      }
+      {I X_HDR4P254.PRT J2
+        {CN
+        1 RS_A
+        2 RS_B
+        3 ISO_GND
+        4 ISO5
+        }
+      }
+      {I X_PAD5P254.PRT J3
+        {CN
+        1 V33
+        2 SWDIO
+        3 SWCLK
+        4 NRST
+        5 GND
+        }
+      }
+      {I X_PAD2P254.PRT J4
+        {CN
+        1 SEC_V1
+        2 VMID
+        }
+      }
+      {I X_PAD2P254.PRT J5
+        {CN
+        1 SEC_I1
+        2 VMID
+        }
+      }
+      {I X_PAD2P254.PRT J6
+        {CN
+        1 SEC_V2
+        2 VMID
+        }
+      }
+      {I X_PAD2P254.PRT J7
+        {CN
+        1 SEC_I2
+        2 VMID
+        }
+      }
+      {I X_PAD2P254.PRT J8
+        {CN
+        1 SEC_V3
+        2 VMID
+        }
+      }
+      {I X_PAD2P254.PRT J9
+        {CN
+        1 SEC_I3
+        2 VMID
+        }
+      }
+      {I X_HDR4P254.PRT J10
+        {CN
+        1 LTE_TX
+        2 LTE_RX
+        3 LTE_EN
+        4 GND
+        }
+      }
+      {I X_HDR5P254.PRT J11
+        {CN
+        1 RUN_REQ
+        2 WD_PULSE
+        3 AUX_FB
+        4 FAULT_IN
+        5 GND
+        }
+      }
+      {I X_HDR5P254.PRT J12
+        {CN
+        1 MODE_AUTO
+        2 START_N
+        3 STOP_OK
+        4 RESET_N
+        5 GND
+        }
+      }
+      {I X_HDR2P254.PRT J20
+        {CN
+        1 CELL5
+        2 GND
+        }
+      }
+      {I X_HDR2P254.PRT J21
+        {CN
+        1 IN_TEMP
+        2 GND
+        }
+      }
+      {I X_HDR2P254.PRT J22
+        {CN
+        1 IN_DEPTH
+        2 GND
+        }
+      }
+      {I X_HDR2P254.PRT J23
+        {CN
+        1 IN_TANK
+        2 GND
+        }
+      }
+      {I X_HDR2P254.PRT J24
+        {CN
+        1 IN_FLOW
+        2 GND
+        }
+      }
+      {I X_HDR2P254.PRT J25
+        {CN
+        1 IN_PRESS
+        2 GND
+        }
+      }
+      {I X_HDR2P254.PRT J26
+        {CN
+        1 OP0A
+        2 OP0B
+        }
+      }
+      {I X_HDR2P254.PRT J27
+        {CN
+        1 OP1A
+        2 OP1B
+        }
+      }
+      {I X_HDR5P254.PRT J28
+        {CN
+        1 PANEL_GOOD
+        2 RM_EN
+        3 UPS_OK
+        4 TAMP_OK
+        5 GND
+        }
+      }
+      {I WS_4G_2X13.PRT MD1
+        {CN
+        1 GND
+        2 NetMD1_2
+        3 NetMD1_3
+        4 NetMD1_4
+        5 LTE_RX
+        6 LTE_TX
+        7 NetMD1_7
+        8 CELL5
+        9 GND
+       10 NetMD1_10
+       11 NetMD1_11
+       12 PWRKEY
+       13 NetMD1_13
+       14 NetMD1_14
+       15 NetMD1_15
+       16 NetMD1_16
+       17 NetMD1_17
+       18 NetMD1_18
+       19 NetMD1_19
+       20 NetMD1_20
+       21 NetMD1_21
+       22 NetMD1_22
+       23 GND
+       24 NetMD1_24
+       25 NetMD1_25
+       26 NetMD1_26
+        }
+      }
+      {I X_SOT23_3.PRT Q2
+        {CN
+        1 LTE_EN
+        2 GND
+        3 PWRKEY
+        }
+      }
+      {I X_SOT23_3.PRT Q3
+        {CN
+        1 RUN_REQ
+        2 GND
+        3 K0
+        }
+      }
+      {I X_SOT23_3.PRT Q4
+        {CN
+        1 PERMIT
+        2 GND
+        3 K1
+        }
+      }
+      {I X_R0805.PRT R1
+        {CN
+        1 TX_EN
+        2 GND
+        }
+      }
+      {I X_R1206.PRT R2
+        {CN
+        1 RS_A
+        2 RS_B
+        }
+      }
+      {I X_R0805.PRT R3
+        {CN
+        1 V33
+        2 BIAS_IN
+        }
+      }
+      {I X_R0805.PRT R4
+        {CN
+        1 GND
+        2 BIAS_IN
+        }
+      }
+      {I X_R0805.PRT R5
+        {CN
+        1 TYPE
+        2 V33
+        }
+      }
+      {I X_R0805.PRT R6
+        {CN
+        1 V33
+        2 TEMP
+        }
+      }
+      {I X_R0805.PRT R7
+        {CN
+        1 HEART
+        2 L_RUN
+        }
+      }
+      {I X_R0805.PRT R10
+        {CN
+        1 SEC_V1
+        2 ADC_V1
+        }
+      }
+      {I X_R0805.PRT R11
+        {CN
+        1 ADC_V1
+        2 VMID
+        }
+      }
+      {I X_R0805.PRT R12
+        {CN
+        1 SEC_I1
+        2 ADC_I1
+        }
+      }
+      {I X_R0805.PRT R13
+        {CN
+        1 ADC_I1
+        2 VMID
+        }
+      }
+      {I X_R0805.PRT R14
+        {CN
+        1 SEC_V2
+        2 ADC_V2
+        }
+      }
+      {I X_R0805.PRT R15
+        {CN
+        1 ADC_V2
+        2 VMID
+        }
+      }
+      {I X_R0805.PRT R16
+        {CN
+        1 SEC_I2
+        2 ADC_I2
+        }
+      }
+      {I X_R0805.PRT R17
+        {CN
+        1 ADC_I2
+        2 VMID
+        }
+      }
+      {I X_R0805.PRT R18
+        {CN
+        1 SEC_V3
+        2 ADC_V3
+        }
+      }
+      {I X_R0805.PRT R19
+        {CN
+        1 ADC_V3
+        2 VMID
+        }
+      }
+      {I X_R0805.PRT R20
+        {CN
+        1 SEC_I3
+        2 ADC_I3
+        }
+      }
+      {I X_R0805.PRT R21
+        {CN
+        1 ADC_I3
+        2 VMID
+        }
+      }
+      {I X_R0805.PRT R22
+        {CN
+        1 LTE_EN
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R23
+        {CN
+        1 RUN_REQ
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R24
+        {CN
+        1 WD_PULSE
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R25
+        {CN
+        1 AUX_FB
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R26
+        {CN
+        1 FAULT_IN
+        2 V33
+        }
+      }
+      {I X_R0805.PRT R27
+        {CN
+        1 MODE_AUTO
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R28
+        {CN
+        1 START_N
+        2 V33
+        }
+      }
+      {I X_R0805.PRT R29
+        {CN
+        1 STOP_OK
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R30
+        {CN
+        1 RESET_N
+        2 V33
+        }
+      }
+      {I X_R1206.PRT R31
+        {CN
+        1 IN_TEMP
+        2 GND
+        }
+      }
+      {I X_R1206.PRT R32
+        {CN
+        1 IN_DEPTH
+        2 GND
+        }
+      }
+      {I X_R1206.PRT R33
+        {CN
+        1 IN_TANK
+        2 GND
+        }
+      }
+      {I X_R1206.PRT R34
+        {CN
+        1 IN_FLOW
+        2 GND
+        }
+      }
+      {I X_R1206.PRT R35
+        {CN
+        1 IN_PRESS
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R36
+        {CN
+        1 IN_TEMP
+        2 AI_TEMP
+        }
+      }
+      {I X_R0805.PRT R37
+        {CN
+        1 IN_DEPTH
+        2 AI_DEPTH
+        }
+      }
+      {I X_R0805.PRT R38
+        {CN
+        1 IN_TANK
+        2 AI_TANK
+        }
+      }
+      {I X_R0805.PRT R39
+        {CN
+        1 IN_FLOW
+        2 AI_FLOW
+        }
+      }
+      {I X_R0805.PRT R40
+        {CN
+        1 IN_PRESS
+        2 AI_PRESS
+        }
+      }
+      {I X_R0805.PRT R41
+        {CN
+        1 SDA
+        2 V33
+        }
+      }
+      {I X_R0805.PRT R42
+        {CN
+        1 SCL
+        2 V33
+        }
+      }
+      {I X_R0805.PRT R43
+        {CN
+        1 V33
+        2 LED0
+        }
+      }
+      {I X_R0805.PRT R44
+        {CN
+        1 V33
+        2 LED1
+        }
+      }
+      {I X_R0805.PRT R45
+        {CN
+        1 PERMIT
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R46
+        {CN
+        1 V33
+        2 NRST
+        }
+      }
+      {I X_R0805.PRT R50
+        {CN
+        1 PANEL_GOOD
+        2 SUPPLY_OK
+        }
+      }
+      {I X_R0805.PRT R51
+        {CN
+        1 RM_EN
+        2 AI_REMOTE
+        }
+      }
+      {I X_R0805.PRT R52
+        {CN
+        1 UPS_OK
+        2 AI_UPS
+        }
+      }
+      {I X_R0805.PRT R53
+        {CN
+        1 TAMP_OK
+        2 AI_TAMP
+        }
+      }
+      {I X_R0805.PRT R54
+        {CN
+        1 SUPPLY_OK
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R55
+        {CN
+        1 AI_REMOTE
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R56
+        {CN
+        1 AI_UPS
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R57
+        {CN
+        1 AI_TAMP
+        2 GND
+        }
+      }
+      {I X_R0805.PRT RT1
+        {CN
+        1 GND
+        2 TEMP
+        }
+      }
+      {I X_TEST_13.PRT TP1
+        {CN
+        1 V33
+        }
+      }
+      {I X_TEST_13.PRT TP2
+        {CN
+        1 GND
+        }
+      }
+      {I X_TEST_13.PRT TP3
+        {CN
+        1 VMID
+        }
+      }
+      {I X_LQFP32_7_P08.PRT U1
+        {CN
+        1 SDA
+        2 RESET_N
+        3 TYPE
+        4 V33
+        5 GND
+        6 NRST
+        7 ADC_V1
+        8 ADC_I1
+        9 LTE_TX
+       10 LTE_RX
+       11 ADC_V3
+       12 ADC_I3
+       13 TEMP
+       14 SUPPLY_OK
+       15 ADC_V2
+       16 ADC_I2
+       17 WD_PULSE
+       18 TX_EN
+       19 UART_TX
+       20 HEART
+       21 UART_RX
+       22 LTE_EN
+       23 FAULT_IN
+       24 SWDIO
+       25 SWCLK
+       26 PERMIT
+       27 RUN_REQ
+       28 AUX_FB
+       29 MODE_AUTO
+       30 START_N
+       31 STOP_OK
+       32 SCL
+        }
+      }
+      {I X_SOT23_5.PRT U2
+        {CN
+        1 V5
+        2 GND
+        3 V5
+        4 NetU2_4
+        5 V33
+        }
+      }
+      {I ISO_SO16_DW.PRT U3
+        {CN
+        1 V33
+        2 GND
+        3 UART_RX
+        4 TX_EN
+        5 TX_EN
+        6 UART_TX
+        7 NetU3_7
+        8 GND
+        9 ISO_GND
+       10 NetU3_10
+       11 NetU3_11
+       12 RS_A
+       13 RS_B
+       14 NetU3_14
+       15 ISO_GND
+       16 ISO5
+        }
+      }
+      {I X_SOT23_5.PRT U4
+        {CN
+        1 VMID
+        2 GND
+        3 BIAS_IN
+        4 VMID
+        5 V33
+        }
+      }
+      {I VSSOP10_DGS.PRT U5
+        {CN
+        1 GND
+        2 NetU5_2
+        3 GND
+        4 AI_TEMP
+        5 AI_DEPTH
+        6 AI_TANK
+        7 AI_FLOW
+        8 V33
+        9 SDA
+       10 SCL
+        }
+      }
+      {I VSSOP10_DGS.PRT U6
+        {CN
+        1 V33
+        2 NetU6_2
+        3 GND
+        4 AI_PRESS
+        5 AI_REMOTE
+        6 AI_UPS
+        7 AI_TAMP
+        8 V33
+        9 SDA
+       10 SCL
+        }
+      }
+      {I DIP4_762.PRT U7
+        {CN
+        1 LED0
+        2 K0
+        3 OP0A
+        4 OP0B
+        }
+      }
+      {I DIP4_762.PRT U8
+        {CN
+        1 LED1
+        2 K1
+        3 OP1A
+        4 OP1B
+        }
+      }
+      {I X_SOIC8_150.PRT U9
+        {CN
+        1 GND
+        2 GND
+        3 GND
+        4 GND
+        5 SDA
+        6 SCL
+        7 GND
+        8 V33
+        }
+      }
+      {I X_SOT23_5.PRT U10
+        {CN
+        1 NRST
+        2 GND
+        3 V33
+        4 WD_PULSE
+        5 V33
+        }
+      }
+    }
+  }
+}

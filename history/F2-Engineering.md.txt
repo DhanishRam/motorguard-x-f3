@@ -1,0 +1,26 @@
+# F2 calculations and decisions
+
+## Supply, layout and process
+
+[Trace comparison](../reports/Rails.csv) holds the pad map, layer, via coordinates and route endpoints fixed. Only selected top power segments grew. The F2 digital clearance setting is 0.175 mm versus 0.160 mm in F1. The tightest panel gap leaves only 0.0064 mm above the new rule. This requires supplier capability review. No insulation claim follows. Copper width alone cannot establish load capacity.
+
+For a 35 µm copper assumption at 20 °C, use 1.724e-8 Ω m times length over cross-section. Branch sums are geometry indicators. For the specific four-segment J20 to MD1 forward path, the 2 A estimate falls from 7.416 to 6.285 mV. The final section still measures 1.05 mm wide. Excludes contacts, return, spreading, temperature and transient inductance. An external modem would use a separate supply.
+
+[Return and test access](../reports/Access-return.csv) projects each top trace centreline onto actual native bottom GND copper. Layer changes, pad voids and intentionally isolated domains contribute. This is a screen for review, without impedance or emissions predictions. Examples include 17.665 mm of S1 watchdog line outside that projection and 23.538 mm of S1 SCL routed on bottom. Review quiet reference continuity, switching edges, coupling to VMID, ESD paths and unterminated LTE branches. Of 171 board-net combinations, nine have test pads, another 85 reach J connectors and 77 need fixture review. Connector presence does not guarantee probe access. Include SWD reset recovery, analog stimulus, adjacent shorts and contact resistance in fixture coverage.
+
+## Analog chain
+
+R12/R13 on both panels and R16/R17, R20/R21 on T3 use 1.80 kΩ, 0.1% each. This keeps half gain at DC for an ideal voltage source. The 100 nF pole sees nominally 900 Ω against 909.09 Ω for the 10 kΩ and 1 kΩ VT divider. At 50 Hz the ideal RC mismatch falls from 0.736° to 0.0164°. [Corner calculations](../reports/Analog-corners.csv) use source impedances from 0 to 100 Ω, ±10% C and independent resistor extremes. F1 series tolerance is assumed 1%. F2 at zero source impedance still reaches 0.345° mismatch at the modeled tolerance corners. A 10 µs sampling skew adds 0.18° at 50 Hz. Real CT/VT phase, ADC loading, bias dynamics, noise and asynchronous frequencies remain open. Use the separate qualified meter for energy.
+
+The rejected 1.82 kΩ iteration gave 0.092% starting error for profile 10. The selected standard 1.80 kΩ pair better centres the pole for moderate nonzero source impedance and meets the original 0.090% limit. The reported 0.0889% peak covers the ideal 64-sample simulation only. It is too close to treat as a field margin. Family proxies and hypothetical CT choices remain outside approval.
+
+## Stress screens
+
+[69 deterministic scenarios](../reports/Stress.csv) include deliberate extremes. 31 exceed review targets. These counts describe the grid, never a probability.
+
+* A 4.7 kΩ pull-up at +5% with 100 pF gives about 418 ns to rise from 30 to 70%. That exceeds the 300 ns screen. Confirm bus capacitance and sink current before choosing timing. At 300 pF even the 1 µs screen is missed. See [NXP bus specification](https://www.nxp.com/docs/en/user-guide/UM10204.pdf).
+* A 100 Ω shunt at 24 mA dissipates about 58 mW. At 35 mA its voltage exceeds the hypothetical 3.15 V rail. Final external current limits, input fault containment, shunt temperature rating and ADC powered-off limits are unresolved.
+* U2 heat uses a deliberately assumed 180 K/W, 60 °C ambient and a 110 °C review target. At 5.25 V less 0.15 V and 200 mA the model gives 124.8 °C. Require actual load profiles, LDO dropout and effective thermal resistance. Check [TLV755P](https://www.ti.com/lit/ds/symlink/tlv755p.pdf) against the assembled board.
+* C20 alone cannot guarantee a modem burst. At 22 µF, a 2 A deficit over 10 µs and 40 mΩ assumed ESR demands about 0.99 V. Values above the supply in the table represent impossible capacitor-only demand. Qualify source impedance and control-loop response, effective capacitance under bias, harness and bulk storage.
+* The [TPS3828 datasheet](https://www.ti.com/lit/ds/symlink/tps3828.pdf) describes self-pulsing when WDI floats. Using 190 µA as a sensitivity case from the 5.5 V test conditions gives 1.995 V with 10 kΩ +5% versus 0.200 V with 1 kΩ +5%. Retain 1 kΩ at R24 and RX R47 and verify MCU drive and supervisor loading. This is a sensitivity calculation, not a measured 3.3 V limit.
+* [Backup scenarios](../Power-review.csv) use 85% conversion, 80% accessible capacity and 90% retention. At the assumed 44.4 Wh, RX lasts 28.66 h nominally but only 15.28 h in weak signal and 10.52 h under reconnection stress. A 24 h target at that last load requires about 101.29 Wh nominal. No battery pack or charging design is qualified.

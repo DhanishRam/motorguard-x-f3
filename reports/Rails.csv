@@ -1,0 +1,13 @@
+﻿Board,Net,Scope,A,F2_mOhm,F3_mOhm,Hot_mV,Hot_mW
+S1,CELL5,J20 to MD1 forward,2,3.1424,3.0675,8.8453,17.6906
+S1,RAW5,Segment sum incl branches,0.5,4.8567,4.5358,3.2698,1.6349
+S1,V5,Segment sum incl branches,0.3,7.8061,6.4603,2.7943,0.8383
+S1,V33,Segment sum incl branches,0.12,614.9374,569.7553,98.5745,11.8289
+T3,CELL5,J20 to MD1 forward,2,3.1424,2.9719,8.5697,17.1394
+T3,RAW5,Segment sum incl branches,0.5,4.8567,4.5358,3.2698,1.6349
+T3,V5,Segment sum incl branches,0.3,7.8061,6.4603,2.7943,0.8383
+T3,V33,Segment sum incl branches,0.12,636.251,595.0375,102.9486,12.3538
+RX,CELL5,J20 to MD1 forward,2,3.1424,3.0675,8.8453,17.6906
+RX,RAW5,Segment sum incl branches,0.5,41.6303,39.9463,28.7966,14.3983
+RX,V5,Segment sum incl branches,0.3,55.0624,50.2282,21.7252,6.5176
+RX,V33,Segment sum incl branches,0.12,470.2255,434.6395,75.1978,9.0237

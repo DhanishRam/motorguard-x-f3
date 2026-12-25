@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MotorGuard X • F3</title><style>
+*{box-sizing:border-box}body{margin:0;color:#162e38;background:#f2f5f5;font:15px/1.5 system-ui}main{max-width:1430px;margin:auto;padding:3vw}header,nav,section{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}small{font:600 12px monospace;letter-spacing:1px;color:#43616a}b{background:#ffedca;color:#874509;padding:7px 12px;border-radius:5px}h1{font-size:32px;margin:5px 0 20px;letter-spacing:-1px}nav{margin-bottom:18px}button,select{font:inherit;background:white;border:1px solid #bed0d4;padding:8px 16px;border-radius:6px;color:inherit;cursor:pointer}button.active{background:#0b5859;color:white;border-color:#0b5859}article{display:grid;grid-template-columns:minmax(0,1fr) 335px;background:white;border:1px solid #cddcde;border-radius:12px;overflow:hidden}figure{margin:0;background:#11242d;padding:22px;display:grid;align-content:center}svg{width:100%;max-height:69vh}aside{padding:22px}h2{margin:8px 0 12px}#info{max-height:47vh;overflow:auto;font-size:14px}table{width:100%;border-collapse:collapse;text-align:left;font:13px/1.6 monospace}td{border-top:1px solid #dae5e7;padding:4px 2px}p{color:#48626a}#meta{font:13px monospace;margin:8px 0 15px}g{cursor:pointer}g:hover rect{stroke:#ffcb5e;stroke-width:.3}select{max-width:100%}#keys{margin-top:15px;font-size:14px}#keys button{font-size:13px;padding:5px 9px}@media(max-width:850px){article{grid-template-columns:1fr}figure{padding:10px}}
+</style><main><header><small>MOTORGUARD X &nbsp; / &nbsp; F3 &nbsp; / &nbsp; DESIGN REVIEW</small><b>Fabrication on hold</b></header>
+<h1>Board explorer</h1><nav><button data-id="S1">S1 · Single-phase</button><button data-id="T3">T3 · Three-phase</button><button data-id="RX">RX · Handset</button><label><input type="checkbox" id="traces"> Show routed traces</label></nav>
+<article><figure><svg id="board"></svg></figure><aside><small id="type"></small><h2 id="title"></h2><div id="meta"></div><select id="parts"></select><div id="info"></div></aside></article>
+<section id="keys"></section><p>Choose a component to inspect its pin map. Top view from the F3 layout data. Traces exclude the ground pour. Mechanical shapes are approximate. Use the native Altium files for dimensions and clearances.</p></main><script>
+const data=DATA_HERE;
+const el=id=>document.getElementById(id);
+let key='T3',part='MD1';
+function show(k,p){
+ key=k;part=p;let d=data[k],w=d.W,h=d.H;
+ document.querySelectorAll('nav button').forEach(b=>b.className=b.dataset.id===k?'active':'');
+ el('board').setAttribute('viewBox',[-1,-1,w+2,h+2].join(' '));
+ let markup='<rect width="'+w+'" height="'+h+'" rx=".35" fill="'+({S1:'#17654f',T3:'#155471',RX:'#364965'})[k]+'"/>';
+ const rect=(x,y,a,b,c)=>'<rect x="'+(x-a/2)+'" y="'+(h-y-b/2)+'" width="'+a+'" height="'+b+'" fill="'+c+'"/>';
+ const circ=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+(h-y)+'" r="'+r+'" fill="'+c+'"/>';
+ for(let [x,y] of d.holes)markup+=circ(x,y,2.8,'#11242d')+circ(x,y,1.6,'#bdcfd5');
+ if(el('traces').checked)for(let [n,l,t,x,y,a,b] of d.tracks)markup+='<path d="M'+x+','+(h-y)+'L'+a+','+(h-b)+'" stroke="'+(l?'#8cc6f5':'#edaf59')+'" stroke-width="'+t+'" opacity=".78"/>';
+ for(let [r,o] of Object.entries(d.parts)){
+ let a=Object.values(d.pads).filter(q=>q.ref===r),b=d.bodies.filter(q=>q.ref===r).sort((a,b)=>a.z-b.z),A=Math.max(...[...a,...b].map(q=>Math.abs(q.x-o.x)+q.w/2)),B=Math.max(...[...a,...b].map(q=>Math.abs(q.y-o.y)+q.h/2));
+ markup+='<g data-part="'+r+'"><title>'+r+' '+d.bom[r].value+'</title>'+rect(o.x,o.y,2*A,2*B,'transparent');
+ for(let q of a)markup+=rect(q.x,q.y,q.w,q.h,'#dbb056')+(q.d?circ(q.x,q.y,q.d/2,'#11242d'):'');
+ if(!el('traces').checked)for(let q of b)markup+=q.kind==='dot'?circ(q.x,q.y,q.w/2,'#'+q.rgb):rect(q.x,q.y,q.w,q.h,'#'+q.rgb);
+ if(r===p)markup+='<rect x="'+(o.x-A-.55)+'" y="'+(h-o.y-B-.55)+'" width="'+(2*A+1.1)+'" height="'+(2*B+1.1)+'" fill="none" stroke="#ffcf58" stroke-width=".5"/>';
+ if(/^(U|J|MD|SW|DS|BZ)/.test(r))markup+='<text x="'+o.x+'" y="'+(h-o.y+B+1.85)+'" fill="white" text-anchor="middle" font-family="monospace" font-size="1.45">'+r+'</text>';
+ markup+='</g>';
+ }
+ el('board').innerHTML=markup;
+ el('type').textContent='MGX-'+k+'-F3';
+ el('title').textContent=k==='RX'?'Portable receiver':'Panel controller';
+ el('meta').textContent=w+' × '+h+' mm · '+Object.keys(d.parts).length+' references';
+ el('parts').innerHTML=Object.keys(d.parts).sort((a,b)=>a.localeCompare(b,'en',{numeric:true})).map(r=>'<option value="'+r+'">'+r+' · '+d.bom[r].value+'</option>').join('');el('parts').value=p;
+ let row=d.bom[p];
+ el('info').innerHTML='<p>'+row.role+'</p><small>'+row.footprint+'</small><table><tr><th>Pin</th><th>Label</th><th>Net</th></tr>'+d.pins.filter(x=>x.Ref===p).sort((a,b)=>a.Pin-b.Pin).map(x=>'<tr><td>'+x.Pin+'</td><td>'+x.Name+'</td><td>'+x.Net+'</td></tr>').join('')+'</table>';el('info').scrollTop=0;
+ el('keys').innerHTML=Object.entries(k==='RX'?{MD1:'4G',DS1:'Touchscreen',J5:'UPS gauge',SW1:'Start',SW2:'Stop',SW3:'Mute',BZ1:'Buzzer'}:{MD1:'4G',J21:'Temperature',J22:'Source depth',J23:'Tank fill',J24:'Flow',J25:'Pressure',J26:'Run',J27:'Permit'}).map(([r,n])=>'<button data-part="'+r+'">'+r+' · '+n+'</button>').join('');
+}
+document.addEventListener('click',e=>{let b=e.target.closest('[data-part]');if(b)show(key,b.dataset.part);if(e.target.dataset.id)show(e.target.dataset.id,'MD1')});
+el('parts').onchange=e=>show(key,e.target.value);el('traces').onchange=()=>show(key,part);show(key,part)
+</script></html>

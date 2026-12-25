@@ -1,0 +1,8 @@
+olefile==0.47
+shapely==2.2.0
+numpy==2.5.5
+cadquery-ocp==8.0.1.1.0
+cryptography==51.0.1
+playwright==1.66.1
+unicorn==2.1.4
+ziglang==0.14.1

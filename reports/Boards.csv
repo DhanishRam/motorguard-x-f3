@@ -1,0 +1,4 @@
+﻿Board,Parts,Pins,Nets,Vias,Wider,Native,Altium,Release
+S1,110,340,66,161,61,Connected,ERC and DRC clean,HOLD
+T3,126,372,74,167,73,Connected,ERC and DRC clean,HOLD
+RX,59,199,31,93,58,Connected,ERC and DRC clean,HOLD

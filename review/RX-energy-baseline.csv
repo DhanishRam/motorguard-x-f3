@@ -1,0 +1,4 @@
+﻿Assumed scenario,LTE W,Logic W,Screen W,Dim W,Alerts W avg,Load W avg,Required nominal Wh,Equivalent Ah at 14.4 V
+normal,0.55,0.18,1.6,0.06,0.03,0.948,37.19,2.58
+weak signal,1.3,0.2,1.6,0.06,0.09,1.778,69.74,4.84
+reconnection stress,2,0.22,1.8,0.08,0.14,2.583,101.31,7.04

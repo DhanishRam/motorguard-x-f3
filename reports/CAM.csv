@@ -1,0 +1,4 @@
+﻿Board,Rules,Violations,Placements,Plated,NPTH,GTS_count,GTS_web_mm,Ink_to_mask_mm,GBS_count,GBS_web_mm,GTP_count,GTP_web_mm
+S1,15,0,110,245,4,344,0.13487,0.19012,88,0.60985,253,0.21488
+T3,15,0,126,259,4,376,0.13487,0.19012,96,0.60985,277,0.21488
+RX,15,0,59,151,4,203,0.25984,0.21996,62,0.61011,138,0.33985

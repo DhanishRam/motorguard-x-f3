@@ -1,0 +1,6 @@
+BOM_text,Pattern,Candidate,Manufacturer,Screen,Open_review,Source,Approval
+100n 0805,X_C0805,C2012X7R1H104K125AE,TDK,100 nF 10% X7R 50 V,DC bias aging lifecycle and height match,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1H104K125AE,HOLD
+10k 0805,X_R0805,ERJ6ENF1002V,Panasonic,10 kohm 1% 0.125 W,Pulse temperature and voltage limits,https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1002V,HOLD
+10k 1% 0805,X_R0805,ERJ6ENF1002V,Panasonic,10 kohm 1% 0.125 W,TCR matching and drift,https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1002V,HOLD
+1k 0805,X_R0805,ERJ6ENF1001V,Panasonic,1 kohm 1% 0.125 W,Pulse temperature and voltage limits,https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/57494/model/67525,HOLD
+330R 0805,X_R0805,ERJ6ENF3300V,Panasonic,330 ohm 1% 0.125 W,Pulse temperature and voltage limits,https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF3300V,HOLD

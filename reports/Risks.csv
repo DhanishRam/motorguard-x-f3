@@ -1,0 +1,20 @@
+ID,Hazard,Severity,Failure_path,Existing_control,Open_evidence,Owner
+R01,Uncommanded start,Critical,Common MCU error or replay drives both outputs,Diagnostic low outputs and profile inhibit,Independent monitored local reset and restart prevention with either logic line stuck,Panel
+R02,Cannot stop,Critical,Welded power contacts or stuck optocoupler,Dual-path stop model shows unresolved alternate supply and common drive failures,Fault rated secondary removal path and mirror feedback proof under welding,Panel
+R03,Shock or fire,Critical,Earth fault or available fault current exceeds device capacity,External protection required,Site loop impedance and coordination with actual cable and fault level,Electrical
+R04,Wrong phase or overload,Critical,Lost sensor or saturating CT hides abnormal current,Independent overload and phase protection required,Start curves and tripping study across voltage and temperature,Electrical
+R05,Loss of MCU progress,High,Hung acquisition while foreground lives,Panel WDI requires fresh bursts and latches missed decision intervals,Scope edge timing and reset loop outputs with watchdog tolerance,Firmware
+R06,Loop backfeed,High,External sensor live during V33 outage,Unknown readings inhibit simulation,Off-state leakage and fault limiting plus approved isolation,Analog
+R07,Loss of communications,High,Weak coverage or exhausted pack,Telemetry timeout and capped diagnostic retries,Measured modem current network delay and explicit local-only behavior,Radio
+R08,Wrong update or replay,Critical,Stale credentials or rolled-back state,TLS lab and offline signature validator,Protected key time and rollback counter plus recovery demonstration,Security
+R09,Corrupt state,High,Brownout during EEPROM operations,32 slots with dirty marker and contiguous sequence checks,Endurance brownout sweeps and preserved rest lockout,Embedded
+R10,Excess temperature,High,DBV thermal spread in enclosed sun,Temperature-dependent load limits modeled,Measured rail profile at thermal equilibrium in sealed enclosure,Power
+R11,Moisture and dust,High,Condensation or contaminated isolation gaps,External enclosure required,Ingress corrosion vibration strain relief and cable entry tests,Mechanical
+R12,False water decision,High,Clogged or drifting sensor,Stale input rejected and advisory messages,Reference flow level head and recovery data including contamination,Process
+R13,Wrong build,High,Substitute footprint or reversed harness,Aperture and placement audit plus MD1 datum flag,Land approvals fixture proof keyed wiring and supplier inspection,Manufacturing
+R14,Loss of user warning,High,Display obsolete or unshaped script,Offline status and draft multilingual preview,Sunlight legibility native fonts audible level translated comprehension,Product
+R15,UPS fault,Critical,Wrong cells charger or thermal runaway,No approved pack,Qualified pack protection thermal validation cutoff and transport review,Power
+R16,EMC upset,High,LTE burst across interrupted return path,Separate CELL5 supply pins,RF enclosure and antenna keep-out evidence plus disturbance tests,PCB
+R17,False isolation,Critical,Alternate feed plus shared detector blindness,No clearance output and no hardware authority,Independent all-source verification and common cause assessment,Panel
+R18,Outage endurance,High,Radio tail or continuous alarm drains receiver,Conditional sizing and diagnostic polling change,Age and thermal capacity plus priority latency and active traces,Power
+R19,Transfer dropout,High,Source handover outlasts DC hold-up,Proposed supervised bus and reserve study,Source undervoltage threshold and tested deadtime under burst,Power

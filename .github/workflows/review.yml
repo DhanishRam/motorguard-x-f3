@@ -1,0 +1,31 @@
+name: Offline design review
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: Check fingerprints, evidence and release holds
+        run: |
+          python3 verify.py
+          python3 tools/repository.py
+          python3 tools/snapshot.py --check
+      - name: Reconcile production records and inject defects
+        run: |
+          python3 tools/production.py --check
+          python3 tools/traveler.py --test
+          python3 tools/walkthrough.py
+          python3 tools/plates.py --check
+      - name: Exercise portable panel and receiver logic
+        run: python3 tools/portable.py

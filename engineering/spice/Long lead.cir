@@ -1,0 +1,17 @@
+MGX load step Long lead
+Vsrc src 0 5
+Rpath src n 0.2
+Lpath n rail 3u
+Resr rail cap 0.06
+Cbulk cap 0 680u
+Iburst rail 0 pulse(0.1 2.1 10u 1u 1u 1m 3m)
+Vpull high 0 3.3
+Rbus high bus 2727
+Cbus bus 0 400p IC=0
+Vct sig 0 sin(0 1 50)
+Rtop sig adc 1800
+Rbot adc 0 1800
+Cfilter adc 0 100n
+.tran 0.1u 2m 0 0.1u uic
+.ic v(n)=5 v(rail)=4.98 v(cap)=4.98
+.end

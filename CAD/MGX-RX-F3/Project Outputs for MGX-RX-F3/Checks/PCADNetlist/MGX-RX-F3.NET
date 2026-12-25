@@ -1,0 +1,442 @@
+{COMPONENT PROTEL.PCB
+  {ENVIRONMENT PROTEL.SCH}
+  {DETAIL
+    {SUBCOMP
+      {I X_BZ12_P76.PRT BZ1
+        {CN
+        1 V5
+        2 BZ_N
+        }
+      }
+      {I X_C0805.PRT C1
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C2
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C3
+        {CN
+        1 NRST
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C4
+        {CN
+        1 V5
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C5
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C6
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C8
+        {CN
+        1 RAW5
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C9
+        {CN
+        1 RAW5
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C10
+        {CN
+        1 START_N
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C11
+        {CN
+        1 STOP_N
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C12
+        {CN
+        1 MUTE_N
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C13
+        {CN
+        1 V5
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C20
+        {CN
+        1 CELL5
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C21
+        {CN
+        1 CELL5
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C30
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C31
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C32
+        {CN
+        1 V33
+        2 GND
+        }
+      }
+      {I X_C0805.PRT C33
+        {CN
+        1 RAW5
+        2 GND
+        }
+      }
+      {I X_SMA.PRT D1
+        {CN
+        1 V5
+        2 RAW5
+        }
+      }
+      {I X_LED0805.PRT D3
+        {CN
+        1 GND
+        2 L_HEART
+        }
+      }
+      {I X_LED0805.PRT D4
+        {CN
+        1 GND
+        2 L_ALARM
+        }
+      }
+      {I X_HDR4P254.PRT DS1
+        {CN
+        1 RAW5
+        2 HMI_TX
+        3 HMI_RX
+        4 GND
+        }
+      }
+      {I X_PAD2P254.PRT J1
+        {CN
+        1 RAW5
+        2 GND
+        }
+      }
+      {I X_PAD5P254.PRT J3
+        {CN
+        1 V33
+        2 SWDIO
+        3 SWCLK
+        4 NRST
+        5 GND
+        }
+      }
+      {I X_HDR3P254.PRT J4
+        {CN
+        1 LTE_TX
+        2 LTE_RX
+        3 GND
+        }
+      }
+      {I X_HDR4P254.PRT J5
+        {CN
+        1 V33
+        2 UPS_SCL
+        3 UPS_SDA
+        4 GND
+        }
+      }
+      {I X_HDR4P254.PRT J6
+        {CN
+        1 LTE_EN
+        2 NetJ6_2
+        3 CHARGE_N
+        4 GND
+        }
+      }
+      {I X_HDR2P254.PRT J20
+        {CN
+        1 CELL5
+        2 GND
+        }
+      }
+      {I WS_4G_2X13.PRT MD1
+        {CN
+        1 GND
+        2 NetMD1_2
+        3 NetMD1_3
+        4 NetMD1_4
+        5 LTE_RX
+        6 LTE_TX
+        7 NetMD1_7
+        8 CELL5
+        9 GND
+       10 NetMD1_10
+       11 NetMD1_11
+       12 PWRKEY
+       13 NetMD1_13
+       14 NetMD1_14
+       15 NetMD1_15
+       16 NetMD1_16
+       17 NetMD1_17
+       18 NetMD1_18
+       19 NetMD1_19
+       20 NetMD1_20
+       21 NetMD1_21
+       22 NetMD1_22
+       23 GND
+       24 NetMD1_24
+       25 NetMD1_25
+       26 NetMD1_26
+        }
+      }
+      {I X_SOT23_3.PRT Q1
+        {CN
+        1 SOUND
+        2 GND
+        3 BZ_N
+        }
+      }
+      {I X_SOT23_3.PRT Q2
+        {CN
+        1 LTE_EN
+        2 GND
+        3 PWRKEY
+        }
+      }
+      {I X_R0805.PRT R3
+        {CN
+        1 HMI_TX
+        2 HMI_IN
+        }
+      }
+      {I X_R0805.PRT R4
+        {CN
+        1 HMI_OUT
+        2 HMI_RX
+        }
+      }
+      {I X_R0805.PRT R5
+        {CN
+        1 V33
+        2 UPS_SCL
+        }
+      }
+      {I X_R0805.PRT R6
+        {CN
+        1 V33
+        2 UPS_SDA
+        }
+      }
+      {I X_R0805.PRT R7
+        {CN
+        1 LTE_EN
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R8
+        {CN
+        1 CHARGE_N
+        2 V33
+        }
+      }
+      {I X_R0805.PRT R9
+        {CN
+        1 SOUND
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R10
+        {CN
+        1 V33
+        2 START_N
+        }
+      }
+      {I X_R0805.PRT R11
+        {CN
+        1 V33
+        2 STOP_N
+        }
+      }
+      {I X_R0805.PRT R12
+        {CN
+        1 V33
+        2 MUTE_N
+        }
+      }
+      {I X_R0805.PRT R13
+        {CN
+        1 HEART
+        2 L_HEART
+        }
+      }
+      {I X_R0805.PRT R14
+        {CN
+        1 ALARM
+        2 L_ALARM
+        }
+      }
+      {I X_R0805.PRT R46
+        {CN
+        1 V33
+        2 NRST
+        }
+      }
+      {I X_R0805.PRT R47
+        {CN
+        1 WD_PULSE
+        2 GND
+        }
+      }
+      {I X_R0805.PRT R48
+        {CN
+        1 UART_TX
+        2 V33
+        }
+      }
+      {I X_KEY65.PRT SW1
+        {CN
+        1 START_N
+        2 GND
+        }
+      }
+      {I X_KEY65.PRT SW2
+        {CN
+        1 STOP_N
+        2 GND
+        }
+      }
+      {I X_KEY65.PRT SW3
+        {CN
+        1 MUTE_N
+        2 GND
+        }
+      }
+      {I X_TEST_13.PRT TP1
+        {CN
+        1 GND
+        }
+      }
+      {I X_TEST_13.PRT TP2
+        {CN
+        1 V33
+        }
+      }
+      {I X_TEST_13.PRT TP3
+        {CN
+        1 V5
+        }
+      }
+      {I X_LQFP32_7_P08.PRT U1
+        {CN
+        1 UPS_SDA
+        2 NetU1_2
+        3 NetU1_3
+        4 V33
+        5 GND
+        6 NRST
+        7 NetU1_7
+        8 NetU1_8
+        9 LTE_TX
+       10 LTE_RX
+       11 CHARGE_N
+       12 WD_PULSE
+       13 SOUND
+       14 STOP_N
+       15 START_N
+       16 MUTE_N
+       17 LTE_EN
+       18 NetU1_18
+       19 UART_TX
+       20 HEART
+       21 UART_RX
+       22 ALARM
+       23 NetU1_23
+       24 SWDIO
+       25 SWCLK
+       26 NetU1_26
+       27 NetU1_27
+       28 NetU1_28
+       29 NetU1_29
+       30 NetU1_30
+       31 NetU1_31
+       32 UPS_SCL
+        }
+      }
+      {I X_SOT23_5.PRT U2
+        {CN
+        1 V5
+        2 GND
+        3 V5
+        4 NetU2_4
+        5 V33
+        }
+      }
+      {I X_SOIC8_150.PRT U9
+        {CN
+        1 GND
+        2 GND
+        3 GND
+        4 GND
+        5 UPS_SDA
+        6 UPS_SCL
+        7 GND
+        8 V33
+        }
+      }
+      {I X_SOT23_5.PRT U10
+        {CN
+        1 NRST
+        2 GND
+        3 V33
+        4 WD_PULSE
+        5 V33
+        }
+      }
+      {I X_SOT23_5.PRT U11
+        {CN
+        1 NetU11_1
+        2 HMI_IN
+        3 GND
+        4 UART_RX
+        5 V33
+        }
+      }
+      {I X_SOT23_5.PRT U12
+        {CN
+        1 GND
+        2 UART_TX
+        3 GND
+        4 HMI_OUT
+        5 RAW5
+        }
+      }
+    }
+  }
+}

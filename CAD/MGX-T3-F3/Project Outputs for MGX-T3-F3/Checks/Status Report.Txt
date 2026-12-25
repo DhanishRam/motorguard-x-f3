@@ -1,0 +1,10 @@
+Output: Design Rules Check
+Type  : DRC
+From  : PCB Document [MGX-T3-F3.PcbDoc]
+   Generated File[MGX-T3-F3.html]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 4:50:25 PM On 12/25/2026

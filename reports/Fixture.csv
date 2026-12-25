@@ -1,0 +1,78 @@
+﻿Board,Net,Pad,X_mm,Y_mm,Free_radius_mm,Decision,Test,Field
+S1,ADC_I1,R12.2,12.28,23.863,0.28,Top candidate only,High-Z waveform and reference,Unverified
+S1,ADC_V1,R10.2,12.28,30.363,0.28,Top candidate only,High-Z waveform and reference,Unverified
+S1,AI_DEPTH,R37.2,26.28,89.362,0.28,Top candidate only,High-Z waveform and reference,Unverified
+S1,AI_FLOW,R39.2,54.28,89.362,0.28,Top candidate only,High-Z waveform and reference,Unverified
+S1,AI_PRESS,R40.2,68.28,89.362,0.28,Top candidate only,High-Z waveform and reference,Unverified
+S1,AI_REMOTE,R55.1,51.562,63.72,0.28,Top candidate only,High-Z waveform and reference,Unverified
+S1,AI_TAMP,R57.1,61.962,63.72,0.28,Top candidate only,High-Z waveform and reference,Unverified
+S1,AI_TANK,R38.2,40.28,89.362,0.28,Top candidate only,High-Z waveform and reference,Unverified
+S1,AI_TEMP,R36.2,12.28,89.362,0.28,Top candidate only,High-Z waveform and reference,Unverified
+S1,AI_UPS,R56.1,56.762,63.72,0.28,Top candidate only,High-Z waveform and reference,Unverified
+S1,BIAS_IN,C9.1,15.963,6.48,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+S1,HEART,R7.1,51.162,4.52,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+S1,K0,Q3.3,81.592,13.203,0.088,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+S1,K1,Q4.3,81.592,29.203,0.088,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+S1,LED0,R43.2,88.28,16.363,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+S1,LED1,R44.2,88.28,32.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+S1,L_RUN,R7.2,51.162,7.08,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+S1,PERMIT,R45.1,75.362,26.72,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+S1,PWRKEY,Q2.3,76.592,68.203,0.088,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+S1,SCL,R42.1,38.72,73.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+S1,SDA,R41.1,38.72,77.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+S1,SUPPLY_OK,R54.1,46.362,63.72,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+S1,TEMP,RT1.2,33.08,14.763,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+S1,TX_EN,R1.1,88.12,47.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+S1,TYPE,R5.1,47.962,36.22,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+S1,UART_RX,U1.21,43.767,24.4,0.22,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+S1,UART_TX,U1.19,43.767,22.8,0.22,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+S1,V5,C4.1,31.363,64.28,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,ADC_I1,R12.2,12.28,32.112,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,ADC_I2,R16.2,12.28,21.613,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,ADC_I3,R20.2,12.28,11.113,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,ADC_V1,R10.2,12.28,37.362,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,ADC_V2,R14.2,12.28,26.863,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,ADC_V3,R18.2,12.28,16.363,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,AI_DEPTH,R37.2,26.28,89.362,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,AI_FLOW,R39.2,54.28,89.362,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,AI_PRESS,R40.2,68.28,89.362,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,AI_REMOTE,R55.1,51.562,63.72,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,AI_TAMP,R57.1,61.962,63.72,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,AI_TANK,R38.2,40.28,89.362,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,AI_TEMP,R36.2,12.28,89.362,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,AI_UPS,R56.1,56.762,63.72,0.28,Top candidate only,High-Z waveform and reference,Unverified
+T3,BIAS_IN,C9.1,15.963,6.48,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,HEART,R7.1,51.162,4.52,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,K0,Q3.3,81.592,13.203,0.088,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+T3,K1,Q4.3,81.592,29.203,0.088,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+T3,LED0,R43.2,88.28,16.363,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,LED1,R44.2,88.28,32.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,L_RUN,R7.2,51.162,7.08,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,PERMIT,R45.1,75.362,26.72,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,PWRKEY,Q2.3,76.592,68.203,0.088,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+T3,SCL,R42.1,38.72,73.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,SDA,R41.1,38.72,77.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,SUPPLY_OK,R54.1,46.362,63.72,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,TEMP,RT1.2,33.08,14.763,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,TX_EN,R1.1,88.12,47.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,TYPE,R5.1,42.362,35.72,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+T3,UART_RX,U1.21,43.767,24.4,0.22,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+T3,UART_TX,U1.19,43.767,22.8,0.22,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+T3,V5,C4.1,31.363,64.28,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,ALARM,R14.1,82.72,51.862,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,BZ_N,Q1.3,84.592,19.203,0.088,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+RX,HEART,R13.1,74.72,51.862,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,HMI_IN,R3.2,24.28,40.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,HMI_OUT,R4.1,21.72,36.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,HMI_RX,R4.2,24.28,36.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,HMI_TX,R3.1,21.72,40.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,L_ALARM,R14.2,85.28,51.862,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,L_HEART,R13.2,77.28,51.862,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,MUTE_N,R12.2,36.08,14.562,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,PWRKEY,Q2.3,100.592,34.203,0.088,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+RX,SOUND,R9.1,85.72,16.363,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,START_N,R10.2,12.28,14.562,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,STOP_N,R11.2,24.18,14.562,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,UART_RX,U1.21,59.767,31.4,0.22,Provide test land or pre-fit flying probe,Unpowered continuity and adjacent isolation,Unverified
+RX,UART_TX,R48.1,26.72,40.362,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified
+RX,WD_PULSE,R47.1,36.72,25.863,0.28,Top candidate only,Unpowered continuity and adjacent isolation,Unverified

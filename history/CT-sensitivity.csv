@@ -1,0 +1,73 @@
+﻿ID,Model,Board,Data,CT_reference_A,Counts_per_A,Lowest_quarter_load_counts,Multiple_to_nominal_CT_rating,Startup,Release
+1,9000024903,S1,Shakti catalogue,20,10.142,25.61,1.98,Unknown,HOLD
+1,9000024903,S1,Shakti catalogue,50,4.101,10.36,4.95,Unknown,HOLD
+1,9000024903,S1,Shakti catalogue,100,2.058,5.2,9.9,Unknown,HOLD
+1,9000024903,S1,Shakti catalogue,150,1.374,3.47,14.85,Unknown,HOLD
+2,9000024978,T3,Shakti catalogue,20,10.142,10.9,4.55,Unknown,HOLD
+2,9000024978,T3,Shakti catalogue,50,4.101,4.41,11.36,Unknown,HOLD
+2,9000024978,T3,Shakti catalogue,100,2.058,2.21,22.73,Unknown,HOLD
+2,9000024978,T3,Shakti catalogue,150,1.374,1.48,34.09,Unknown,HOLD
+3,9000013832,S1,Shakti catalogue,20,10.142,36.77,1.38,Unknown,HOLD
+3,9000013832,S1,Shakti catalogue,50,4.101,14.87,3.45,Unknown,HOLD
+3,9000013832,S1,Shakti catalogue,100,2.058,7.46,6.9,Unknown,HOLD
+3,9000013832,S1,Shakti catalogue,150,1.374,4.98,10.34,Unknown,HOLD
+4,9000013801,T3,Shakti catalogue,20,10.142,14.2,3.57,Unknown,HOLD
+4,9000013801,T3,Shakti catalogue,50,4.101,5.74,8.93,Unknown,HOLD
+4,9000013801,T3,Shakti catalogue,100,2.058,2.88,17.86,Unknown,HOLD
+4,9000013801,T3,Shakti catalogue,150,1.374,1.92,26.79,Unknown,HOLD
+5,9000013802,T3,Shakti catalogue,20,10.142,20.28,2.44,Unknown,HOLD
+5,9000013802,T3,Shakti catalogue,50,4.101,8.2,6.1,Unknown,HOLD
+5,9000013802,T3,Shakti catalogue,100,2.058,4.12,12.2,Unknown,HOLD
+5,9000013802,T3,Shakti catalogue,150,1.374,2.75,18.29,Unknown,HOLD
+6,9000013804,T3,Shakti catalogue,20,10.142,24.34,2.06,Unknown,HOLD
+6,9000013804,T3,Shakti catalogue,50,4.101,9.84,5.15,Unknown,HOLD
+6,9000013804,T3,Shakti catalogue,100,2.058,4.94,10.31,Unknown,HOLD
+6,9000013804,T3,Shakti catalogue,150,1.374,3.3,15.46,Unknown,HOLD
+7,9000013805,T3,Shakti catalogue,20,10.142,32.46,1.45,Unknown,HOLD
+7,9000013805,T3,Shakti catalogue,50,4.101,13.12,3.62,Unknown,HOLD
+7,9000013805,T3,Shakti catalogue,100,2.058,6.59,7.25,Unknown,HOLD
+7,9000013805,T3,Shakti catalogue,150,1.374,4.4,10.87,Unknown,HOLD
+17,KDS-112,S1,Legacy approximation only,20,10.142,16.48,3.08,Unknown,HOLD
+17,KDS-112,S1,Legacy approximation only,50,4.101,6.66,7.69,Unknown,HOLD
+17,KDS-112,S1,Legacy approximation only,100,2.058,3.34,15.38,Unknown,HOLD
+17,KDS-112,S1,Legacy approximation only,150,1.374,2.23,23.08,Unknown,HOLD
+18,KDS-225+,S1,No matching current,20,10.142,Unknown,Unknown,Unknown,HOLD
+18,KDS-225+,S1,No matching current,50,4.101,Unknown,Unknown,Unknown,HOLD
+18,KDS-225+,S1,No matching current,100,2.058,Unknown,Unknown,Unknown,HOLD
+18,KDS-225+,S1,No matching current,150,1.374,Unknown,Unknown,Unknown,HOLD
+19,KDS-325++,S1,Legacy approximation only,20,10.142,35.5,1.43,Unknown,HOLD
+19,KDS-325++,S1,Legacy approximation only,50,4.101,14.36,3.57,Unknown,HOLD
+19,KDS-325++,S1,Legacy approximation only,100,2.058,7.2,7.14,Unknown,HOLD
+19,KDS-325++,S1,Legacy approximation only,150,1.374,4.81,10.71,Unknown,HOLD
+20,KDS-325++,T3,No matching current,20,10.142,Unknown,Unknown,Unknown,HOLD
+20,KDS-325++,T3,No matching current,50,4.101,Unknown,Unknown,Unknown,HOLD
+20,KDS-325++,T3,No matching current,100,2.058,Unknown,Unknown,Unknown,HOLD
+20,KDS-325++,T3,No matching current,150,1.374,Unknown,Unknown,Unknown,HOLD
+21,KDS 515+,T3,No matching current,20,10.142,Unknown,Unknown,Unknown,HOLD
+21,KDS 515+,T3,No matching current,50,4.101,Unknown,Unknown,Unknown,HOLD
+21,KDS 515+,T3,No matching current,100,2.058,Unknown,Unknown,Unknown,HOLD
+21,KDS 515+,T3,No matching current,150,1.374,Unknown,Unknown,Unknown,HOLD
+22,KDS 538+,T3,No matching current,20,10.142,Unknown,Unknown,Unknown,HOLD
+22,KDS 538+,T3,No matching current,50,4.101,Unknown,Unknown,Unknown,HOLD
+22,KDS 538+,T3,No matching current,100,2.058,Unknown,Unknown,Unknown,HOLD
+22,KDS 538+,T3,No matching current,150,1.374,Unknown,Unknown,Unknown,HOLD
+23,KDS 550++,T3,No matching current,20,10.142,Unknown,Unknown,Unknown,HOLD
+23,KDS 550++,T3,No matching current,50,4.101,Unknown,Unknown,Unknown,HOLD
+23,KDS 550++,T3,No matching current,100,2.058,Unknown,Unknown,Unknown,HOLD
+23,KDS 550++,T3,No matching current,150,1.374,Unknown,Unknown,Unknown,HOLD
+24,KDS 822++,T3,No matching current,20,10.142,Unknown,Unknown,Unknown,HOLD
+24,KDS 822++,T3,No matching current,50,4.101,Unknown,Unknown,Unknown,HOLD
+24,KDS 822++,T3,No matching current,100,2.058,Unknown,Unknown,Unknown,HOLD
+24,KDS 822++,T3,No matching current,150,1.374,Unknown,Unknown,Unknown,HOLD
+25,KDS 844++,T3,No matching current,20,10.142,Unknown,Unknown,Unknown,HOLD
+25,KDS 844++,T3,No matching current,50,4.101,Unknown,Unknown,Unknown,HOLD
+25,KDS 844++,T3,No matching current,100,2.058,Unknown,Unknown,Unknown,HOLD
+25,KDS 844++,T3,No matching current,150,1.374,Unknown,Unknown,Unknown,HOLD
+26,KOSi-216,S1,No matching current,20,10.142,Unknown,Unknown,Unknown,HOLD
+26,KOSi-216,S1,No matching current,50,4.101,Unknown,Unknown,Unknown,HOLD
+26,KOSi-216,S1,No matching current,100,2.058,Unknown,Unknown,Unknown,HOLD
+26,KOSi-216,S1,No matching current,150,1.374,Unknown,Unknown,Unknown,HOLD
+27,KOS 538+,T3,No matching current,20,10.142,Unknown,Unknown,Unknown,HOLD
+27,KOS 538+,T3,No matching current,50,4.101,Unknown,Unknown,Unknown,HOLD
+27,KOS 538+,T3,No matching current,100,2.058,Unknown,Unknown,Unknown,HOLD
+27,KOS 538+,T3,No matching current,150,1.374,Unknown,Unknown,Unknown,HOLD

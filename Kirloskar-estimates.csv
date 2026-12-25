@@ -1,0 +1,12 @@
+﻿ID,Model,Board,V,HP,Estimated FLA A at 80/80,4x test A,6x test A,8x test A,10x test A,Highest assumed A,First CT covering grid A,Trial pairs simulated,Lab comparison at 4x central,Evidence,Release
+17,KDS-112,S1,210,1,5.55,22.2,33.3,44.4,55.51,84.08,100,29,Overload input,Hypothetical only,HOLD
+18,KDS-225+,S1,230,2,10.14,40.54,60.82,81.09,101.36,153.54,200,41,Stall input,Hypothetical only,HOLD
+19,KDS-325++,S1,230,3,15.2,60.82,91.22,121.63,152.04,230.31,None,32,Stall input,Hypothetical only,HOLD
+20,KDS-325++,T3,415,3,4.86,19.46,29.19,38.92,48.65,73.69,None,22,Overload input,Hypothetical only,HOLD
+21,KDS 515+,T3,400,5,8.41,33.65,50.47,67.3,84.12,127.43,150,37,Overload input,Hypothetical only,HOLD
+22,KDS 538+,T3,400,5,8.41,33.65,50.47,67.3,84.12,127.43,150,37,Overload input,Hypothetical only,HOLD
+23,KDS 550++,T3,400,5,8.41,33.65,50.47,67.3,84.12,127.43,150,37,Overload input,Hypothetical only,HOLD
+24,KDS 822++,T3,400,7.5,12.62,50.47,75.71,100.95,126.18,191.14,None,36,Stall input,Hypothetical only,HOLD
+25,KDS 844++,T3,400,7.5,12.62,50.47,75.71,100.95,126.18,191.14,None,36,Stall input,Hypothetical only,HOLD
+26,KOSi-216,S1,210,2,11.1,44.4,66.61,88.81,111.01,168.16,200,41,Stall input,Hypothetical only,HOLD
+27,KOS 538+,T3,380,5,8.85,35.42,53.13,70.84,88.55,134.13,150,37,Overload input,Hypothetical only,HOLD

@@ -1,0 +1,8 @@
+﻿Scenario,Headers,Pins,40-pin strips,Unused pins,Strip subtotal INR before GST
+S1,13,39,1,1,4.9
+T3,13,39,1,1,4.9
+RX,5,17,1,23,4.9
+S1 + RX,18,56,2,24,9.8
+T3 + RX,18,56,2,24,9.8
+All three,31,95,3,25,14.7
+30 panels + RX,395,1187,30,13,147.0

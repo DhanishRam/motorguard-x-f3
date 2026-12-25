@@ -1,0 +1,87 @@
+S1 flash high-water bytes 16648 static RAM span 2600 stack space 5592
+Panel PASS - precise tank thresholds, idle hydraulic checks, observed prime and persistent high pressure
+Panel PASS - timeout, feedback, trip/reset, water cycle, stop, rate, modes, phase
+Sanitized S1 core
+PASS J28 mux channels, high, low, missing, ambiguous, stale, out of range
+PASS 5 converters/mux selections, calibration endpoints, under/over, stale, absence
+Sanitized S1 ports
+PASS all 192 newest-record bit faults inhibit recovery
+PASS v2 journal 4096 checkpoints, rollover, 32 page read faults and ambiguous history
+PASS journal, 26 interruption positions, rollover and corrupt newest slot
+PASS eight ADC channels, timeout, mux mismatch, stale, wrong station and malformed RTU
+Sanitized S1 test_transport
+PASS 50000 capped backoffs across wrap and registration reset
+PASS modem probes, SIM PIN lock, roaming, registration loss, signal unknown, malformed response, timeout and overflow
+Sanitized S1 test_modem
+PASS 30 phase checks, record corruption, invalid gains and both calibration endpoints, all inhibited
+PASS device controller, manual, remote, duration, flow integration and tail, tank rearm, loss, gaps, stop, feedback and profile inhibition
+Sanitized S1 test_controller
+PASS six gateway functions, zone A/B, stuck valves, stale frame, serial wrap and sand specificity
+PASS SDM import kWh, CRC, invalid station, signed/NaN, reset, zero water, stale, matched intervals and gap isolation
+Sanitized S1 test_meter
+PASS reset cannot cause tank restart
+PASS same-session replay after power loss
+PASS unqualified stop evidence
+PASS interlock loss is unknown
+PASS unqualified running evidence
+PASS lost current after prior run confirmation
+PASS missing evidence must not imply a known contact state
+PASS zero rest rejects request
+PASS out-of-range history count
+PASS 131072 mode, event and input combinations
+Sanitized S1 safety_matrix
+T3 flash high-water bytes 17356 static RAM span 2600 stack space 5592
+Panel PASS - precise tank thresholds, idle hydraulic checks, observed prime and persistent high pressure
+Panel PASS - timeout, feedback, trip/reset, water cycle, stop, rate, modes, phase
+Sanitized T3 core
+PASS J28 mux channels, high, low, missing, ambiguous, stale, out of range
+PASS 5 converters/mux selections, calibration endpoints, under/over, stale, absence
+Sanitized T3 ports
+PASS all 192 newest-record bit faults inhibit recovery
+PASS v2 journal 4096 checkpoints, rollover, 32 page read faults and ambiguous history
+PASS journal, 26 interruption positions, rollover and corrupt newest slot
+PASS eight ADC channels, timeout, mux mismatch, stale, wrong station and malformed RTU
+Sanitized T3 test_transport
+PASS 50000 capped backoffs across wrap and registration reset
+PASS modem probes, SIM PIN lock, roaming, registration loss, signal unknown, malformed response, timeout and overflow
+Sanitized T3 test_modem
+PASS 30 phase checks, record corruption, invalid gains and both calibration endpoints, all inhibited
+PASS device controller, manual, remote, duration, flow integration and tail, tank rearm, loss, gaps, stop, feedback and profile inhibition
+Sanitized T3 test_controller
+PASS six gateway functions, zone A/B, stuck valves, stale frame, serial wrap and sand specificity
+PASS SDM import kWh, CRC, invalid station, signed/NaN, reset, zero water, stale, matched intervals and gap isolation
+Sanitized T3 test_meter
+PASS reset cannot cause tank restart
+PASS same-session replay after power loss
+PASS unqualified stop evidence
+PASS interlock loss is unknown
+PASS unqualified running evidence
+PASS lost current after prior run confirmation
+PASS missing evidence must not imply a known contact state
+PASS zero rest rejects request
+PASS out-of-range history count
+PASS 131072 mode, event and input combinations
+Sanitized T3 safety_matrix
+RX flash high-water bytes 7760 static RAM span 2300 stack space 5892
+4 nodes: 112 slot bytes, 1.944 ms per 10000 host sweeps, last alert 4
+10 nodes: 280 slot bytes, 6.437 ms per 10000 host sweeps, last alert 10
+30 nodes: 840 slot bytes, 33.672 ms per 10000 host sweeps, last alert 30
+64 nodes: 1792 slot bytes, 127.187 ms per 10000 host sweeps, last alert 64
+RX PASS - selection, alarm wake, mute, confirmation, stop priority
+Sanitized RX core
+PASS UPS identity, signed current, invalid status, Nextion events and output framing
+Sanitized RX ports
+PASS all 192 newest-record bit faults inhibit recovery
+PASS v2 journal 4096 checkpoints, rollover, 32 page read faults and ambiguous history
+PASS journal, 26 interruption positions, rollover and corrupt newest slot
+Sanitized RX test_transport
+PASS RX quiet refresh, invalidation, priority, loss and backoff across wrap
+PASS 50000 capped backoffs across wrap and registration reset
+PASS modem probes, SIM PIN lock, roaming, registration loss, signal unknown, malformed response, timeout and overflow
+Sanitized RX test_modem
+PASS RX serial screens, stale data, alarm, range, malformed touch, epoch and duplicate release
+Sanitized RX display
+PASS physical start + touchscreen confirmation, timeout, duplicate release and simultaneous STOP
+Sanitized RX interaction
+PASS RX 101 SOC levels, stale, bad gauge, recovery threshold, held switch, alarm override and timer rollover
+Sanitized RX test_reserve

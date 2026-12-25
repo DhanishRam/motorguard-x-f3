@@ -1,0 +1,23 @@
+﻿Board,Signal,Terminal,MCU,Bias,Check,Hardware
+S1,RUN_REQ,J11.1,27,R23 10k to GND,Inactive low. External load must not drive the gate.,HOLD
+S1,WD_PULSE,J11.2,17,R24 1k to GND,Static low. External supervisor must detect missed transitions.,HOLD
+S1,AUX_FB,J11.3,28,R25 10k to GND,Open can resemble stopped. Compare phase currents and detect missing feedback.,HOLD
+S1,FAULT_IN,J11.4,23,R26 10k to V33,Assumes high means fault. Verify open circuit and short to return independently.,HOLD
+S1,MODE_AUTO,J12.1,29,R27 10k to GND,Auto not selected,HOLD
+S1,START_N,J12.2,30,R28 10k to V33,Start released,HOLD
+S1,STOP_OK,J12.3,31,R29 10k to GND,Stop condition. Verify broken wire behavior independently.,HOLD
+S1,RESET_N,J12.4,2,R30 10k to V33,Reset released,HOLD
+S1,PERMIT,Q4.1,26,R45 10k to GND,Inactive low. Check safe default at reset and brownout.,HOLD
+S1,RUN signal,J26,27,"Q3, R43, U7","Isolated signal to supervisor only. Verify LED drive, contact leakage and external load.",HOLD
+S1,PERMIT signal,J27,26,"Q4, R44, U8","Isolated signal to supervisor only. Verify LED drive, contact leakage and external load.",HOLD
+T3,RUN_REQ,J11.1,27,R23 10k to GND,Inactive low. External load must not drive the gate.,HOLD
+T3,WD_PULSE,J11.2,17,R24 1k to GND,Static low. External supervisor must detect missed transitions.,HOLD
+T3,AUX_FB,J11.3,28,R25 10k to GND,Open can resemble stopped. Compare phase currents and detect missing feedback.,HOLD
+T3,FAULT_IN,J11.4,23,R26 10k to V33,Assumes high means fault. Verify open circuit and short to return independently.,HOLD
+T3,MODE_AUTO,J12.1,29,R27 10k to GND,Auto not selected,HOLD
+T3,START_N,J12.2,30,R28 10k to V33,Start released,HOLD
+T3,STOP_OK,J12.3,31,R29 10k to GND,Stop condition. Verify broken wire behavior independently.,HOLD
+T3,RESET_N,J12.4,2,R30 10k to V33,Reset released,HOLD
+T3,PERMIT,Q4.1,26,R45 10k to GND,Inactive low. Check safe default at reset and brownout.,HOLD
+T3,RUN signal,J26,27,"Q3, R43, U7","Isolated signal to supervisor only. Verify LED drive, contact leakage and external load.",HOLD
+T3,PERMIT signal,J27,26,"Q4, R44, U8","Isolated signal to supervisor only. Verify LED drive, contact leakage and external load.",HOLD

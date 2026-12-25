@@ -1,0 +1,9 @@
+MGX repeated CELL5 diagnostic
+V1 s 0 5
+R1 s a 0.06
+L1 a load 0.6u
+R2 load cap 0.04
+C1 cap 0 470u
+I1 load 0 PULSE(0.1 2.1 20u 1u 1u 1m 2m)
+.tran 0.2u 6m 0 0.2u
+.end

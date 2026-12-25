@@ -1,0 +1,296 @@
+Board,Ref,Value,Pattern,Routing,Lands,Paste,Design_deg,Datum_delta_mm,Cost_basis,Budget_line,Additional_candidate,Inspection,Disposition
+S1,U1,STM32G030K8T6,X_LQFP32_7_P08,SMT,32,32,0,0.0,Listed,STM32G030K8T6,,Pin one and package overlay,HOLD
+S1,C1,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,C2,4u7,X_C0805,SMT,2,2,270,0.0,Allowance,4u7 0805,,"Value, tolerance and package",HOLD
+S1,C3,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,J1,5V AUX,X_PAD2P254,Interface,2,0,0,0.0,Allowance,5V AUX,,Mating side and stress relief,HOLD
+S1,D1,SS14,X_SMA,SMT,2,2,180,0.0,Proxy incl GST,SS14,,Polarity and orientation,HOLD
+S1,C4,2u2,X_C0805,SMT,2,2,270,0.0,Allowance,2u2 0805,,"Value, tolerance and package",HOLD
+S1,U2,TLV75533P,X_SOT23_5,SMT,5,5,0,0.0,"F2 listing, reprice",TLV75533PDBVR,,Pin one and package overlay,HOLD
+S1,C5,4u7,X_C0805,SMT,2,2,270,0.0,Allowance,4u7 0805,,"Value, tolerance and package",HOLD
+S1,C6,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,U3,ISO1410DW,ISO_SO16_DW,SMT,16,16,0,0.0,"F2 listing, reprice",ISO1410DWR,,Pin one and package overlay,HOLD
+S1,C7,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,C29,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,R1,10k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,J2,ISO LINK,X_HDR4P254,Interface,4,0,90,0.0,Proxy per pin plus GST,ISO LINK,,Mating side and stress relief,HOLD
+S1,D2,SM712,X_SOT23_3,SMT,3,3,90,0.0,"F2 listing, reprice",SM712-02HTG,,Polarity and orientation,HOLD
+S1,R2,120R,X_R1206,SMT,2,2,90,0.0,Allowance,120R 1206,,"Value, tolerance and package",HOLD
+S1,J3,SWD,X_PAD5P254,Interface,5,0,0,0.0,Allowance,SWD,,Mating side and stress relief,HOLD
+S1,J4,V1 SEC,X_PAD2P254,Interface,2,0,270,0.0,Allowance,V1 SEC,,Mating side and stress relief,HOLD
+S1,R10,10k 0.1%,X_R0805,SMT,2,2,0,0.0,Allowance,10k 0.1% 0805,,"Value, tolerance and package",HOLD
+S1,R11,1k 0.1%,X_R0805,SMT,2,2,180,0.0,Allowance,1k 0.1% 0805,,"Value, tolerance and package",HOLD
+S1,C10,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,J5,I1 SEC,X_PAD2P254,Interface,2,0,270,0.0,Allowance,I1 SEC,,Mating side and stress relief,HOLD
+S1,R12,1k8 0.1%,X_R0805,SMT,2,2,0,0.0,Allowance,1k8 0.1% 0805,,"Value, tolerance and package",HOLD
+S1,C11,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,R13,1k8 0.1%,X_R0805,SMT,2,2,0,0.0,Allowance,1k8 0.1% 0805,,"Value, tolerance and package",HOLD
+S1,U4,TLV9001,X_SOT23_5,SMT,5,5,0,0.0,"F2 listing, reprice",TLV9001IDBVR,,Pin one and package overlay,HOLD
+S1,C8,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,R3,10k 1%,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 1% 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,R4,10k 1%,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 1% 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,C9,1u,X_C0805,SMT,2,2,270,0.0,Proxy plus GST,1u 0805,,"Value, tolerance and package",HOLD
+S1,R5,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,R6,10k 1%,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 1% 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,RT1,10k B3435,X_R0805,SMT,2,2,0,0.0,Allowance,10k B3435 0805,,"Value, tolerance and package",HOLD
+S1,C16,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,R7,1k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+S1,D3,RUN GN,X_LED0805,SMT,2,2,0,0.0,Allowance,RUN GN,,Polarity and orientation,HOLD
+S1,TP1,V33,X_TEST_13,Test pad,1,0,0,0.0,DNI,Bare pad - DNI,,No component,DNI
+S1,TP2,GND,X_TEST_13,Test pad,1,0,0,0.0,DNI,Bare pad - DNI,,No component,DNI
+S1,TP3,VMID,X_TEST_13,Test pad,1,0,0,0.0,DNI,Bare pad - DNI,,No component,DNI
+S1,J10,LTE UART,X_HDR4P254,Interface,4,0,0,0.0,Proxy per pin plus GST,LTE UART,,Mating side and stress relief,HOLD
+S1,J11,SAFETY IO,X_HDR5P254,Interface,5,0,0,0.0,Proxy per pin plus GST,SAFETY IO,,Mating side and stress relief,HOLD
+S1,J12,PANEL,X_HDR5P254,Interface,5,0,0,0.0,Proxy per pin plus GST,PANEL,,Mating side and stress relief,HOLD
+S1,R22,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,R23,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,R24,1k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+S1,R25,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,R26,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,R27,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,R28,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,R29,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,R30,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,MD1,SIM7600G-H,WS_4G_2X13,Through hole,26,0,0,-3.84,"F2 listing, reprice",Waveshare SIM7600G-H 4G Module SMA,,Body and header datum differ,HOLD
+S1,J20,LTE 5V,X_HDR2P254,Interface,2,0,270,0.0,Proxy per pin plus GST,LTE 5V,,Mating side and stress relief,HOLD
+S1,C20,22u,X_C0805,SMT,2,2,270,0.0,Allowance,22u 0805,,"Value, tolerance and package",HOLD
+S1,C21,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,Q2,2N7002,X_SOT23_3,SMT,3,3,0,0.0,"F2 listing, reprice",2N7002,,Polarity and orientation,HOLD
+S1,J21,TEMP LOOP,X_HDR2P254,Interface,2,0,0,0.0,Proxy per pin plus GST,TEMP LOOP,,Mating side and stress relief,HOLD
+S1,R31,100R 0.1%,X_R1206,SMT,2,2,0,0.0,Allowance,100R 0.1% 1206,,"Value, tolerance and package",HOLD
+S1,R36,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+S1,C22,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,J22,DEPTH LOOP,X_HDR2P254,Interface,2,0,0,0.0,Proxy per pin plus GST,DEPTH LOOP,,Mating side and stress relief,HOLD
+S1,R32,100R 0.1%,X_R1206,SMT,2,2,0,0.0,Allowance,100R 0.1% 1206,,"Value, tolerance and package",HOLD
+S1,R37,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+S1,C23,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,J23,TANK LOOP,X_HDR2P254,Interface,2,0,0,0.0,Proxy per pin plus GST,TANK LOOP,,Mating side and stress relief,HOLD
+S1,R33,100R 0.1%,X_R1206,SMT,2,2,0,0.0,Allowance,100R 0.1% 1206,,"Value, tolerance and package",HOLD
+S1,R38,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+S1,C24,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,J24,FLOW LOOP,X_HDR2P254,Interface,2,0,0,0.0,Proxy per pin plus GST,FLOW LOOP,,Mating side and stress relief,HOLD
+S1,R34,100R 0.1%,X_R1206,SMT,2,2,0,0.0,Allowance,100R 0.1% 1206,,"Value, tolerance and package",HOLD
+S1,R39,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+S1,C25,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,J25,PRESS LOOP,X_HDR2P254,Interface,2,0,0,0.0,Proxy per pin plus GST,PRESS LOOP,,Mating side and stress relief,HOLD
+S1,R35,100R 0.1%,X_R1206,SMT,2,2,0,0.0,Allowance,100R 0.1% 1206,,"Value, tolerance and package",HOLD
+S1,R40,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+S1,C26,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,U5,ADS1115,VSSOP10_DGS,SMT,10,10,0,0.0,"F2 listing, reprice",ADS1115IDGSR,,Pin one and package overlay,HOLD
+S1,C27,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,U6,ADS1115,VSSOP10_DGS,SMT,10,10,0,0.0,"F2 listing, reprice",ADS1115IDGSR,,Pin one and package overlay,HOLD
+S1,C28,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,R41,2k7,X_R0805,SMT,2,2,0,0.0,Allowance 2k7 1% part identified,RC0805FR-102K7L,,"Value, tolerance and package",HOLD
+S1,R42,2k7,X_R0805,SMT,2,2,0,0.0,Allowance 2k7 1% part identified,RC0805FR-102K7L,,"Value, tolerance and package",HOLD
+S1,Q3,2N7002,X_SOT23_3,SMT,3,3,0,0.0,"F2 listing, reprice",2N7002,,Polarity and orientation,HOLD
+S1,R43,330R,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,330R 0805,ERJ6ENF3300V,"Value, tolerance and package",HOLD
+S1,U7,TLP222A,DIP4_762,Through hole,4,0,0,0.0,Allowance,TLP222A,,Pin one and package overlay,HOLD
+S1,J26,RUN IO,X_HDR2P254,Interface,2,0,90,0.0,Proxy per pin plus GST,RUN IO,,Mating side and stress relief,HOLD
+S1,Q4,2N7002,X_SOT23_3,SMT,3,3,0,0.0,"F2 listing, reprice",2N7002,,Polarity and orientation,HOLD
+S1,R44,330R,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,330R 0805,ERJ6ENF3300V,"Value, tolerance and package",HOLD
+S1,U8,TLP222A,DIP4_762,Through hole,4,0,0,0.0,Allowance,TLP222A,,Pin one and package overlay,HOLD
+S1,J27,PERMIT IO,X_HDR2P254,Interface,2,0,90,0.0,Proxy per pin plus GST,PERMIT IO,,Mating side and stress relief,HOLD
+S1,R45,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,U9,24LC256-I/SN,X_SOIC8_150,SMT,8,8,0,0.0,"F2 listing, reprice",24LC256-I/SN,,Pin one and package overlay,HOLD
+S1,C30,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,U10,TPS3828-33,X_SOT23_5,SMT,5,5,0,0.0,"F2 listing, reprice",TPS3828-33DBVR,,Pin one and package overlay,HOLD
+S1,C31,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,R46,10k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,J28,PWR STATUS,X_HDR5P254,Interface,5,0,0,0.0,Proxy per pin plus GST,PWR STATUS,,Mating side and stress relief,HOLD
+S1,R50,1k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+S1,R54,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,C34,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,R51,1k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+S1,R55,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,C35,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,R52,1k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+S1,R56,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,C36,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+S1,R53,1k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+S1,R57,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+S1,C37,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,U1,STM32G030K8T6,X_LQFP32_7_P08,SMT,32,32,0,0.0,Listed,STM32G030K8T6,,Pin one and package overlay,HOLD
+T3,C1,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,C2,4u7,X_C0805,SMT,2,2,270,0.0,Allowance,4u7 0805,,"Value, tolerance and package",HOLD
+T3,C3,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,J1,5V AUX,X_PAD2P254,Interface,2,0,0,0.0,Allowance,5V AUX,,Mating side and stress relief,HOLD
+T3,D1,SS14,X_SMA,SMT,2,2,180,0.0,Proxy incl GST,SS14,,Polarity and orientation,HOLD
+T3,C4,2u2,X_C0805,SMT,2,2,270,0.0,Allowance,2u2 0805,,"Value, tolerance and package",HOLD
+T3,U2,TLV75533P,X_SOT23_5,SMT,5,5,0,0.0,"F2 listing, reprice",TLV75533PDBVR,,Pin one and package overlay,HOLD
+T3,C5,4u7,X_C0805,SMT,2,2,270,0.0,Allowance,4u7 0805,,"Value, tolerance and package",HOLD
+T3,C6,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,U3,ISO1410DW,ISO_SO16_DW,SMT,16,16,0,0.0,"F2 listing, reprice",ISO1410DWR,,Pin one and package overlay,HOLD
+T3,C7,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,C29,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,R1,10k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,J2,ISO LINK,X_HDR4P254,Interface,4,0,90,0.0,Proxy per pin plus GST,ISO LINK,,Mating side and stress relief,HOLD
+T3,D2,SM712,X_SOT23_3,SMT,3,3,90,0.0,"F2 listing, reprice",SM712-02HTG,,Polarity and orientation,HOLD
+T3,R2,120R,X_R1206,SMT,2,2,90,0.0,Allowance,120R 1206,,"Value, tolerance and package",HOLD
+T3,J3,SWD,X_PAD5P254,Interface,5,0,0,0.0,Allowance,SWD,,Mating side and stress relief,HOLD
+T3,J4,V1 SEC,X_PAD2P254,Interface,2,0,270,0.0,Allowance,V1 SEC,,Mating side and stress relief,HOLD
+T3,R10,10k 0.1%,X_R0805,SMT,2,2,0,0.0,Allowance,10k 0.1% 0805,,"Value, tolerance and package",HOLD
+T3,R11,1k 0.1%,X_R0805,SMT,2,2,180,0.0,Allowance,1k 0.1% 0805,,"Value, tolerance and package",HOLD
+T3,C10,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,J5,I1 SEC,X_PAD2P254,Interface,2,0,270,0.0,Allowance,I1 SEC,,Mating side and stress relief,HOLD
+T3,R12,1k8 0.1%,X_R0805,SMT,2,2,0,0.0,Allowance,1k8 0.1% 0805,,"Value, tolerance and package",HOLD
+T3,C11,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,R13,1k8 0.1%,X_R0805,SMT,2,2,0,0.0,Allowance,1k8 0.1% 0805,,"Value, tolerance and package",HOLD
+T3,J6,V2 SEC,X_PAD2P254,Interface,2,0,270,0.0,Allowance,V2 SEC,,Mating side and stress relief,HOLD
+T3,R14,10k 0.1%,X_R0805,SMT,2,2,0,0.0,Allowance,10k 0.1% 0805,,"Value, tolerance and package",HOLD
+T3,R15,1k 0.1%,X_R0805,SMT,2,2,180,0.0,Allowance,1k 0.1% 0805,,"Value, tolerance and package",HOLD
+T3,C12,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,J7,I2 SEC,X_PAD2P254,Interface,2,0,270,0.0,Allowance,I2 SEC,,Mating side and stress relief,HOLD
+T3,R16,1k8 0.1%,X_R0805,SMT,2,2,0,0.0,Allowance,1k8 0.1% 0805,,"Value, tolerance and package",HOLD
+T3,C13,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,R17,1k8 0.1%,X_R0805,SMT,2,2,0,0.0,Allowance,1k8 0.1% 0805,,"Value, tolerance and package",HOLD
+T3,J8,V3 SEC,X_PAD2P254,Interface,2,0,270,0.0,Allowance,V3 SEC,,Mating side and stress relief,HOLD
+T3,R18,10k 0.1%,X_R0805,SMT,2,2,0,0.0,Allowance,10k 0.1% 0805,,"Value, tolerance and package",HOLD
+T3,R19,1k 0.1%,X_R0805,SMT,2,2,180,0.0,Allowance,1k 0.1% 0805,,"Value, tolerance and package",HOLD
+T3,C14,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,J9,I3 SEC,X_PAD2P254,Interface,2,0,270,0.0,Allowance,I3 SEC,,Mating side and stress relief,HOLD
+T3,R20,1k8 0.1%,X_R0805,SMT,2,2,0,0.0,Allowance,1k8 0.1% 0805,,"Value, tolerance and package",HOLD
+T3,C15,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,R21,1k8 0.1%,X_R0805,SMT,2,2,0,0.0,Allowance,1k8 0.1% 0805,,"Value, tolerance and package",HOLD
+T3,U4,TLV9001,X_SOT23_5,SMT,5,5,0,0.0,"F2 listing, reprice",TLV9001IDBVR,,Pin one and package overlay,HOLD
+T3,C8,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,R3,10k 1%,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 1% 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,R4,10k 1%,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 1% 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,C9,1u,X_C0805,SMT,2,2,270,0.0,Proxy plus GST,1u 0805,,"Value, tolerance and package",HOLD
+T3,R5,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,R6,10k 1%,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 1% 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,RT1,10k B3435,X_R0805,SMT,2,2,0,0.0,Allowance,10k B3435 0805,,"Value, tolerance and package",HOLD
+T3,C16,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,R7,1k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+T3,D3,RUN GN,X_LED0805,SMT,2,2,0,0.0,Allowance,RUN GN,,Polarity and orientation,HOLD
+T3,TP1,V33,X_TEST_13,Test pad,1,0,0,0.0,DNI,Bare pad - DNI,,No component,DNI
+T3,TP2,GND,X_TEST_13,Test pad,1,0,0,0.0,DNI,Bare pad - DNI,,No component,DNI
+T3,TP3,VMID,X_TEST_13,Test pad,1,0,0,0.0,DNI,Bare pad - DNI,,No component,DNI
+T3,J10,LTE UART,X_HDR4P254,Interface,4,0,0,0.0,Proxy per pin plus GST,LTE UART,,Mating side and stress relief,HOLD
+T3,J11,SAFETY IO,X_HDR5P254,Interface,5,0,0,0.0,Proxy per pin plus GST,SAFETY IO,,Mating side and stress relief,HOLD
+T3,J12,PANEL,X_HDR5P254,Interface,5,0,0,0.0,Proxy per pin plus GST,PANEL,,Mating side and stress relief,HOLD
+T3,R22,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,R23,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,R24,1k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+T3,R25,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,R26,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,R27,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,R28,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,R29,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,R30,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,MD1,SIM7600G-H,WS_4G_2X13,Through hole,26,0,0,-3.84,"F2 listing, reprice",Waveshare SIM7600G-H 4G Module SMA,,Body and header datum differ,HOLD
+T3,J20,LTE 5V,X_HDR2P254,Interface,2,0,270,0.0,Proxy per pin plus GST,LTE 5V,,Mating side and stress relief,HOLD
+T3,C20,22u,X_C0805,SMT,2,2,270,0.0,Allowance,22u 0805,,"Value, tolerance and package",HOLD
+T3,C21,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,Q2,2N7002,X_SOT23_3,SMT,3,3,0,0.0,"F2 listing, reprice",2N7002,,Polarity and orientation,HOLD
+T3,J21,TEMP LOOP,X_HDR2P254,Interface,2,0,0,0.0,Proxy per pin plus GST,TEMP LOOP,,Mating side and stress relief,HOLD
+T3,R31,100R 0.1%,X_R1206,SMT,2,2,0,0.0,Allowance,100R 0.1% 1206,,"Value, tolerance and package",HOLD
+T3,R36,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+T3,C22,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,J22,DEPTH LOOP,X_HDR2P254,Interface,2,0,0,0.0,Proxy per pin plus GST,DEPTH LOOP,,Mating side and stress relief,HOLD
+T3,R32,100R 0.1%,X_R1206,SMT,2,2,0,0.0,Allowance,100R 0.1% 1206,,"Value, tolerance and package",HOLD
+T3,R37,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+T3,C23,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,J23,TANK LOOP,X_HDR2P254,Interface,2,0,0,0.0,Proxy per pin plus GST,TANK LOOP,,Mating side and stress relief,HOLD
+T3,R33,100R 0.1%,X_R1206,SMT,2,2,0,0.0,Allowance,100R 0.1% 1206,,"Value, tolerance and package",HOLD
+T3,R38,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+T3,C24,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,J24,FLOW LOOP,X_HDR2P254,Interface,2,0,0,0.0,Proxy per pin plus GST,FLOW LOOP,,Mating side and stress relief,HOLD
+T3,R34,100R 0.1%,X_R1206,SMT,2,2,0,0.0,Allowance,100R 0.1% 1206,,"Value, tolerance and package",HOLD
+T3,R39,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+T3,C25,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,J25,PRESS LOOP,X_HDR2P254,Interface,2,0,0,0.0,Proxy per pin plus GST,PRESS LOOP,,Mating side and stress relief,HOLD
+T3,R35,100R 0.1%,X_R1206,SMT,2,2,0,0.0,Allowance,100R 0.1% 1206,,"Value, tolerance and package",HOLD
+T3,R40,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+T3,C26,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,U5,ADS1115,VSSOP10_DGS,SMT,10,10,0,0.0,"F2 listing, reprice",ADS1115IDGSR,,Pin one and package overlay,HOLD
+T3,C27,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,U6,ADS1115,VSSOP10_DGS,SMT,10,10,0,0.0,"F2 listing, reprice",ADS1115IDGSR,,Pin one and package overlay,HOLD
+T3,C28,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,R41,2k7,X_R0805,SMT,2,2,0,0.0,Allowance 2k7 1% part identified,RC0805FR-102K7L,,"Value, tolerance and package",HOLD
+T3,R42,2k7,X_R0805,SMT,2,2,0,0.0,Allowance 2k7 1% part identified,RC0805FR-102K7L,,"Value, tolerance and package",HOLD
+T3,Q3,2N7002,X_SOT23_3,SMT,3,3,0,0.0,"F2 listing, reprice",2N7002,,Polarity and orientation,HOLD
+T3,R43,330R,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,330R 0805,ERJ6ENF3300V,"Value, tolerance and package",HOLD
+T3,U7,TLP222A,DIP4_762,Through hole,4,0,0,0.0,Allowance,TLP222A,,Pin one and package overlay,HOLD
+T3,J26,RUN IO,X_HDR2P254,Interface,2,0,90,0.0,Proxy per pin plus GST,RUN IO,,Mating side and stress relief,HOLD
+T3,Q4,2N7002,X_SOT23_3,SMT,3,3,0,0.0,"F2 listing, reprice",2N7002,,Polarity and orientation,HOLD
+T3,R44,330R,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,330R 0805,ERJ6ENF3300V,"Value, tolerance and package",HOLD
+T3,U8,TLP222A,DIP4_762,Through hole,4,0,0,0.0,Allowance,TLP222A,,Pin one and package overlay,HOLD
+T3,J27,PERMIT IO,X_HDR2P254,Interface,2,0,90,0.0,Proxy per pin plus GST,PERMIT IO,,Mating side and stress relief,HOLD
+T3,R45,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,U9,24LC256-I/SN,X_SOIC8_150,SMT,8,8,0,0.0,"F2 listing, reprice",24LC256-I/SN,,Pin one and package overlay,HOLD
+T3,C30,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,U10,TPS3828-33,X_SOT23_5,SMT,5,5,0,0.0,"F2 listing, reprice",TPS3828-33DBVR,,Pin one and package overlay,HOLD
+T3,C31,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,R46,10k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,J28,PWR STATUS,X_HDR5P254,Interface,5,0,0,0.0,Proxy per pin plus GST,PWR STATUS,,Mating side and stress relief,HOLD
+T3,R50,1k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+T3,R54,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,C34,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,R51,1k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+T3,R55,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,C35,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,R52,1k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+T3,R56,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,C36,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+T3,R53,1k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+T3,R57,10k,X_R0805,SMT,2,2,90,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+T3,C37,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,U1,STM32G030K8T6,X_LQFP32_7_P08,SMT,32,32,0,0.0,Listed,STM32G030K8T6,,Pin one and package overlay,HOLD
+RX,C1,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,C2,4u7,X_C0805,SMT,2,2,270,0.0,Allowance,4u7 0805,,"Value, tolerance and package",HOLD
+RX,C3,100n,X_C0805,SMT,2,2,180,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,J1,5V AUX,X_PAD2P254,Interface,2,0,0,0.0,Allowance,5V AUX,,Mating side and stress relief,HOLD
+RX,D1,SS14,X_SMA,SMT,2,2,180,0.0,Proxy incl GST,SS14,,Polarity and orientation,HOLD
+RX,C4,2u2,X_C0805,SMT,2,2,270,0.0,Allowance,2u2 0805,,"Value, tolerance and package",HOLD
+RX,U2,TLV75533P,X_SOT23_5,SMT,5,5,0,0.0,"F2 listing, reprice",TLV75533PDBVR,,Pin one and package overlay,HOLD
+RX,C5,4u7,X_C0805,SMT,2,2,270,0.0,Allowance,4u7 0805,,"Value, tolerance and package",HOLD
+RX,C6,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,J3,SWD,X_PAD5P254,Interface,5,0,0,0.0,Allowance,SWD,,Mating side and stress relief,HOLD
+RX,DS1,NX4832T035,X_HDR4P254,Interface,4,0,0,0.0,"F2 listing, reprice",NX4832T035,,Mating side and stress relief,HOLD
+RX,C8,10u,X_C0805,SMT,2,2,90,0.0,Allowance,10u 0805,,"Value, tolerance and package",HOLD
+RX,C9,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,R3,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+RX,R4,100R,X_R0805,SMT,2,2,0,0.0,Allowance,100R 0805,,"Value, tolerance and package",HOLD
+RX,SW1,START,X_KEY65,Through hole,2,0,0,0.0,Allowance,6x6 momentary NO 2-lead pitch 6.5 verify,,"Value, tolerance and package",HOLD
+RX,R10,10k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+RX,C10,100n,X_C0805,SMT,2,2,0,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,SW2,STOP,X_KEY65,Through hole,2,0,0,0.0,Allowance,6x6 momentary NO 2-lead pitch 6.5 verify,,"Value, tolerance and package",HOLD
+RX,R11,10k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+RX,C11,100n,X_C0805,SMT,2,2,0,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,SW3,MUTE,X_KEY65,Through hole,2,0,0,0.0,Allowance,6x6 momentary NO 2-lead pitch 6.5 verify,,"Value, tolerance and package",HOLD
+RX,R12,10k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+RX,C12,100n,X_C0805,SMT,2,2,0,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,J4,LTE UART,X_HDR3P254,Interface,3,0,0,0.0,Proxy per pin plus GST,LTE UART,,Mating side and stress relief,HOLD
+RX,J5,UPS E,X_HDR4P254,Interface,4,0,0,0.0,Proxy per pin plus GST,UPS E,,Mating side and stress relief,HOLD
+RX,R5,2k7,X_R0805,SMT,2,2,0,0.0,Allowance 2k7 1% part identified,RC0805FR-102K7L,,"Value, tolerance and package",HOLD
+RX,R6,2k7,X_R0805,SMT,2,2,0,0.0,Allowance 2k7 1% part identified,RC0805FR-102K7L,,"Value, tolerance and package",HOLD
+RX,J6,POWER IO,X_HDR4P254,Interface,4,0,0,0.0,Proxy per pin plus GST,POWER IO,,Mating side and stress relief,HOLD
+RX,R7,10k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+RX,R8,10k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+RX,R9,10k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+RX,Q1,2N7002,X_SOT23_3,SMT,3,3,0,0.0,"F2 listing, reprice",2N7002,,Polarity and orientation,HOLD
+RX,BZ1,5V PIEZO,X_BZ12_P76,Through hole,2,0,0,0.0,Allowance,"Active piezo 5V 12 mm 7.6 mm pitch, verify current",,Polarity and orientation,HOLD
+RX,C13,4u7,X_C0805,SMT,2,2,90,0.0,Allowance,4u7 0805,,"Value, tolerance and package",HOLD
+RX,D3,RUN GN,X_LED0805,SMT,2,2,0,0.0,Allowance,RUN GN,,Polarity and orientation,HOLD
+RX,R13,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+RX,D4,FAULT RD,X_LED0805,SMT,2,2,0,0.0,Allowance,FAULT RD,,Polarity and orientation,HOLD
+RX,R14,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+RX,TP1,GND,X_TEST_13,Test pad,1,0,0,0.0,DNI,Bare pad - DNI,,No component,DNI
+RX,TP2,V33,X_TEST_13,Test pad,1,0,0,0.0,DNI,Bare pad - DNI,,No component,DNI
+RX,TP3,V5,X_TEST_13,Test pad,1,0,0,0.0,DNI,Bare pad - DNI,,No component,DNI
+RX,MD1,SIM7600G-H,WS_4G_2X13,Through hole,26,0,0,-3.84,"F2 listing, reprice",Waveshare SIM7600G-H 4G Module SMA,,Body and header datum differ,HOLD
+RX,J20,LTE 5V,X_HDR2P254,Interface,2,0,270,0.0,Proxy per pin plus GST,LTE 5V,,Mating side and stress relief,HOLD
+RX,C20,22u,X_C0805,SMT,2,2,270,0.0,Allowance,22u 0805,,"Value, tolerance and package",HOLD
+RX,C21,100n,X_C0805,SMT,2,2,270,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,Q2,2N7002,X_SOT23_3,SMT,3,3,0,0.0,"F2 listing, reprice",2N7002,,Polarity and orientation,HOLD
+RX,U9,24LC256-I/SN,X_SOIC8_150,SMT,8,8,0,0.0,"F2 listing, reprice",24LC256-I/SN,,Pin one and package overlay,HOLD
+RX,C30,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,U10,TPS3828-33,X_SOT23_5,SMT,5,5,0,0.0,"F2 listing, reprice",TPS3828-33DBVR,,Pin one and package overlay,HOLD
+RX,C31,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,R46,10k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,10k 0805,ERJ6ENF1002V,"Value, tolerance and package",HOLD
+RX,R47,1k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,1k 0805,ERJ6ENF1001V,"Value, tolerance and package",HOLD
+RX,U11,LVC1G17,X_SOT23_5,SMT,5,5,0,0.0,"F2 listing, reprice",SN74LVC1G17DBVR,,Pin one and package overlay,HOLD
+RX,C32,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,U12,AHCT1G125,X_SOT23_5,SMT,5,5,0,0.0,"F2 listing, reprice",SN74AHCT1G125DBVR,,Pin one and package overlay,HOLD
+RX,C33,100n,X_C0805,SMT,2,2,90,0.0,Proxy MRP incl tax,100n 0805,C2012X7R1H104K125AE,"Value, tolerance and package",HOLD
+RX,R48,47k,X_R0805,SMT,2,2,0,0.0,Proxy plus GST,47k 0805,,"Value, tolerance and package",HOLD

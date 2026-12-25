@@ -1,0 +1,10 @@
+Role,Part_or_requirement,Screen,Open,Disposition,Reference
+Portable external candidate,Bioenno BLF-1209A,12 V 9 Ah arithmetic 108 Wh,Net available energy duty thermal and transport,HOLD,https://www.bioennopower.com/products/12v-9ah-lifepo4-battery-pvc
+Stationary external candidate,Bioenno BLF-1230AS,12 V 30 Ah arithmetic 360 Wh,Pack enclosure cutoff behavior maintenance and transport,HOLD,https://www.bioennopower.com/products/12v-30ah-lfp-battery-pvc-blf-1230as
+Priority DC source selection,TI TPS2121,Two inputs reverse current blocking,Voltage window fault energy inrush deadtime and thermal derating,HOLD,https://www.ti.com/product/TPS2121
+Conversion candidate,TI TPSM63606,Step-down 6 A product class,Efficiency map combined tolerance start-up ripple and stability,HOLD,https://www.ti.com/product/TPSM63606
+Conversion comparison,Pololu D24V50F5,4 percent voltage accuracy inadequate in 470 uF branch grid,Only screen for this design,EXCLUDE,https://www.pololu.com/product/2851
+Upstream protection,Independent protected DC inputs,Source-limited and reverse protected,Interrupt rating location connector insulation and surge coordination,HOLD,engineering/Design-review.md
+Downstream protection,Separate current-limited 5 V branches,Short on modem branch must leave UI and alarm active,Load steps branch priority backfeed and fault isolation,HOLD,engineering/Design-review.md
+Supervisor,Independent bus and rail monitoring,Reject unconfirmed transfer and stale SOC,Thresholds hysteresis reset and response latency,HOLD,engineering/Design-review.md
+Recharge,Pack-specific manufacturer-approved subsystem only,No shared or improvised charger,Independent thermal and charge qualification plus source interlock,HOLD,engineering/Design-review.md

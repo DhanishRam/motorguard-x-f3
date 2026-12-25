@@ -1,0 +1,15 @@
+{
+  "misses": [],
+  "n": 7424,
+  "clip": 1040,
+  "forward": 640,
+  "reverse": 640,
+  "loss": 640,
+  "peak": {
+    "Voltage_error_pct": 0.0123,
+    "Prior_quarter_pct": 8.7722,
+    "Quarter_pct": 1.6341,
+    "Full_pct": 0.4312,
+    "Starting_pct": 0.0889
+  }
+}

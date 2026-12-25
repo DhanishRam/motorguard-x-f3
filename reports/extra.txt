@@ -1,0 +1,4 @@
+PASS host DMA consumer 500000 six-channel frames, wrap, duplicate, overrun, stale, 64 short counts, 384 clip positions, low rail
+PASS ephemeral signed configuration and image envelopes, all 2288 single-bit mutations, wrong key, body, device, kind, rollback and expiry
+PASS 10 inhibited profiles x 36 virtual hours, 12960000 cycles, 7 state resets each, tick rollover and repeated requests
+PASS 20 inhibited profiles x 36 virtual hours, 25920000 cycles, 7 state resets each, tick rollover and repeated requests

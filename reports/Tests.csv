@@ -1,0 +1,54 @@
+Area,Check,Result,Evidence,Boundary
+PCB,Native pin and continuity audit,911 matched · 171 nets,reports/native.txt,Schematic and compiled assignments agree with pads
+PCB,Endpoint fault injection,169 detected,reports/native.txt,Selected transfer paths only
+PCB,Fixture access,64 candidates · 13 gaps,reports/Fixture.csv,No fixture qualification
+PCB,STEP reimport,2394 solids · 0 invalid,reports/S1-step.txt,Simplified unchanged mechanical bodies
+PCB,Altium ERC DRC CAM,3 clean · 15 rule rows each,engineering/Altium.md,No live ECO comparison or hardware evidence
+Analog,Waveforms,7424 frames · 0 limit misses,verification/frame-summary.json,64-sample model
+Analog,CT trials,385 admitted of 792,review/CT-trials.csv,No CT approval
+Analog,Noise and frequency,11520 frames · 1920 clipped,reports/ADC.csv,Independent synthetic estimator
+Power,Deterministic screens,28 exceptions of 69,reports/Stress.csv,Includes rejected cases
+Power,ngspice 2 A step,4 below assumed floor of 5,reports/Spice.csv,Passive network
+Power,Monte Carlo,50000 draws,reports/MonteCarlo.csv,Assumed distributions
+Firmware,Sanitized builds,21 host runs,reports/build.txt,ASan and UBSan plus separate DMA harness
+Firmware,ARM emulation,6 diagnostic runs,reports/arm.txt,Scripted peripheral responses
+Firmware,DMA consumption,500000 frames,reports/extra.txt,Host only
+Firmware,Signature envelope,2288 bit flips rejected,reports/extra.txt,Ephemeral host keys
+Service,TLS and relay,64 simultaneous panels,reports/service.txt,Loopback
+Product,Farmer rules,594 input checks,reports/service.txt,No physical closure
+Product,Lab browser,English and Hindi · 360 px,reports/lab-browser.txt,Simulated device
+Safety,Motor commissioning,0 of 30 enabled,reports/Motors.csv,Hold
+Firmware,EEPROM ring,4096 checkpoints per build and 32 read faults,reports/build.txt,Version 2 only
+Firmware,Hold soak,38.88 million cycles · 36 virtual hours,reports/extra.txt,Disabled identities only
+Analog,Off-frequency fit,90 simulated combinations,reports/Frequency.csv,Frequency reference required
+PCB,Native delta,Only width changes on copper,reports/CAD-delta.csv,Paired with original F2
+PCB,Mask and paste registration,1837 openings matched,reports/Apertures.csv,Digital geometry only
+PCB,Placement comparison,295 checked · 3 MD1 datum flags,reports/Placement.csv,Confirm carrier reference before assembly
+PCB,Plotted gaps,538 net pair and layer records,reports/Gaps.csv,Near pairs within 0.25 mm
+PCB,Bare board continuity plan,650 links across 171 nets,reports/Bare-board.csv,Logical topology only
+Firmware,Panel decision deadline,2 stall regressions passed,reports/arm.txt,Scripted time and I/O
+Power,Repeated CELL5 bursts,108 combinations · 16 finer reruns,reports/Burst-grid.csv,Ideal source and assumed limits
+Safety,Decision logic,262144 combinations across S1 and T3,reports/build.txt,Synthetic conditional authority only
+Safety,Earlier stop demand,576 combinations and 4 false clears,reports/Stop-demand.csv,External concept requires independent design
+Safety,Local reset sequence,512 traces,reports/Extensions.txt,Abstract monitor only
+Firmware,Nonvolatile state,192 bit mutations rejected per build,reports/build.txt,No physical power tests
+Motors,Identity checks,2200 negative records rejected,reports/Evidence-gaps.csv,No automatic approval
+Motors,OEM chart mapping,7 cross-references and 1 mismatch,reports/OEM-crosscheck.csv,No new start ratings
+Motors,Dual range comparison,14400 frames and 512 rail faults,reports/Range-noise.csv,Hypothetical separate sensor
+Power,Earlier RX adaptive replay,38 of 48 adaptive cases miss 24 h,reports/Reserve-replay.csv,Read-only SOC scenarios
+Power,Hot feed and regulator,48 feed and 90 thermal cases,reports/Thermal-limits.csv,Actual temperature and loop unknown
+Safety,Stop observer,4 of 4 original indications corrected,reports/Stop-comparison.csv,Paths remain energized
+Safety,Additional faults,2952 combinations through third order,reports/Stop-expanded.csv,Independent detector assumption
+Safety,Adverse controls,3 expected false indications in proposed concept,reports/Stop-residual.csv,F3 clearance unavailable
+Motors,Missing currents,18 codes across 28 points,review/Start-investigation.csv,No exact starting ratings found
+Motors,Controller challenges,4032 synthetic starts,reports/Start-challenges.csv,Arbitrary thresholds
+Power,Degraded replay,720 day traces,reports/Endurance.csv,Conditional energy model
+Power,Bus transfer,480 bounds,reports/Transfer.csv,Ideal hold-up
+Power,Source tolerance,324 sensitivity points,reports/Regulation.csv,Linear shifts
+Manufacturing,Placement cross-check,1180 mutations rejected,manufacturing/Routing.csv,Shared source errors possible
+Manufacturing,Stencil study,5344 cases including 40 exceptions,manufacturing/Stencil.csv,No paste inspection
+Manufacturing,Drill registration,1965 cases,manufacturing/Ring.csv,Illustrative offsets
+Manufacturing,RX fixture pitch,91 pairs checked,manufacturing/RX-staggered.csv,No physical fixture
+Manufacturing,Contact isolation,821 single contact losses detected,manufacturing/Contact-loss.csv,Ideal net graph
+Manufacturing,Lot controls,79 invalid submissions rejected,tools/traveler.py,Synthetic records only
+Cost,Setup and scrap,336 sensitivity cases,manufacturing/Yield.csv,No quotes or measured yield

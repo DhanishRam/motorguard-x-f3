@@ -1,0 +1,11 @@
+PASS 14400 range frames, max RMS truncation 0.003905 counts and 512 rail faults rejected
+50 voltage points, 30 identities, 8 chart checks, 1 port mismatch. Synthetic frames 14400
+Worst quarter-load error with noise sigma 1 count [('Single_err_pct', 37.45583), ('Split_err_pct', 5.32691)]
+Hypothetical split candidates 50 of 50. All held.
+PASS 2200 malformed or swapped rows blocked, 50 complete synthetic rows still held
+Stop demand 576 energy paths 288 false clears 4 minimal paths 11 minimal false clears 1
+PASS 512 reset sequences, only one trace admits a fresh synthetic demand
+RX 24 h schedules 72 misses 56
+Thermal cases 90 min reserved mA 65
+Loop budget cases 48 infeasible 12
+PASS 96 fixed and adaptive one-second policy traces. Adaptive misses 38 of 48

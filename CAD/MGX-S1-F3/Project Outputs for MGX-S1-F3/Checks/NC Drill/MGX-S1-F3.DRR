@@ -1,0 +1,19 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: MGX-S1-F3.PcbDoc   12/25/2026  4:49:50 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII Plated RoundHoles File : MGX-S1-F3-Plated.TXT
+ASCII Non-Plated RoundHoles File : MGX-S1-F3-NonPlated.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.3mm)                                             Round             161       PTH        37.72inch (958.09mm)
+T2      35mil (0.9mm)                                             Round             8         PTH        1.63inch (41.40mm)
+T3      39mil (1mm)                                               Round             50        PTH        22.32inch (566.83mm)
+T4      41mil (1.05mm)                                            Round             26        PTH        6.20inch (157.48mm)
+T5      126mil (3.2mm)                                            Round             4         NPTH       13.15inch (334.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              249
+
+Total Processing Time (hh:mm:ss) : 00:00:00

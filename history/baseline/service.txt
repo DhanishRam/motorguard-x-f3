@@ -1,0 +1,28 @@
+PASS 64 simultaneous paired TLS 1.3 panels, one RX, 256 status frames and duplicate identity refused
+PASS simulated bearer, TLS telemetry, denied acknowledgement, data loss, session renewal and expiry
+PASS one addressed request and reply, replay, stale telemetry, invalid shape, live revocation, reconnect and stale session
+PASS separate relay executable with external certificate configuration and verified RX connection
+PASS S1 sampled RMS, reverse phase order fixture, clipping and stale consent
+PASS S1 5 simultaneous inputs × 5 fault types, local reset, unused tank, offline manual, Stop priority, restart
+PASS T3 sampled RMS, reverse phase order fixture, clipping and stale consent
+PASS T3 5 simultaneous inputs × 5 fault types, local reset, unused tank, offline manual, Stop priority, restart
+SIM 0 ms compensation, 12 L/min, 5 L target, 5.113 L synthetic total, 0.100 L after request
+SIM 0 ms compensation, 120 L/min, 5 L target, 6.000 L synthetic total, 1.000 L after request
+SIM 0 ms compensation, 600 L/min, 5 L target, 10.000 L synthetic total, 5.000 L after request
+SIM 500 ms compensation, 12 L/min, 5 L target, 5.013 L synthetic total, 0.100 L after request
+SIM 500 ms compensation, 120 L/min, 5 L target, 5.000 L synthetic total, 1.000 L after request
+SIM 500 ms compensation, 600 L/min, 5 L target, 5.000 L synthetic total, 5.000 L after request
+SIM 120 L/min with 250 ms estimated versus 500 ms actual coast delivers 5.5 L
+SIM 120 L/min with 750 ms estimated versus 500 ms actual coast delivers 4.5 L
+PASS confirmed timer, early stop, remote lease expiry and independent run ceiling
+PASS independent tank cycle, hysteresis, retained first fault and fresh demand after reset
+PASS failed start, stuck feedback, power/phase/supply/water faults, watchdog and installation permissions
+PASS missing volume samples, power cut, depleted backup, delayed reporting, restore and reboot
+PASS all seven optional inputs missing, future, stale and invalid time on both panels
+PASS decoded options, stale suppression, S1 capacitor scope, sand specificity, zone B and wrong route
+PASS matched energy/water intervals, meter gaps/reset, optional diagnostics and valve interlock
+PASS 4 simulated panel models × 40 RX sweeps, duplicate rejected (in process)
+PASS 10 simulated panel models × 40 RX sweeps, duplicate rejected (in process)
+PASS 30 simulated panel models × 40 RX sweeps, duplicate rejected (in process)
+PASS 64 simulated panel models × 40 RX sweeps, duplicate rejected (in process)
+PASS TLS 1.3, unpaired identity, replay, altered renewal, wrong pump/operator, expiry, stale epoch, revocation, offline rejection
