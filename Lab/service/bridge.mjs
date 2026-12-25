@@ -1,3 +1,4 @@
+import {armStream} from './arm-stream.mjs';
 import http from 'node:http';
 import {readFileSync,writeFileSync,existsSync,renameSync} from 'node:fs';
 import {randomBytes} from 'node:crypto';
@@ -16,6 +17,7 @@ function save(k,record){
   }
 }
 const app=await lab({records,save});
+const arm=armStream(process.env.MGX_ARM==='1',app.peers);
 const nonce=()=>randomBytes(20).toString('hex');
 const key=nonce();
 const page=readFileSync(new URL('../ui/index.html',import.meta.url),'utf8').replace('TOKEN_HERE',key);
@@ -46,13 +48,13 @@ function state(){
   const data={};
   for(const id of Object.keys(ids)){
     const m=cache[id];
-    data[id]=app.fresh(id)?{...m,panel:undefined,age:Date.now()-m.received}:null;
+    data[id]=app.fresh(id)?{...m,panel:undefined,wire:undefined,age:Date.now()-m.issued}:null;
   }
   // The fixture is visible to the bench operator even while RX has no telemetry.
   const fixture={trip:p.r.trip,mode:p.r.mode,access:p.r.access,permit:p.r.permit,issue:p.issue,quality:p.quality,
     loss:p.loss,power:p.power,backup:p.backup,meter:p.meter,diag:p.diag,valve:p.valve,
     zone:p.r.zone,branch:p.r.branch,external:p.external,flow:p.flow,tank:p.tank,authorized:app.acl.has(k)};
-  return {data,selected,result,pending:pending&&{...pending,left:Math.ceil((pending.until-time())/1000)},
+  return {data,selected,result,arm:arm.read(),wireStats:app.wireStats,gauge:app.gauge,pending:pending&&{...pending,left:Math.ceil((pending.until-time())/1000)},
     online:app.connected,alarm,ringing,allowed:allowed(k)&&!ringing,fixture};
 }
 async function act(m){
@@ -136,7 +138,7 @@ const srv=http.createServer(async(req,res)=>{
   }
   reply(200,JSON.stringify(state()));
 });
-srv.listen(port,'127.0.0.1',()=>console.log('MotorGuard X F1 · SIMULATION ONLY · '+origin));
-function close(){app.close();srv.close();process.exit(0)}
+srv.listen(port,'127.0.0.1',()=>console.log('MotorGuard X F3 · SIMULATION ONLY · '+origin));
+function close(){arm.close();app.close();srv.close();process.exit(0)}
 process.on('SIGINT',close);process.on('SIGTERM',close);
 setTimeout(close,10*3600000).unref();

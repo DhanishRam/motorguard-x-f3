@@ -2,7 +2,7 @@
 
 [Visual board tour](../portfolio/Gallery.md) · [Open the F3 workspace](MotorGuard-X-F3.DsnWrk) · [Native run record](../engineering/Altium.md) · [Design changes](../engineering/Hardware.md)
 
-Download the entire repository to preserve the relative project paths. In Altium Designer, open the workspace or an individual project from a disposable copy. GitHub stores the binary design files here. The [screenshots](../portfolio/Gallery.md) and [component browser](../Board-explorer.html) let reviewers inspect the design without an Altium installation.
+Download the entire repository to preserve the relative project paths. In Altium Designer, open the workspace or an individual project from a disposable copy. GitHub stores the binary design files here. The [33 Altium screenshots](../portfolio/Gallery.md) and [component browser](../Board-explorer.html) let reviewers inspect the design without an Altium installation.
 
 | File or report | Single phase | Three phase | Receiver |
 |---|---|---|---|

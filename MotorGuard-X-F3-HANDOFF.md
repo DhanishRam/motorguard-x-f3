@@ -1,6 +1,8 @@
 # MotorGuard X F3 • engineering handoff
 
-**25 December 2026 · Private review · HOLD all 30 motors**
+**Historical handoff · 25 December 2026 · HOLD all 30 motors**
+
+This records the earlier private review. See the [current public portfolio](README.md), [Altium gallery](portfolio/Gallery.md) and [app integration](engineering/Telemetry.md) for subsequent work.
 
 All three [Altium jobs](engineering/Altium.md) compiled cleanly with zero DRC warnings or violations. The 911 pin assignments and all active nets agree across the native and plotted evidence. ECO review and manufacturing qualification remain open. **Do not fabricate, flash, install or operate from this package.** No independent starter design or physical protection evidence exists.
 

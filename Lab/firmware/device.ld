@@ -12,6 +12,7 @@ SECTIONS {
  _src = LOADADDR(.data);
  .trace (NOLOAD) : { _bss = .; KEEP(*(.trace)) } > RAM
  .meter (NOLOAD) : { KEEP(*(.meter)) } > RAM
+ .wire (NOLOAD) : { KEEP(*(.wire)) } > RAM
  .bss (NOLOAD) : { *(.bss*) *(COMMON) . = ALIGN(4); _end = .; } > RAM
  _stack = ORIGIN(RAM) + LENGTH(RAM);
  ASSERT(_end + 2048 <= _stack, "Less than 2 KiB stack")

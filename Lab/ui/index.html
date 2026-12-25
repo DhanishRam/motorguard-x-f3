@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MotorGuard X · F1 lab</title>
+<title>MotorGuard X · F3 lab</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#edf3f1;color:#132f32;font:15px/1.45 'Segoe UI','Nirmala UI',sans-serif}
 header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
@@ -24,8 +24,27 @@ hr{border:0;border-top:1px solid #dce6e4;margin:18px 0}#result{padding-top:10px;
 #events div{padding:6px 0;border-top:1px solid #edf3f1}#events time{font-variant-numeric:tabular-nums;color:#57716e;margin-right:12px}
 #target{width:104px}#ask p{font-size:18px}.grow{flex:1}#link{margin-top:8px}
 @media(max-width:820px){main{grid-template-columns:1fr;gap:0}section,details{padding:15px}h1{font-size:27px}}
+#links{max-width:1140px;width:92%;margin:20px auto 0;padding:18px 20px}
+#links .wire{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#links h2{margin:0;font-size:18px}
+#links .wire>div{background:#edf5f2;padding:12px;border-radius:10px;min-width:0}
+#links b{display:block;color:#13584d;font-size:16px}
+#links small{font-variant-numeric:tabular-nums;display:block}
+#links .lost{color:#944211}
+#links .row{margin-bottom:10px}
+#links .protocol{font:600 12px monospace;letter-spacing:.06em;color:#33645a}
+#arm{font-size:13px;margin:12px 0 0}
+@media(max-width:650px){#links .wire{grid-template-columns:1fr}#links{padding:13px}}
 </style></head>
-<body><header><b>MotorGuard X <small style="color:#a3d3c6">/ F1</small></b><span data-t="sim"></span><select id="lang" aria-label="Language"></select></header>
+<body><header><b>MotorGuard X <small style="color:#a3d3c6">/ F3</small></b><span data-t="sim"></span><select id="lang" aria-label="Language"></select></header>
+<section id="links">
+<div class="row"><h2>Virtual board links</h2><span class="protocol">MGX/1 · 64 BYTES · LOOPBACK TLS</span></div>
+<div class="wire">
+<div><b id="linkS1">S1 → RX</b><small id="statsS1">Waiting for telemetry</small></div>
+<div><b id="linkT3">T3 → RX</b><small id="statsT3">Waiting for telemetry</small></div>
+</div>
+<div id="arm" hidden><strong>Independent ARM bench · simulated USART2</strong><small id="armState"></small>
+<small id="armS1"></small><small id="armT3"></small></div></section>
 <main><div><section>
 <div class="row"><span id="rx" class="quiet"></span><button data-op="select" data-t="next"></button></div>
 <h1 id="name"></h1><p class="quiet" id="setting"></p><div id="alerts" role="alert"></div>
@@ -95,7 +114,20 @@ function render(s){
  state=s;selected=s.selected;
  const p=s.data[selected],f=s.fixture, pending=s.pending;
  el('name').textContent=tr(selected)+' · '+selected;
- el('rx').textContent='RX 01  /  '+tr('battery')+' 86%'+(p?'  /  '+tr('age')+' '+number(p.age/1000)+' s':'');
+ for(const k of ['S1','T3']){
+   const panel=s.data[k],stats=s.wireStats[k];
+   const link=el('link'+k);
+   link.classList.toggle('lost',!panel);
+   link.textContent=k+' → RX 01  ·  '+(panel?'Frame '+panel.serial:'No fresh data');
+   el('stats'+k).textContent=panel?
+     stats.received+' decoded  ·  '+stats.acks+' acknowledged  ·  '+stats.rejected+' rejected  ·  '+panel.age+' ms old':
+     'State unknown · waiting for a valid sample';
+   const arm=s.arm?.boards?.[k];
+   el('arm'+k).textContent=arm?arm.display+'  ·  RX receipt '+arm.receipt+'  ·  Gauge '+arm.battery+'%':'';
+ }
+ el('arm').hidden=!s.arm;
+ el('armState').textContent=s.arm&&!s.arm.boards?s.arm.status:'';
+ el('rx').textContent='RX 01  /  '+tr('battery')+' '+s.gauge+'%'+(p?'  /  '+tr('age')+' '+number(p.age/1000)+' s':'');
  el('setting').textContent=p?join([tr(p.mode),tr(p.access),p.bits&8?tr('armed'):'',p.service?tr('due'):'']):'';
  el('alerts').textContent=s.alarm.map(k=>join([tr(k)+' — '+tr(s.data[k].alarm),
    s.data[k].tripOnly?tr('tripOutput'):'',s.data[k].trip?tr(s.data[k].trip&131072?'ctTest':'reset'):''])).join(' / ');
@@ -160,7 +192,7 @@ async function post(op,extra={}){
    const s=await r.json();
    if(id>=received){received=id;render(s)}
  }catch{
-   if(id>=received && state)render({...state,data:{},alarm:[],pending:null,ringing:false,allowed:false,result:'offline'});
+   if(id>=received && state)render({...state,arm:null,data:{},alarm:[],pending:null,ringing:false,allowed:false,result:'offline'});
    else if(!state)el('status').textContent=tr('offline');
  }finally{busy--}
 }

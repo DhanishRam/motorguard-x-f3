@@ -2,9 +2,52 @@
 
 **Simulation only.** All 30 motor profiles remain on hold. This software has no motor interface. The test inputs, battery level, run limits and contact timing are invented for exercising the design. Keep the service on loopback and use one browser operator.
 
-## Start the preview
+## Three-board demo
 
-From this Lab folder in PowerShell, run `.\Start-Lab.ps1`, then visit [the local receiver](http://127.0.0.1:47871/). Stop with Ctrl+C. The service expires after ten hours. The included WebAssembly builds need Node 24 and Python with cryptography. Set MGX_PY to your Python executable if automatic detection fails.
+![Browser receiver and virtual ARM diagnostics](../portfolio/screenshots/three-board-lab.png)
+
+The browser tracks both panels at once. S1 and T3 send binary status through the local TLS service. RX checks the data and returns receipts. Enable the ARM bench to see a second, independent pair of display messages from three emulated STM32 images. [How the bytes reach the UI](../engineering/Telemetry.md)
+
+Use Node 24 and Python 3.13. From the **repository root** on macOS or Linux, create the environment outside the checked tree.
+
+```sh
+python3 -m venv ../mgx-env
+. ../mgx-env/bin/activate
+python -m pip install -r Lab/requirements-lab.txt
+MGX_ARM=1 MGX_MEMORY=1 MGX_PY="$(command -v python)" node Lab/service/bridge.mjs
+```
+
+On Windows with PowerShell, use the same starting directory.
+
+```powershell
+py -3.13 -m venv ..\mgx-env
+$env:MGX_PY = (Resolve-Path ..\mgx-env\Scripts\python.exe).Path
+& $env:MGX_PY -m pip install -r Lab/requirements-lab.txt
+$env:MGX_ARM = "1"
+$env:MGX_MEMORY = "1"
+node Lab/service/bridge.mjs
+```
+
+Open the [local receiver](http://127.0.0.1:47871/). Watch the two frame counters. Clear **Pump supply** for S1 and check that only the S1 ARM message changes to **NO SUPPLY SIGNAL**. Restore it and use **Switch pump** to repeat with T3. **Disconnect RX** interrupts the host simulation. The ARM bench has a separate stream. Stop with Ctrl+C.
+
+The ARM option builds three temporary images and needs support for CPU emulation. Omit MGX_ARM to use just the bundled WebAssembly lab. MGX_MEMORY keeps the session in memory. No credentials, serial ports or cloud account are needed.
+
+### Run the integration tests
+
+In the activated macOS or Linux environment above, from the repository root, use these commands. The browser journey also requires a local installation of Chrome.
+
+```sh
+node Lab/service/check-telemetry.mjs
+python -B Lab/firmware/virtual_uart.py
+python -m pip install "$(grep '^playwright==' requirements.txt)"
+export PLAYWRIGHT_PACKAGE="$(python -c 'import playwright,pathlib;print(pathlib.Path(playwright.__file__).parent/"driver/package")')"
+export MGX_PY="$(command -v python)"
+(cd Lab && node service/check-review.mjs && node service/check.mjs && node service/check-browser.mjs)
+```
+
+## Explore the simulation
+
+As an alternative PowerShell launcher from the Lab folder, run `.\Start-Lab.ps1`, then visit [the local receiver](http://127.0.0.1:47871/). Stop with Ctrl+C. The service expires after ten hours. The included WebAssembly builds need Node 24 and Python with cryptography. Set MGX_PY to your Python executable if automatic detection fails.
 
 1. Select North well, enter 5 litres and press **Review start**. Check the name and quantity, then confirm within eight seconds. Compare motor feedback, water flow and the total after the stop request. Repeated starts have a two-second simulated rest and an eight-start hourly limit.
 2. Change to minutes or manual duration for a longer run. Try **Local stop** and **Disconnect RX** separately. Remote contact expires after about eight seconds without renewal. RX hides measurements during loss of contact. The separate simulator panel stays accessible. A remote Stop cannot isolate power.
@@ -17,7 +60,7 @@ The local process retains settings, faults, up to 64 events per pump, run hours,
 
 ## Reproduce checks
 
-Run `.\Run-Checks.ps1` to exercise the included WASM, synthetic panels and local TLS service. Add `-Rebuild` for the ARM relocatable objects, WASM and C unit checks using Zig 0.14.1 on PATH or the existing MGX build cache. Add `-Browser` for an isolated headless Chrome check with Playwright resolvable from Node and port 47875 free. Output files are in out.
+Run `.\Run-Checks.ps1` to exercise the included WASM, synthetic panels and local TLS service. Add `-Rebuild` for the ARM relocatable objects, WASM and C unit checks using Zig 0.14.1 on PATH or the existing MGX build cache. Add `-Browser` for an isolated headless Chrome check with the ARM dependencies installed, Playwright resolvable from Node and port 47875 free. Output files are in out.
 
 The portable C kernel makes permission, trip, contact, start-rate and tank decisions. The host-side panel in service/panel.mjs owns sampling, quality, jobs, energy, events and simulated faults. The browser receiver uses the C RX core via the bridge. The inherited ASCII display samples are reference fixtures only. ui/packs.js contains English and draft Hindi. Add a reviewed column and language name for a pilot language. Native display shaping, human translation review, drivers, nonvolatile storage, modem operation, measured tolerances, calibrated electrical and field sensors, validated protection settings, battery endurance and operator provisioning remain open.
 

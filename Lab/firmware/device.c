@@ -5,10 +5,12 @@ static volatile uint32_t ms;
 #ifndef RX
 #include "acquire.h"
 #endif
+#ifndef MGX_VIRTUAL_UART
 #include "modem.h"
 #ifdef RX
 #define MGX_RADIO
 #include "rx_budget.h"
+#endif
 #endif
 static volatile uint8_t ring[256],head,tail;
 static volatile unsigned serialFault;
@@ -154,8 +156,13 @@ static void sendbyte(uint8_t b){
  USART1->TDR=b;
 }
 #endif
-static volatile uint32_t retainedTrip,modemBytes,networkState;
+static volatile uint32_t retainedTrip;
+#ifndef MGX_VIRTUAL_UART
+static volatile uint32_t modemBytes,networkState;
 static Radio radio={.delay=1500,.rssi=-1};
+#else
+#include "uart_link.h"
+#endif
 static void service(void){
  Journal j;
  bool readable=recover_state(memory,&j);
@@ -176,9 +183,18 @@ static void service(void){
  U decisionAt=ms-20;
  bool missedDecision=false; /* Sticky until reset, even after normal work resumes. */
 #endif
- uint32_t wd=ms,last=ms-5000,serialErrors=0;
+ uint32_t wd=ms,last=ms-5000;
+#ifndef MGX_VIRTUAL_UART
+ uint32_t serialErrors=0;
+#endif
  for(;;){
   uint32_t now=ms;
+#ifdef MGX_VIRTUAL_UART
+  uart_service(now);
+#ifdef RX
+  unsigned keys=((~GPIOA->IDR>>7)&1u)|((~GPIOB->IDR&3u)<<1);
+#endif
+#else
   if(serialErrors!=serialFault){serialErrors=serialFault;tail=head;radio_fail(&radio,now);}
   for(unsigned k=0;k<128&&tail!=head;k++){
    radio_byte(&radio,now,ring[tail]);tail++;modemBytes++;
@@ -194,6 +210,7 @@ static void service(void){
   if(q){
    while(*q){uint32_t start=ms;while(!(USART2->ISR&USART_ISR_TXE_TXFNF))if(ms-start>2)fault();USART2->TDR=*q++;}
   }
+#endif
 #ifdef RX
   static U heldAt;
   static Reserve budget;
@@ -209,8 +226,10 @@ static void service(void){
    bool valid=readreg(0x2d,0,1,&id,1)&&readreg(0x2d,0x20,1,data,6);
    battery=gauge(id,data,6,valid);
    reserve_sample(&budget,battery,ms);
+#ifndef MGX_VIRTUAL_UART
    Screen view={.battery=battery.valid?battery.percent:101,.pump=1,.fresh=false};
    screen_draw(sendbyte,&view,false);
+#endif
   }
 #else
   if(captured==64){

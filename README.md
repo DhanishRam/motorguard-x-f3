@@ -4,23 +4,31 @@
 
 [PCB screenshots](portfolio/Gallery.md) · [CAD files](CAD/README.md) · [Firmware](Lab/firmware/) · [Run the lab](Lab/README.md) · [Verification workflow](.github/workflows/review.yml)
 
-![Three CAD views of the single-phase panel, three-phase panel and portable receiver](portfolio/boards.svg)
+| [S1 · Flow measurement](portfolio/Gallery.md#s1) | [T3 · Phase inputs](portfolio/Gallery.md#t3) | [RX · Gauge and controls](portfolio/Gallery.md#rx) |
+|---|---|---|
+| [![S1 Altium 3D assembly](portfolio/altium/S1/S1-01-3D-Isometric.png)](portfolio/altium/S1/S1-01-3D-Isometric.png) | [![T3 Altium 3D assembly](portfolio/altium/T3/T3-01-3D-Isometric.png)](portfolio/altium/T3/T3-01-3D-Isometric.png) | [![RX Altium 3D assembly](portfolio/altium/RX/RX-01-3D-Isometric.png)](portfolio/altium/RX/RX-01-3D-Isometric.png) |
 
 **Can a pump controller tell the difference between zero measured current and an isolated motor?** A bypass and a failed current sensor made those states look identical in four simulated cases. That finding changed what the receiver reports.
 
-MotorGuard X is a low-voltage monitoring design for agricultural pumps in India. It combines two STM32 panel designs, a portable receiver and a local simulation lab. The diagrams above use the actual board coordinates with simplified component bodies. No board has been built or energized.
+MotorGuard X is a low-voltage monitoring design for agricultural pumps in India. It combines two STM32 panel designs, a portable receiver and a local simulation lab. The Altium renders show the three proposed assemblies. No board has been built or energized.
 
-**Private design review · All 30 motor profiles disabled.** The boards require conditioned, isolated inputs and independent motor protection. No fabrication, connection to a motor, deployment or field operation is authorized.
+**Pre-prototype · All 30 motor profiles disabled.** The boards require conditioned, isolated inputs and independent motor protection. No fabrication, connection to a motor, deployment or field operation is authorized.
 
 [Design walkthrough](portfolio/Walkthrough.md) · [Manufacturing study](manufacturing/README.md) · [Altium evidence](engineering/Altium.md) · [Validation](engineering/Validation.md) · [Open risks](BLOCKERS.md)
 
+## Watch the three boards exchange data
+
+[![Live local app with two panel streams, RX receipts and an emulated supply signal](portfolio/screenshots/three-board-lab.png)](Lab/README.md)
+
+**Try it locally.** [Launch the app](Lab/README.md#three-board-demo), switch off the simulated S1 supply and watch the RX display line change. T3 continues to report its own state. Switch S1 back on, select T3 and repeat. All inputs come from the test fixtures.
+
+The panel and receiver builds share a [64-byte telemetry format](engineering/Telemetry.md). The app decodes process and electrical measurements through RX WebAssembly. A separate Cortex-M0+ test runs the actual UART interrupt handlers of all three compiled images and returns the receiver's display text to the browser. There is no physical modem session or motor output.
+
+[Read the protocol](engineering/Telemetry.md) · [UART driver](Lab/firmware/uart_link.h) · [Browser test](Lab/service/check-browser.mjs) · [Automated checks](https://github.com/DhanishRam/motorguard-x-f3/actions/workflows/review.yml)
+
 ## Explore the boards
 
-| [S1 · Flow measurement](portfolio/Gallery.md#s1) | [T3 · Phase inputs](portfolio/Gallery.md#t3) | [RX · Gauge and controls](portfolio/Gallery.md#rx) |
-|---|---|---|
-| [![S1 top copper](portfolio/screenshots/S1-top.png)](portfolio/screenshots/S1-top.png) | [![T3 top copper](portfolio/screenshots/T3-top.png)](portfolio/screenshots/T3-top.png) | [![RX top copper](portfolio/screenshots/RX-top.png)](portfolio/screenshots/RX-top.png) |
-
-[See all 13 screenshots](portfolio/Gallery.md) from the offline viewers, including component placement, routed layers, pin maps and simulation results. The [Altium file index](CAD/README.md) links each board to its project, footprints, job, checks and exports.
+[Explore 33 Altium screenshots](portfolio/Gallery.md) covering 3D views, schematics, component placement, copper layers and circuit details. The [Altium file index](CAD/README.md) links each board to its project, footprints, job, checks and exports.
 
 | Board | What changes | Native source | Mechanical model |
 |---|---|---|---|
@@ -59,7 +67,7 @@ python3 verify.py
 python3 tools/walkthrough.py
 ```
 
-For a full local replay, see [dependencies and reproduction steps](engineering/Validation.md#reproduction). The [GitHub workflow](.github/workflows/review.yml) runs a smaller set of checks on each push to main.
+For a full local replay, see [dependencies and reproduction steps](engineering/Validation.md#reproduction). The [GitHub workflow](.github/workflows/review.yml) runs the board link, browser and evidence checks on pushes to main.
 
 After extraction, open [Dashboard.html](Dashboard.html) locally. Choose **Assembly** to change the foil thickness and yield assumptions, or **Review** to inspect a live bypass and compare battery capacity. Use [Board explorer](Board-explorer.html) to inspect individual nets. The separate [local lab](Lab/README.md) exercises simulated commands and alarms.
 
@@ -98,4 +106,4 @@ The original access study checked one probe at a time. Checking the whole RX sub
 
 F3 builds on the supplied MotorGuard X F2 design. AI assistance contributed to layout edits, code, analyses, illustrations, verification and documentation. The repository distinguishes inherited design evidence, simulations and proposed work in the [walkthrough](portfolio/Walkthrough.md). There is no independent product signoff.
 
-Original work is reserved under the [private project license](LICENSE). [Third-party terms](NOTICE.md) are preserved. [Path edits](reports/Path-edits.csv) document the sanitized review copies.
+Original work is reserved under the [project license](LICENSE). [Third-party terms](NOTICE.md) are preserved. [Path edits](reports/Path-edits.csv) document the sanitized review copies.

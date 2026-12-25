@@ -4,6 +4,9 @@
 #include "core.c"
 #include "ports.c"
 #include "transport.c"
+#if defined(__wasm__) || defined(MGX_VIRTUAL_UART)
+#include "telemetry.h"
+#endif
 #include "board_pins.h"
 #ifdef RX
 _Static_assert(MGX_PIN_STOP_N==14 && MGX_PIN_WD_PULSE==12 && MGX_PIN_START_N==15 && MGX_PIN_MUTE_N==16,"RX controls");

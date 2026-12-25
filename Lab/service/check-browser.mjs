@@ -4,7 +4,7 @@ import {createRequire} from 'node:module';
 import {once} from 'node:events';
 import assert from 'node:assert/strict';
 const {chromium}=createRequire(import.meta.url)(process.env.PLAYWRIGHT_PACKAGE||'playwright');
-const child=spawn(process.execPath,['service/bridge.mjs'],{env:{...process.env,MGX_MEMORY:'1',MGX_PORT:'47875'},windowsHide:true,stdio:['ignore','pipe','inherit']});
+const child=spawn(process.execPath,['service/bridge.mjs'],{env:{...process.env,MGX_MEMORY:'1',MGX_ARM:'1',MGX_PORT:'47875'},windowsHide:true,stdio:['ignore','pipe','inherit']});
 let browser;
 try{
  await Promise.race([once(child.stdout,'data'),once(child,'exit').then(()=>{throw Error('startup')})]);
@@ -14,6 +14,29 @@ try{
  page.on('console',e=>{if(e.type()==='error')console.error(e.text())});
  page.setDefaultTimeout(10000);
  await page.goto('http://127.0.0.1:47875/');
+ await page.waitForFunction(()=>['S1','T3'].every(k=>
+    document.getElementById('link'+k).textContent.includes('Frame')&&
+    /[1-9][0-9]* acknowledged/.test(document.getElementById('stats'+k).textContent)&&
+    document.getElementById('arm'+k).textContent.includes(k+' HOLD')),null,{timeout:30000});
+ await page.waitForFunction(()=>!document.querySelector('#start').disabled);
+ if(process.env.MGX_PREVIEW)await page.screenshot({path:process.env.MGX_PREVIEW});
+ for(const board of ['S1','T3']){
+   await page.uncheck('#power');
+   await page.waitForFunction(k=>document.getElementById('arm'+k).textContent.includes('NO SUPPLY SIGNAL')&&
+     document.getElementById('arm'+(k==='S1'?'T3':'S1')).textContent.includes('SUPPLY SENSED'),board);
+   await page.check('#power');
+   await page.waitForFunction(k=>document.getElementById('arm'+k).textContent.includes('SUPPLY SENSED'),board);
+   await page.click('[data-op="select"]');
+   await page.waitForFunction(k=>!document.getElementById('name').textContent.includes(k),board);
+ }
+ console.log('PASS both app supply toggles → ARM input → USART2 → RX USART1 display → browser, panel independence');
+ await page.click('#link');
+ await page.waitForFunction(()=>document.getElementById('linkS1').textContent.includes('No fresh data')&&
+   document.getElementById('linkT3').textContent.includes('No fresh data'));
+ await page.click('#link');
+ await page.waitForFunction(()=>['S1','T3'].every(k=>document.getElementById('link'+k).textContent.includes('Frame')));
+ console.log('PASS browser S1 + T3 → RX frames, receipts, disconnect/reconnect and both ARM HMI streams');
+ await page.waitForFunction(()=>!document.querySelector('#start').disabled);
  await page.locator('#context summary').click();
  await page.locator('#example').click();await page.locator('#assess').click();
  assert.deepEqual(await page.locator('#advisories li').evaluateAll(xs=>xs.map(x=>x.value)),[37,44,54]);

@@ -1,4 +1,5 @@
 import {Panel,validTarget} from './panel.mjs';
+import {encode, receive as readWire, acknowledge} from './telemetry.mjs';
 import tls from 'node:tls';
 import {readFileSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
@@ -28,10 +29,21 @@ export async function lab({records={},save=()=>{}}={}){
  }
  const history=[],cache={},rxCore=wasm('RX');
  let serial=0,connected=true;
+ const wireStats={S1:{sent:0,received:0,acks:0,rejected:0},T3:{sent:0,received:0,acks:0,rejected:0}};
+ const gauge=86; // simulated receiver gauge percent
  const receive=m=>{
    if(!connected)return;
    if(m.type==='status'){
+     const stats=wireStats[m.pump];
+     if(!stats)return;
+     const age=Date.now()-m.issued;
+     const decoded=age>=0&&age<1450&&readWire(rxCore,m,time(),gauge);
+     if(!decoded){stats.rejected++;delete cache[m.pump];return}
+     const {ack,...fields}=decoded;
+     Object.assign(m,fields);
+     stats.received++;
      cache[m.pump]=m;
+     line(rx,{type:'receipt',pump:m.pump,panel:m.panel,session:rx.token,serial:m.serial,ack});
      rxCore.update(allowed[m.pump],++serial,m.trip || +!m.power,m.bits);
    }else{
      history.push(m);
@@ -43,12 +55,25 @@ export async function lab({records={},save=()=>{}}={}){
  const time=()=>Math.floor(performance.now()-t0);
  function publish(k){
    const p=peers[k];
-   if(connected && p.online)line(p.socket,{type:'status',pump:k,panel:p.socket.token,serial:++p.serial,issued:Date.now(),...p.status()});
+   if(!connected||!p.online||!acl.has(k))return;
+   const status=p.status(),stats=wireStats[k];
+   let wire;
+   try{wire=encode(p.fw,k,status,++p.serial,time())}
+   catch(e){if(!(e instanceof RangeError))throw e;stats.rejected++;delete cache[k];return}
+   if(line(p.socket,{type:'status',pump:k,panel:p.socket.token,serial:p.serial,issued:Date.now(),...status,wire}))
+     stats.sent++;
  }
  async function attach(k){
    const p=peers[k]=new Panel(allowed[k],k,wasm(k),records[k],time(),r=>save(k,r));
    p.last=0;p.serial=0;
    p.socket=await connect(k,m=>{
+     if(m.type==='receipt'){
+       if(connected&&p.online&&m.panel===p.socket.token&&m.pump===k&&m.serial===p.serial&&
+          acknowledge(p.fw,m.ack)){
+         const stats=wireStats[k];stats.acks++;stats.lastAck=m.serial;
+       }
+       return;
+     }
      const reply=result=>line(p.socket,{id:m.id,pump:k,panel:p.socket.token,result});
      if(!p.online || !connected || m.panel!==p.socket.token || m.pump!==k ||
         m.issued>Date.now() || Date.now()>=m.issued+2000 || m.seq<=p.last)return;
@@ -91,9 +116,9 @@ export async function lab({records={},save=()=>{}}={}){
    return 'UNKNOWN'
  }
  const fresh=k=>!!(connected && peers[k]?.online && cache[k] &&
-   cache[k].epoch===peers[k].epoch && Date.now()-cache[k].received<1450);
+   cache[k].epoch===peers[k].epoch && Date.now()>=cache[k].issued && Date.now()-cache[k].issued<1450);
  await delay(100);
- return {peers,cache,history,log,acl,rxCore,packet,send,time,connect,fresh,publish,protocol:rx.getProtocol(),
+ return {peers,cache,wireStats,gauge,history,log,acl,rxCore,packet,send,time,connect,fresh,publish,protocol:rx.getProtocol(),
    get connected(){return connected},
    set connected(v){connected=v;for(const k of Object.keys(cache))delete cache[k]},
    command:(k,op,spec)=>fresh(k)?send(packet(k,op,spec)):'OFFLINE',

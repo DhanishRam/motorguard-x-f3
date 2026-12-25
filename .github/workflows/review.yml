@@ -29,3 +29,19 @@ jobs:
           python3 tools/plates.py --check
       - name: Exercise portable panel and receiver logic
         run: python3 tools/portable.py
+      - name: Test the S1, T3 and RX binary telemetry protocol
+        run: node Lab/service/check-telemetry.mjs
+      - name: Run the virtual STM32 link and the app in headless Chrome
+        env:
+          MGX_MEMORY: "1"
+        run: |
+          python3 -m venv "$RUNNER_TEMP/mgx"
+          source "$RUNNER_TEMP/mgx/bin/activate"
+          python -m pip install --only-binary=:all: -r Lab/requirements-lab.txt "$(grep '^playwright==' requirements.txt)"
+          export MGX_PY="$(command -v python)"
+          export PLAYWRIGHT_PACKAGE="$(python -c 'import playwright,pathlib;print(pathlib.Path(playwright.__file__).parent/"driver/package")')"
+          python Lab/firmware/virtual_uart.py
+          cd Lab
+          node service/check-review.mjs
+          node service/check.mjs
+          node service/check-browser.mjs

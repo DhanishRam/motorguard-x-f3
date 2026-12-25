@@ -2,6 +2,8 @@
 
 **Current decision** · [Protection, starting evidence and degraded backup](Design-review.md). The new review supersedes earlier estimates where marked.
 
+The [three-board link](Telemetry.md) adds an emulated UART configuration and a binary data path to the lab. The following describes the baseline diagnostics.
+
 **Two environments.** [Native diagnostic](../Lab/firmware/device.c) initializes peripherals and checks inputs. S1/T3 initialize PB3 and PA15 low, inspect output state and have no actuator backend. Configuration decoding forces approval false. The synthetic decision tests use invented authorized fixtures to exercise state changes. The [loopback lab](../Lab/README.md) cannot control a motor. Never flash review binaries.
 
 ```mermaid

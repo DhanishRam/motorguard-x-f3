@@ -67,6 +67,13 @@ export async function relay({ca,serverIdentity,devices,receiver='RX01',host='127
    const now=Date.now();
    if(revoked.has(who)||sessions.get(who)!==link||!(now<link.until))return s.destroy();
    if(who===receiver){
+    if(m.type==='receipt'){
+     const p=sessions.get(m.pump);
+     if(p&&acl.has(m.pump)&&m.session===link.session&&m.panel===p.session&&
+        current(p.seen,now)&&m.serial===p.last&&typeof m.ack==='string'&&m.ack.length===88)
+       line(p.s,{type:'receipt',pump:m.pump,panel:p.session,serial:m.serial,ack:m.ack});
+     return;
+    }
     const reject=why=>{note(why,m.id,m.pump);line(s,{id:m.id,pump:m.pump,result:why})};
     if(m.session!==link.session||!integer(m.seq)||m.seq<=link.last||m.id!==link.session+'-'+m.seq)return reject('REPLAY');
     link.last=m.seq;

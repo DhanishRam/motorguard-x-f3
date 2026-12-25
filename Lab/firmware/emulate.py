@@ -4,8 +4,8 @@ from pathlib import Path
 sys.path.append(str(Path(os.getenv('TEMP','.'))/'MGX_C1_build_deps'))
 from unicorn import Uc,UC_ARCH_ARM,UC_MODE_THUMB,UC_MODE_MCLASS,UC_HOOK_MEM_WRITE,UC_HOOK_MEM_READ
 from unicorn.arm_const import UC_ARM_REG_PC,UC_ARM_REG_SP,UC_ARM_REG_LR
-def run(board,bad):
- b=(Path(__file__).resolve().parents[1]/'out'/(board+'-diagnostic.elf')).read_bytes()
+def run(board,bad,virtual=None):
+ b=virtual.read_bytes() if virtual else (Path(__file__).resolve().parents[1]/'out'/(board+'-diagnostic.elf')).read_bytes()
  assert b[:6]==b'\x7fELF\x01\x01' and struct.unpack_from('<H',b,18)[0]==40
  cpu=Uc(UC_ARCH_ARM,UC_MODE_THUMB|UC_MODE_MCLASS)
  base=0x8000000
@@ -92,7 +92,23 @@ def run(board,bad):
   trace=addresses[b'.trace']
   energy=addresses[b'.meter']
   put(a+16,128);put(bp+16,192);put(a+0x810,0x4000 if board=='S1' else 0xc000)
+ if virtual and board=='RX':
+  put(a+16,128);put(bp+16,3)
  cpu.emu_start(entry,0,count=400000)
+ if virtual:
+  assert word(modem+12)==139
+  def advance(payload=b'',ticks=0,supply=True):
+   if board!='RX':put(a+16,128 if supply else 0)
+   incoming.extend(payload)
+   while incoming:irq(44)
+   for _ in range(ticks):irq(15)
+   cpu.emu_start(cpu.reg_read(UC_ARM_REG_PC)|1,0,count=90000)
+   result=bytes(at),bytes(screen)
+   at.clear();screen.clear()
+   return result
+  at.clear();screen.clear()
+  advance.last_ack=lambda:word(addresses[b".wire"])
+  return advance
  assert word(0xe000e014)==15999 and word(bp+36)&255==0x66
  if board!='RX':
   assert word(energy)==0
@@ -246,7 +262,8 @@ def run(board,bad):
  used=len(stack.lstrip(b"\xcc"));assert 0<used<2048
  print('Stack watermark bytes in scripted run, excluding hardware exception stacking',used)
  print('PASS',board,'I2C NACK and ADC unavailable' if bad else 'scripted peripheral flags',len(samples),'ADC samples',len(events),'watchdog transitions',len(screen),'USART1 bytes')
-for board in ('S1','T3','RX'):
- for bad in (False,True):run(board,bad)
+if __name__=='__main__':
+ for board in ('S1','T3','RX'):
+  for bad in (False,True):run(board,bad)
 
 

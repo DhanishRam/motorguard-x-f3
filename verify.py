@@ -99,11 +99,11 @@ def full(d):
  py('tools/walkthrough.py')
  py('tools/portable.py')
  for b in ('S1','T3','RX'):py('tools/step_check.py',f'CAD/MGX-{b}-F3/MGX-{b}-F3.step')
- py('tools/build.py');py('tools/extras.py');py('Lab/firmware/emulate.py')
- for k in ['check-farmer','check-review','check-relay','check','check-browser']:run('node','service/'+k+'.mjs',lab=True)
+ py('tools/build.py');py('tools/extras.py');py('Lab/firmware/emulate.py');py('Lab/firmware/virtual_uart.py')
+ for k in ['check-telemetry','check-farmer','check-review','check-relay','check','check-browser']:run('node','service/'+k+'.mjs',lab=True)
  for k in ['contracts','models','compatibility','stress']:py('verification/'+k+'.py')
  for k in ['screens','spice','economics','trace','motor_review','evidence_gate','system_review','stop_review','start_review','endurance','transfer','viewer','dashboard','ui_test']:py('tools/'+k+'.py')
- for f in ['BOM.csv','All-pins.csv','MCU.csv','Input-sweep.csv','Frame-results.csv','Motor-compatibility.csv','review/CT-trials.csv','review/Point-evidence.csv','Dashboard.html','Board-explorer.html','verification/frame-summary.json']+['reports/'+k+'.csv' for k in ['Stop-comparison','Stop-expanded','Stop-residual','Start-status','Start-challenges','Endurance','Endurance-summary','Transfer','Regulation','Motors','Traceability','Boards','Measurement','Range-noise','Evidence-gaps','OEM-crosscheck','Duty','Reserve-replay','Stop-demand','Cut-sets','Feed','Thermal-limits','Gaps','Bare-board','Apertures','CAM','Placement','Burst-grid','Costs','Fixture','Returns','Decoupling','Rails','Stress','Spice','Frequency','Power','MonteCarlo','CT-window','ADC','Thermal']]:
+ for f in ['Lab/out/'+k+suffix for k in ('S1','T3','RX') for suffix in ('.wasm','-diagnostic.elf')]+['BOM.csv','All-pins.csv','MCU.csv','Input-sweep.csv','Frame-results.csv','Motor-compatibility.csv','review/CT-trials.csv','review/Point-evidence.csv','Dashboard.html','Board-explorer.html','verification/frame-summary.json']+['reports/'+k+'.csv' for k in ['Stop-comparison','Stop-expanded','Stop-residual','Start-status','Start-challenges','Endurance','Endurance-summary','Transfer','Regulation','Motors','Traceability','Boards','Measurement','Range-noise','Evidence-gaps','OEM-crosscheck','Duty','Reserve-replay','Stop-demand','Cut-sets','Feed','Thermal-limits','Gaps','Bare-board','Apertures','CAM','Placement','Burst-grid','Costs','Fixture','Returns','Decoupling','Rails','Stress','Spice','Frequency','Power','MonteCarlo','CT-window','ADC','Thermal']]:
   assert digest(d/f)==digest(source/f),f
  print('PASS deterministic result files and dashboards agree with archived evidence')
  root=source

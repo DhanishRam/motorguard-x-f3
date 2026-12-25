@@ -9,7 +9,7 @@ const read=name=>readFileSync(new URL('../ui/'+name,import.meta.url),'utf8');
 const script=read('index.html').split('<script>')[1].split('</script>')[0];
 function view(p){
  const objects=new Map();
- const element=()=>({children:[],options:[],style:{},dataset:{},
+ const element=()=>({children:[],options:[],style:{},dataset:{},classList:{toggle(){}},
    add(option){this.options.push(option)},
    append(...children){this.children.push(...children)},
    prepend(child){this.children.unshift(child)},
@@ -19,9 +19,12 @@ function view(p){
    querySelector:get};
  const data=p.status(),selected=p.kind;
  const sample={selected,allowed:data.eligible,alarm:data.alarm?[selected]:[],result:'ready',
-   online:true,data:{[selected]:{...data,age:0}},fixture:{...p.r,...p}};
+   online:true,gauge:86,arm:null,wireStats:{[selected]:{received:1,acks:1,rejected:0}},
+   data:{[selected]:{...data,serial:1,age:0}},fixture:{...p.r,...p}};
  runInNewContext(read('packs.js')+'\n'+script.split("translate();post('state')")[0]+'\ntranslate();render(sample);',
    {sample,document,Option:function(text,value){return {text,value}}});
+ assert.match(get('stats'+selected).textContent,/1 acknowledged/);
+ assert.match(get('link'+(selected==='S1'?'T3':'S1')).textContent,/No fresh data/);
  return get;
 }
 function fixture(kind){

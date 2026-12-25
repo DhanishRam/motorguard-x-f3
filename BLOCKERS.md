@@ -1,6 +1,6 @@
 # Release gate and prototype qualification plan
 
-**HOLD all boards, profiles and activations.** No fabrication, energization, installation, deployment, remote operation, purchasing, supplier contact or publication is authorized. This is a future evidence plan. Require separate approval and qualified facilities before physical work.
+**HOLD all boards, profiles and activations.** No fabrication, energization, installation, deployment, remote operation, purchasing or supplier contact is authorized. This is a future evidence plan. Require separate approval and qualified facilities before physical work.
 
 | Gate | Owner | Evidence required to reconsider |
 |---|---|---|

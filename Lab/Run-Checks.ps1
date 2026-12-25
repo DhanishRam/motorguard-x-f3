@@ -10,7 +10,11 @@ try {
  if($Emulate){
    & $env:MGX_PY firmware/emulate.py | Tee-Object -FilePath out/emulation.txt
    if($LASTEXITCODE){throw 'Device emulator failed'}
+   & $env:MGX_PY firmware/virtual_uart.py
+   if($LASTEXITCODE){throw 'Three-board UART test failed'}
  }
+ node service/check-telemetry.mjs
+ if($LASTEXITCODE){throw 'Wire tests failed'}
  node service/check-farmer.mjs | Tee-Object -FilePath out/farmer.txt
  if($LASTEXITCODE){throw 'Farmer checks failed'}
  node service/check-review.mjs | Tee-Object -FilePath out/review.txt

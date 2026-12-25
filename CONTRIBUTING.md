@@ -1,10 +1,10 @@
 # Reviewing a change
 
-This private snapshot has no production release path. Keep motor profiles disabled and run tests in an isolated checkout. Never commit credentials, private paths, firmware signing material or real serial-level records. See [security and safety](SECURITY.md).
+This public design study has no production release path. Keep motor profiles disabled and run tests in an isolated checkout. Never commit credentials, private paths, firmware signing material or real serial-level records. See [security and safety](SECURITY.md).
 
 ## Local checks
 
-Run from a clean repository root with Python 3.11+ and Clang. These checks are also in the [read-only workflow](.github/workflows/review.yml). Every build uses temporary test outputs. An unchanged checkout should pass without adding files.
+Run from a clean repository root with Python 3.11+, Node 24 and Clang. These checks are also in the [read-only workflow](.github/workflows/review.yml). Every build uses temporary test outputs. An unchanged checkout should pass without adding files.
 
 ```sh
 python3 -B verify.py
@@ -15,7 +15,10 @@ python3 -B tools/traveler.py --test
 python3 -B tools/walkthrough.py
 python3 -B tools/plates.py --check
 python3 -B tools/portable.py
+node Lab/service/check-telemetry.mjs
 ```
+
+The workflow also installs the [lab dependencies](Lab/requirements-lab.txt) and Playwright in a temporary environment for the [three-board integration tests](engineering/Telemetry.md).
 
 The [complete replay](engineering/Validation.md) additionally needs the pinned Python dependencies, Node, Chrome, Clang, ngspice and ARM emulation support. It rebuilds diagnostics and reruns the simulations in a temporary directory. The saved Altium outputs are examined offline. Regenerating the native checks requires a separately configured editor and new fingerprints.
 
